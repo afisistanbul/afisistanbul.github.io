@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-13",
- "toplam_etkinlik": 23,
+ "toplam_etkinlik": 24,
  "secilen": [
   {
    "tarih": "2026-12-13",
@@ -14,7 +14,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "72454",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kasimpasa-mevlevihanesi-semazen-toreni-2026724144845a5d8fafb212e4bd9aa6e470e418f30b8.jpeg",
-   "cekilme_zamani": "2026-12-13 21:15",
+   "cekilme_zamani": "2026-12-13 21:19",
    "diger_linkler": [],
    "puan": 2.0,
    "neden": [
@@ -33,30 +33,11 @@
    "kaynak": "passo",
    "kaynak_id": "12415325",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-13 21:16",
+   "cekilme_zamani": "2026-12-13 21:20",
    "diger_linkler": [],
    "puan": 5.5,
    "neden": [
     "büyük mekan",
-    "haftada tek gece"
-   ]
-  },
-  {
-   "tarih": "2026-12-13",
-   "saat": "20:30",
-   "baslik": "Ezgi Köker \"Sezen Aksu Alaturca Project\" Konser",
-   "kategori": "Konser",
-   "mekan": "Muammer Karaca Tiyatrosu",
-   "semt": null,
-   "fiyat_baslangic": 50.0,
-   "bilet_linki": "https://biletinial.com/tr-tr/muzik/ezgi-koker-sezen-aksu-alaturca-project-konser",
-   "kaynak": "biletinial",
-   "kaynak_id": "77323",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ezgi-koker-sezen-aksu-alaturca-project-konser-2026124172230c8ddb21479a743d5935d9eeca8754c34.jpg",
-   "cekilme_zamani": "2026-12-13 21:15",
-   "diger_linkler": [],
-   "puan": 2.5,
-   "neden": [
     "haftada tek gece"
    ]
   },
@@ -72,7 +53,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "murat-boz",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-13 21:16",
+   "cekilme_zamani": "2026-12-13 21:19",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -98,7 +79,7 @@
    "kaynak": "passo",
    "kaynak_id": "14093321",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-13 21:16",
+   "cekilme_zamani": "2026-12-13 21:20",
    "diger_linkler": [],
    "puan": 5.5,
    "neden": [
@@ -118,7 +99,7 @@
    "kaynak": "passo",
    "kaynak_id": "14401321",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5ACH8-26su.png",
-   "cekilme_zamani": "2026-12-13 21:16",
+   "cekilme_zamani": "2026-12-13 21:20",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -143,11 +124,30 @@
    "kaynak": "paribu",
    "kaynak_id": "elizabeth-costello",
    "gorsel": "https://cdn.paribupass.com/web_event_detail_desktop/01a21d65-fe31-77a2-a4c0-6a2ec6a465d8/elizabeth-costello-oyun-afisi-2880-1536.webp",
-   "cekilme_zamani": "2026-12-13 21:15",
+   "cekilme_zamani": "2026-12-13 21:19",
    "diger_linkler": [],
    "puan": 4.5,
    "neden": [
     "bilinen mekan",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-13",
+   "saat": "20:30",
+   "baslik": "Aşk Hikayen Düşmüş",
+   "kategori": "Tiyatro",
+   "mekan": "Kadıköy Eğitim Sahnesi",
+   "semt": null,
+   "fiyat_baslangic": 2192.0,
+   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/ask-hikayen-dusmus",
+   "kaynak": "biletinial",
+   "kaynak_id": "28247",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ask-hikayen-dusmus-20221228185351.jpg",
+   "cekilme_zamani": "2026-12-13 21:19",
+   "diger_linkler": [],
+   "puan": 2.5,
+   "neden": [
     "haftada tek gece"
    ]
   },
@@ -163,10 +163,30 @@
    "kaynak": "passo",
    "kaynak_id": "14285320",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-13 21:16",
+   "cekilme_zamani": "2026-12-13 21:20",
    "diger_linkler": [],
    "puan": 1.5,
    "neden": []
+  },
+  {
+   "tarih": "2026-12-13",
+   "saat": "20:30",
+   "baslik": "Pınar Fidan Stand Up",
+   "kategori": "Stand-up",
+   "mekan": "Moda Sahnesi",
+   "semt": "Kadıköy",
+   "fiyat_baslangic": 1108.0,
+   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/pinar-fidan-stand-up-modasahne",
+   "kaynak": "biletinial",
+   "kaynak_id": "31084",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/pinar-fidan-stand-up-20253617267070cd7b86b214139ac1a41c0d33f486e.jpg",
+   "cekilme_zamani": "2026-12-13 21:19",
+   "diger_linkler": [],
+   "puan": 4.5,
+   "neden": [
+    "bilinen mekan",
+    "haftada tek gece"
+   ]
   },
   {
    "tarih": "2026-12-13",
@@ -180,24 +200,7 @@
    "kaynak": "biletix",
    "kaynak_id": "6YD16",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/6YD16-31226.png",
-   "cekilme_zamani": "2026-12-13 21:15",
-   "diger_linkler": [],
-   "puan": 1.5,
-   "neden": []
-  },
-  {
-   "tarih": "2026-12-13",
-   "saat": "20:30",
-   "baslik": "Stand up Taksim I Beyoğlu Gecesi Pazar",
-   "kategori": "Stand-up",
-   "mekan": "İnfiniti Sahne",
-   "semt": null,
-   "fiyat_baslangic": null,
-   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/standuptaksim-beyoglugecesipazar-infiniti-sahne-passo/13748334",
-   "kaynak": "passo",
-   "kaynak_id": "13748334",
-   "gorsel": null,
-   "cekilme_zamani": "2026-12-13 21:16",
+   "cekilme_zamani": "2026-12-13 21:19",
    "diger_linkler": [],
    "puan": 1.5,
    "neden": []
@@ -214,7 +217,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5PH72",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/cevizadam-11-8-26-.png",
-   "cekilme_zamani": "2026-12-13 21:14",
+   "cekilme_zamani": "2026-12-13 21:19",
    "diger_linkler": [],
    "puan": 2.0,
    "neden": [
@@ -235,7 +238,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "yeni-yil-masali",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-13 21:16",
+   "cekilme_zamani": "2026-12-13 21:19",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -261,7 +264,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "degisim-donusum",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-13 21:16",
+   "cekilme_zamani": "2026-12-13 21:19",
    "diger_linkler": [],
    "puan": 5.5,
    "neden": [
@@ -281,7 +284,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "dear-new-year-jamie-s",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-13 21:16",
+   "cekilme_zamani": "2026-12-13 21:19",
    "diger_linkler": [],
    "puan": 4.5,
    "neden": [
@@ -300,7 +303,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "new-balance-presents-unseen-kids-tour",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-13 21:16",
+   "cekilme_zamani": "2026-12-13 21:19",
    "diger_linkler": [],
    "puan": 4.0,
    "neden": [
@@ -319,7 +322,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "new-balance-presents-unseen-extreme-tour",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-13 21:16",
+   "cekilme_zamani": "2026-12-13 21:19",
    "diger_linkler": [],
    "puan": 4.0,
    "neden": [
@@ -338,13 +341,30 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "dear-new-year-vol-2",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-13 21:16",
+   "cekilme_zamani": "2026-12-13 21:19",
    "diger_linkler": [],
    "puan": 1.5,
    "neden": [
     "büyük mekan",
     "haftada 8 seans"
    ]
+  },
+  {
+   "tarih": "2026-12-13",
+   "saat": "20:30",
+   "baslik": "Stand up Taksim I Beyoğlu Gecesi Pazar",
+   "kategori": "Stand-up",
+   "mekan": "İnfiniti Sahne",
+   "semt": null,
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/standuptaksim-beyoglugecesipazar-infiniti-sahne-passo/13748334",
+   "kaynak": "passo",
+   "kaynak_id": "13748334",
+   "gorsel": null,
+   "cekilme_zamani": "2026-12-13 21:20",
+   "diger_linkler": [],
+   "puan": 1.5,
+   "neden": []
   }
  ]
 }

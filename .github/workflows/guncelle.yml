@@ -2,8 +2,8 @@ name: Etkinlikleri güncelle
 
 on:
   schedule:
-    # Saatler UTC: 03:40 ve 14:40 UTC = İstanbul'da 06:40 ve 17:40 (geçici, birlikte değiştireceğiz)
-    - cron: "40 3,14 * * *"
+    # Saatler UTC: 03:40, 09:40, 15:40 = İstanbul 06:40, 12:40, 18:40
+    - cron: "40 3,9,15 * * *"   # İstanbul 06:40, 12:40, 18:40
   workflow_dispatch: {}   # GitHub'da "Run workflow" ile elle de çalıştırılabilir
 
 permissions:

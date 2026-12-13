@@ -2,15 +2,15 @@
  "biletix": {
   "etkinlik": 189,
   "hata": 0,
-  "sure_sn": 103
+  "sure_sn": 95
  },
  "bugece": {
   "etkinlik": 32,
   "hata": 0,
-  "sure_sn": 2
+  "sure_sn": 3
  },
  "biletinial": {
-  "etkinlik": 456,
+  "etkinlik": 466,
   "hata": 0,
   "sure_sn": 32
  },
@@ -22,17 +22,17 @@
  "zorlupsm": {
   "etkinlik": 49,
   "hata": 0,
-  "sure_sn": 14
+  "sure_sn": 17
  },
  "tersane": {
   "etkinlik": 1,
   "hata": 0,
-  "sure_sn": 0
+  "sure_sn": 1
  },
  "sehirtiyatrolari": {
-  "etkinlik": 27,
+  "etkinlik": 25,
   "hata": 0,
-  "sure_sn": 2
+  "sure_sn": 3
  },
  "passo": {
   "etkinlik": 132,

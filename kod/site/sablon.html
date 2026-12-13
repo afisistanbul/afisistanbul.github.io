@@ -99,7 +99,7 @@ button,input{font:inherit}
 </style>
 <footer class="foot band" id="hakkinda"><div class="wrap">
   <div><span class="logo disp" style="font-size:34px">AFİŞ İSTANBUL</span><p style="margin-top:8px">Şehrin bütün sahnelerini tek afişte toplayan rehber. Her gün güncellenir.</p></div>
-  <div><h3>Nereden geliyor?</h3><p>Etkinlikler bilet platformlarından ve mekanların kendi sitelerinden otomatik toplanır. Bilet satışı ilgili platformda yapılır; fiyatlar en düşük görünen bilet fiyatıdır ve değişebilir.</p></div>
+  <div><h3>Nereden geliyor?</h3><p>Etkinlikler bilet platformlarından ve mekanların kendi sitelerinden otomatik toplanır. Bilet satışı ilgili platformda yapılır.</p></div>
   <div><h3>Takip et</h3><p>Seçkiler ve günlük program Instagram'da: @afis.ist</p><p id="guncel"></p></div>
 </div></footer>
 
@@ -124,7 +124,6 @@ const AY = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const up = s => String(s ?? "").toLocaleUpperCase("tr");
 const tarih = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
-const fiyat = f => f == null ? "" : new Intl.NumberFormat("tr-TR").format(Math.round(f)) + " ₺'den";
 
 const items = VERI.map(e => ({...e, kat: (KAT[e.k] || {ad:"Konser"}).ad}));
 const gunler = [...new Set(items.map(e => e.d))].sort();
@@ -159,7 +158,7 @@ function ciz() {
     <a class="card" href="${esc(e.u)}" target="_blank" rel="noopener" style="--c:${RENK[e.kat]}">
       <div class="poster"><div class="meta"><span>${esc(e.kat)}</span><span>${esc(e.t)}</span></div><h3>${esc(up(e.b))}</h3></div>
       <div class="info"><span class="yer">${esc(e.m)}</span><span class="alt">${esc(e.s)}</span>
-        <span class="bilet"><span>${esc(fiyat(e.f)) || "Bilet"}</span><em>${esc(KAYNAK[e.src] || e.src)} ↗</em></span></div>
+        <span class="bilet"><span>Bilet</span><em>${esc(KAYNAK[e.src] || e.src)} ↗</em></span></div>
     </a>`).join("");
 }
 $("days").addEventListener("click", ev => { const b = ev.target.closest("button"); if (!b) return; st.gun = b.dataset.g; ciz(); });

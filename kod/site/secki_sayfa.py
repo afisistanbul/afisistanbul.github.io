@@ -30,9 +30,20 @@ def satir(e, yedek=False):
             f'<td class="kat">{kat}</td><td class="puan">{e["puan"]}<div class="alt">{neden}</div></td></tr>')
 
 
+def story_bolumu(tarih):
+    klasor = os.path.join(KOK, "site", "story", tarih)
+    if not os.path.isdir(klasor):
+        return ""
+    kartlar = sorted(f for f in os.listdir(klasor) if f.endswith(".png"))
+    ogeler = "".join(f'<a href="story/{tarih}/{f}" download="afis-{tarih}-{f}"><img src="story/{tarih}/{f}" alt="Story kartı {f[:-4]}" loading="lazy"></a>'
+                     for f in kartlar)
+    return f'<h3>Story kartları <span>(dokunarak indir, sırayla paylaş)</span></h3><div class="kartlar">{ogeler}</div>'
+
+
 def gun_bolumu(veri):
     s = [f'<h2>{tarih_yaz(veri["tarih"])} <span>{veri["toplam_etkinlik"]} etkinlik içinden {len(veri["secilen"])} seçildi</span></h2>',
-         '<table>', *[satir(e) for e in veri["secilen"]], '</table>']
+         story_bolumu(veri["tarih"]),
+         '<h3>Seçilen etkinlikler</h3><table>', *[satir(e) for e in veri["secilen"]], '</table>']
     if veri.get("yedek"):
         s += ['<h3>Yedekler (seçilmeyen en yüksek puanlılar)</h3><table>',
               *[satir(e, True) for e in veri["yedek"]], '</table>']
@@ -65,6 +76,9 @@ td{{padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top}}
 td.saat{{font-weight:700;white-space:nowrap;width:52px}} td.kat{{white-space:nowrap;width:100px}}
 td.puan{{width:200px;font-weight:700}} .alt{{font-size:12px;font-weight:400;color:#666;margin-top:2px}}
 tr.yedek{{background:#fafafa;color:#444}} a{{color:#141414;font-weight:600}}
+h3 span{{font-weight:500;font-size:13px}}
+.kartlar{{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px}}
+.kartlar img{{width:150px;height:auto;display:block;border:1px solid #ddd}}
 .not{{background:#fff;border-left:4px solid #e8352b;padding:10px 14px;font-size:14px;margin-top:16px}}
 </style></head><body>
 <header><h1>Günün seçkisi</h1><p>Story adayları · son güncelleme {guncel}</p></header>

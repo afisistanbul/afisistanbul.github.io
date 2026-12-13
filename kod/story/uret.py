@@ -33,7 +33,6 @@ KAT = {  # kategori: (görünen ad, bant rengi, bant yazı rengi, saat rengi)
 }
 CIP_ADI = {"Konser": "Konser", "Tiyatro": "Tiyatro", "Stand-up": "Stand-up", "Dans": "Dans & Opera",
            "Çocuk": "Çocuk & Aile", "Gece / DJ": "Gece", "Festival": "Festival"}
-KARTLAR = [["Konser"], ["Tiyatro", "Stand-up"], ["Dans", "Çocuk", "Gece / DJ", "Festival"]]
 AYLAR = ["", "OCAK", "ŞUBAT", "MART", "NİSAN", "MAYIS", "HAZİRAN", "TEMMUZ", "AĞUSTOS", "EYLÜL", "EKİM", "KASIM", "ARALIK"]
 GUNLER = ["PAZARTESİ", "SALI", "ÇARŞAMBA", "PERŞEMBE", "CUMA", "CUMARTESİ", "PAZAR"]
 
@@ -177,6 +176,30 @@ def kapanis(toplam):
 </div>""")
 
 
+KAPASITE = 10.5        # bir kartta en fazla: etkinlik satırı + bant başına 1,5
+KONSER_TEK_KART = 5    # bu kadar ve daha çok konser varsa konser kendi büyük kartını alır
+
+
+def kartlara_dagit(gruplu):
+    """Kategorileri sırayla kartlara yerleştirir; az etkinlikli günlerde boş kart kalmaz."""
+    sira = [k for k in KAT if gruplu.get(k)]
+    kartlar = []
+    if len(gruplu.get("Konser", [])) >= KONSER_TEK_KART:
+        kartlar.append([("Konser", gruplu["Konser"])])
+        sira.remove("Konser")
+    simdiki, doluluk = [], 0.0
+    for k in sira:
+        yuk = len(gruplu[k]) + 1.5
+        if simdiki and doluluk + yuk > KAPASITE:
+            kartlar.append(simdiki)
+            simdiki, doluluk = [], 0.0
+        simdiki.append((k, gruplu[k]))
+        doluluk += yuk
+    if simdiki:
+        kartlar.append(simdiki)
+    return kartlar
+
+
 def kart_sayfalari(veri):
     tarih, toplam, secilen = veri["tarih"], veri["toplam_etkinlik"], veri["secilen"]
     gruplu = {}
@@ -184,10 +207,8 @@ def kart_sayfalari(veri):
         gruplu.setdefault(e["kategori"], []).append(e)
     sayilar = [(k, len(gruplu[k])) for k in KAT if gruplu.get(k)]
     sayfalar = [kapak(tarih, toplam, sayilar)]
-    for kart in KARTLAR:
-        gruplar = [(k, gruplu[k]) for k in kart if gruplu.get(k)]
-        if gruplar:
-            sayfalar.append(kategori_karti(gruplar, tarih))
+    for gruplar in kartlara_dagit(gruplu):
+        sayfalar.append(kategori_karti(gruplar, tarih))
     sayfalar.append(kapanis(toplam))
     return sayfalar
 

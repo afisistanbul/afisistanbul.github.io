@@ -1,0 +1,48 @@
+name: Etkinlikleri güncelle
+
+on:
+  schedule:
+    # Saatler UTC: 03:40 ve 14:40 UTC = İstanbul'da 06:40 ve 17:40 (geçici, birlikte değiştireceğiz)
+    - cron: "40 3,14 * * *"
+  workflow_dispatch: {}   # GitHub'da "Run workflow" ile elle de çalıştırılabilir
+
+permissions:
+  contents: write
+
+concurrency:
+  group: guncelle
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Okuyucuları çalıştır (gelecek 7 gün)
+        working-directory: kod
+        env:
+          TZ: Europe/Istanbul
+        run: |
+          python calistir.py 7
+          python site/olustur.py
+
+      - name: Siteyi yerine koy
+        run: cp kod/site/index.html index.html
+
+      - name: Değişiklikleri kaydet
+        run: |
+          git config user.name "afis-istanbul-bot"
+          git config user.email "afis-istanbul-bot@users.noreply.github.com"
+          git add index.html kod/data
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok."
+          else
+            git commit -m "Etkinlikler güncellendi: $(TZ=Europe/Istanbul date '+%Y-%m-%d %H:%M')"
+            git push
+          fi

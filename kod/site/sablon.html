@@ -7,8 +7,9 @@
 <meta name="claude:search" content="Afiş İstanbul, İstanbul'daki konser, tiyatro, stand-up, dans, çocuk ve gece etkinliklerini tek sayfada toplayan bir etkinlik rehberi prototipi. Gün seçip kategoriye göre süzerek etkinlikleri sokak afişi tarzındaki renkli kartlarda görür, bilet sayfasına geçersiniz. Bir şehir etkinlik takvimi ve ajanda sitesi.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23e8352b'/%3E%3Cpath d='M20 50 L27 14 H37 L44 50 H36 L35 42 H29 L28 50 Z M30 35 H34 L32 22 Z' fill='%23fff3e3'/%3E%3C/svg%3E">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111111);--ink:light-dark(#141414,#f2f2f2);--soft:light-dark(#5c5c5c,#a8a8a8);--line:light-dark(#e4e4e4,#2a2a2a);--red:#e8352b;--chip:light-dark(#f2f2f2,#1d1d1d)}
+:root{color-scheme:light dark;--bg:light-dark(#fff3e3,#111111);--ink:light-dark(#141414,#f2f2f2);--soft:light-dark(#5a554e,#a8a8a8);--line:light-dark(#e8dccb,#2a2a2a);--red:#e8352b;--chip:light-dark(#ffffff,#1d1d1d)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
@@ -19,28 +20,35 @@ h1,h2,h3,.disp{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:40
 a{color:inherit}
 button,input{font:inherit}
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.lg{display:inline-flex;flex-direction:column;align-items:center;color:inherit;text-decoration:none;line-height:1}
+.lg-a{font-family:Anton,Impact,sans-serif;line-height:1;margin-bottom:.2em;white-space:nowrap}
+.lg .s,.hk{position:relative;display:inline-block}
+.lg svg,.hk svg{position:absolute;left:50%;top:.9em;width:.26em;height:.26em;transform:translateX(-48%);overflow:visible}
+.lg-b{font-family:Inter,sans-serif;font-weight:800;letter-spacing:.5em;margin-right:-.5em}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-.top{background:var(--red);color:#fff;padding-block:14px}
-.top .wrap{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.top{background:var(--red);color:#fff3e3;padding-block:16px 10px}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .logo{font-size:30px;letter-spacing:.5px}
 .top nav{display:flex;gap:18px;font-weight:500;font-size:15px}
 .top nav a{text-decoration:none;opacity:.92}
-.hero{background:var(--red);color:#fff;padding-bottom:28px}
-.hero h1{font-size:clamp(40px,7vw,76px)}
-.hero p{margin:10px 0 0;font-size:17px;max-width:62ch}
-.proto{display:inline-block;margin-top:14px;font-size:13px;background:rgba(0,0,0,.18);padding:4px 10px;border-radius:99px}
+.hero{background:var(--red);color:#fff3e3;padding-block:18px 32px}
+.hero h1{font-size:clamp(52px,10vw,120px);line-height:.92;padding-bottom:.2em}
+.hero h1 span span{color:#141414}
+.hero h1 b{font-weight:400}
+.hero p{margin:0;font-size:17px;max-width:62ch}
+.proto{display:inline-block;margin-top:14px;font-size:13px;font-weight:700;background:#141414;color:#fff3e3;padding:5px 12px}
 </style>
 <header class="top band"><div class="wrap">
-  <span class="logo disp">AFİŞ İSTANBUL</span>
-  <nav><a href="#liste">Etkinlikler</a><a href="#hakkinda">Hakkında</a></nav>
+  <a class="lg" href="#" aria-label="Afiş İstanbul" style="font-size:44px"><span class="lg-a" aria-hidden="true">AFİ<span class="s">S<svg viewBox="0 0 100 100"><path fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" d="M48 0 V18 C72 20 82 34 81 50 C80 66 66 76 44 75"/></svg></span></span><span class="lg-b" aria-hidden="true" style="font-size:8px">İSTANBUL</span></a>
+  <nav><a href="#liste">Etkinlikler</a><a href="#hakkinda">Hakkında</a><a href="https://instagram.com/afis.ist" rel="noopener">@afis.ist</a></nav>
 </div></header>
 <section class="hero band"><div class="wrap">
-  <h1>ÇIKIYOR MUYUZ?</h1>
+  <h1 aria-label="Çıkıyor muyuz?"><span aria-hidden="true"><b class="hk">C<svg viewBox="0 0 100 100" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" d="M48 0 V18 C72 20 82 34 81 50 C80 66 66 76 44 75"/></svg></b>IKIYOR <span>MUYUZ?</span></span></h1>
   <p id="ozet">İstanbul'un konser, tiyatro, stand-up ve gece programı tek yerde. Günü seç, türünü seç, biletini al.</p>
   <span class="proto" id="proto">Prototip</span>
 </div></section>
@@ -48,7 +56,7 @@ button,input{font:inherit}
 <style>
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-block:12px}
 .days{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}
-.days button{flex:none;scroll-snap-align:start;min-width:64px;min-height:56px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:10px;cursor:pointer;line-height:1.1;padding:6px 10px}
+.days button{flex:none;scroll-snap-align:start;min-width:64px;min-height:56px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:6px;cursor:pointer;line-height:1.1;padding:6px 10px}
 .days button b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:22px}
 .days button small{font-size:13px}
 .days button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
@@ -56,6 +64,7 @@ button,input{font:inherit}
 .cats button{min-height:44px;border:0;border-radius:99px;padding:0 14px;cursor:pointer;background:var(--chip);color:var(--ink);font-weight:500;font-size:15px}
 .cats button[aria-pressed=true]{background:var(--c,var(--ink));color:#fff}
 .cats button span{opacity:.7;margin-left:4px}
+@media (max-width:600px){.cats{flex-wrap:nowrap!important;overflow-x:auto;padding-bottom:4px}.cats button{flex:none}}
 #ara{flex:1 1 200px;min-height:44px;font-size:16px;border:2px solid var(--line);border-radius:99px;padding:0 16px;background:var(--bg);color:var(--ink)}
 </style>
 <div class="bar band" id="liste"><div class="wrap">
@@ -72,10 +81,11 @@ button,input{font:inherit}
 .head h2{font-size:clamp(30px,4.5vw,46px)}
 .head span{color:var(--soft)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:16px}
-.card{display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:var(--chip);color:var(--ink);text-decoration:none}
+.card{display:flex;flex-direction:column;border-radius:6px;border:2px solid var(--ink);overflow:hidden;background:var(--chip);color:var(--ink);text-decoration:none}
 .poster{background:var(--c);color:#fff;padding:14px 16px 16px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;gap:10px}
-.poster .meta{display:flex;justify-content:space-between;font-weight:700;font-size:14px}
-.poster h3{font-size:26px;overflow-wrap:anywhere}
+.poster .meta{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:14px}
+.poster .meta b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:26px;line-height:1}
+.poster h3{font-size:26px;line-height:1.14;overflow-wrap:anywhere}
 .info{padding:12px 16px 14px;display:grid;gap:2px;font-size:15px;flex:1}
 .info .yer{font-weight:600}
 .info .alt{color:var(--soft);font-size:14px}
@@ -95,10 +105,10 @@ button,input{font:inherit}
 .foot .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
 .foot h3{font-size:28px;color:#fff;margin-bottom:8px}
 .foot p{margin:0 0 8px;color:#bdbdbd;font-size:15px;max-width:60ch}
-.foot .logo{color:var(--red)}
+.foot .lg{color:#fff3e3}
 </style>
 <footer class="foot band" id="hakkinda"><div class="wrap">
-  <div><span class="logo disp" style="font-size:34px">AFİŞ İSTANBUL</span><p style="margin-top:8px">Şehrin bütün sahnelerini tek afişte toplayan rehber. Her gün güncellenir.</p></div>
+  <div><a class="lg" href="#" aria-label="Afiş İstanbul" style="font-size:56px"><span class="lg-a" aria-hidden="true">AFİ<span class="s">S<svg viewBox="0 0 100 100"><path fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" d="M48 0 V18 C72 20 82 34 81 50 C80 66 66 76 44 75"/></svg></span></span><span class="lg-b" aria-hidden="true" style="font-size:10px">İSTANBUL</span></a><p style="margin-top:14px">Şehrin bütün sahnelerini tek afişte toplayan rehber. Her gün güncellenir.</p></div>
   <div><h3>Nereden geliyor?</h3><p>Etkinlikler bilet platformlarından ve mekanların kendi sitelerinden otomatik toplanır. Bilet satışı ilgili platformda yapılır.</p></div>
   <div><h3>Takip et</h3><p>Seçkiler ve günlük program Instagram'da: @afis.ist</p><p id="guncel"></p></div>
 </div></footer>
@@ -156,7 +166,7 @@ function ciz() {
   $("bos").hidden = list.length > 0;
   $("grid").innerHTML = list.map(e => `
     <a class="card" href="${esc(e.u)}" target="_blank" rel="noopener" style="--c:${RENK[e.kat]}">
-      <div class="poster"><div class="meta"><span>${esc(e.kat)}</span><span>${esc(e.t)}</span></div><h3>${esc(up(e.b))}</h3></div>
+      <div class="poster"><div class="meta"><span>${esc(e.kat)}</span><b>${esc(e.t)}</b></div><h3>${esc(up(e.b))}</h3></div>
       <div class="info"><span class="yer">${esc(e.m)}</span><span class="alt">${esc(e.s)}</span>
         <span class="bilet"><span>Bilet</span><em>${esc(KAYNAK[e.src] || e.src)} ↗</em></span></div>
     </a>`).join("");

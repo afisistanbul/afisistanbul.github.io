@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-13",
- "toplam_etkinlik": 28,
+ "toplam_etkinlik": 23,
  "secilen": [
   {
    "tarih": "2026-12-13",
@@ -14,7 +14,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "72454",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kasimpasa-mevlevihanesi-semazen-toreni-2026724144845a5d8fafb212e4bd9aa6e470e418f30b8.jpeg",
-   "cekilme_zamani": "2026-12-13 20:43",
+   "cekilme_zamani": "2026-12-13 21:15",
    "diger_linkler": [],
    "puan": 2.0,
    "neden": [
@@ -33,30 +33,11 @@
    "kaynak": "passo",
    "kaynak_id": "12415325",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-13 20:43",
+   "cekilme_zamani": "2026-12-13 21:16",
    "diger_linkler": [],
    "puan": 5.5,
    "neden": [
     "büyük mekan",
-    "haftada tek gece"
-   ]
-  },
-  {
-   "tarih": "2026-12-13",
-   "saat": "20:30",
-   "baslik": "CROSSROADS MEETINGS Dımıtrıs Athanasopoulos Feat. Uğurcan Eroğlu & Koray Tarhan",
-   "kategori": "Konser",
-   "mekan": "İstanbulimpro Sahne",
-   "semt": "Kadıköy",
-   "fiyat_baslangic": 800.0,
-   "bilet_linki": "https://biletinial.com/tr-tr/muzik/crossroads-meetings-dimitris-athanasopoulos-feat-ugurcan-eroglu-koray-tarhan",
-   "kaynak": "biletinial",
-   "kaynak_id": "76899",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/crossroads-meetings-dimitris-athanasopoulos-feat-ugurcan-eroglu-koray-tarhan-202611271071f5cac7a69c934d06aae04650a26a1fe3.jpg",
-   "cekilme_zamani": "2026-12-13 20:43",
-   "diger_linkler": [],
-   "puan": 2.5,
-   "neden": [
     "haftada tek gece"
    ]
   },
@@ -72,7 +53,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "77323",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ezgi-koker-sezen-aksu-alaturca-project-konser-2026124172230c8ddb21479a743d5935d9eeca8754c34.jpg",
-   "cekilme_zamani": "2026-12-13 20:43",
+   "cekilme_zamani": "2026-12-13 21:15",
    "diger_linkler": [],
    "puan": 2.5,
    "neden": [
@@ -91,7 +72,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "murat-boz",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-13 20:43",
+   "cekilme_zamani": "2026-12-13 21:16",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -117,7 +98,7 @@
    "kaynak": "passo",
    "kaynak_id": "14093321",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-13 20:43",
+   "cekilme_zamani": "2026-12-13 21:16",
    "diger_linkler": [],
    "puan": 5.5,
    "neden": [
@@ -137,7 +118,7 @@
    "kaynak": "passo",
    "kaynak_id": "14401321",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5ACH8-26su.png",
-   "cekilme_zamani": "2026-12-13 20:43",
+   "cekilme_zamani": "2026-12-13 21:16",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -147,26 +128,6 @@
    "puan": 4.0,
    "neden": [
     "2 sitede satışta",
-    "haftada tek gece"
-   ]
-  },
-  {
-   "tarih": "2026-12-13",
-   "saat": "23:30",
-   "baslik": "Millî Reasürans Orkestrası 30. Yıl Konseri",
-   "kategori": "Konser",
-   "mekan": "AKM Tiyatro Salonu",
-   "semt": null,
-   "fiyat_baslangic": 1425.0,
-   "bilet_linki": "https://biletinial.com/tr-tr/muzik/milli-reasurans-orkestrasi-30yil-konseri",
-   "kaynak": "biletinial",
-   "kaynak_id": "75386",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/milli-reasurans-orkestrasi-30yil-konseri-20261023164956edba00471c7d4be497abe64f4f2bc8d2.jpg",
-   "cekilme_zamani": "2026-12-13 20:43",
-   "diger_linkler": [],
-   "puan": 5.0,
-   "neden": [
-    "büyük mekan",
     "haftada tek gece"
    ]
   },
@@ -182,56 +143,11 @@
    "kaynak": "paribu",
    "kaynak_id": "elizabeth-costello",
    "gorsel": "https://cdn.paribupass.com/web_event_detail_desktop/01a21d65-fe31-77a2-a4c0-6a2ec6a465d8/elizabeth-costello-oyun-afisi-2880-1536.webp",
-   "cekilme_zamani": "2026-12-13 20:43",
+   "cekilme_zamani": "2026-12-13 21:15",
    "diger_linkler": [],
    "puan": 4.5,
    "neden": [
     "bilinen mekan",
-    "haftada tek gece"
-   ]
-  },
-  {
-   "tarih": "2026-12-13",
-   "saat": "20:30",
-   "baslik": "Salih Bademci - Sesler",
-   "kategori": "Tiyatro",
-   "mekan": "Leyla Gencer Opera ve Sanat Merkezi",
-   "semt": "Bakırköy",
-   "fiyat_baslangic": 1600,
-   "bilet_linki": "https://www.biletix.com/etkinlik/5YS3N/TURKIYE/tr/art-salih-bademci-sesler-13-12-2026-istanbul",
-   "kaynak": "biletix",
-   "kaynak_id": "5YS3N",
-   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/salihbademcietknlk470110156-25su.jpg",
-   "cekilme_zamani": "2026-12-13 20:42",
-   "diger_linkler": [],
-   "puan": 4.5,
-   "neden": [
-    "bilinen mekan",
-    "haftada tek gece"
-   ]
-  },
-  {
-   "tarih": "2026-12-13",
-   "saat": "20:30",
-   "baslik": "Aşk Hikayen Düşmüş",
-   "kategori": "Tiyatro",
-   "mekan": "Kadıköy Eğitim Sahnesi ",
-   "semt": "Kadıköy",
-   "fiyat_baslangic": 2192.0,
-   "bilet_linki": "https://www.biletix.com/etkinlik/5D837/TURKIYE/tr/art-ask-hikayen-dusmus-13-12-2026-istanbul",
-   "kaynak": "biletix",
-   "kaynak_id": "5D837",
-   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5D793-askhikayenbu26.png",
-   "cekilme_zamani": "2026-12-13 20:42",
-   "diger_linkler": [
-    {
-     "kaynak": "biletinial",
-     "link": "https://biletinial.com/tr-tr/tiyatro/ask-hikayen-dusmus"
-    }
-   ],
-   "puan": 4.0,
-   "neden": [
-    "2 sitede satışta",
     "haftada tek gece"
    ]
   },
@@ -247,7 +163,7 @@
    "kaynak": "passo",
    "kaynak_id": "14285320",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-13 20:43",
+   "cekilme_zamani": "2026-12-13 21:16",
    "diger_linkler": [],
    "puan": 1.5,
    "neden": []
@@ -255,22 +171,19 @@
   {
    "tarih": "2026-12-13",
    "saat": "20:30",
-   "baslik": "Pınar Fidan Stand Up",
+   "baslik": "Kadıköy Falan Stand Up Gecesi",
    "kategori": "Stand-up",
-   "mekan": "Moda Sahnesi",
+   "mekan": "Entropi Sahne",
    "semt": "Kadıköy",
-   "fiyat_baslangic": 1108.0,
-   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/pinar-fidan-stand-up-modasahne",
-   "kaynak": "biletinial",
-   "kaynak_id": "31084",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/pinar-fidan-stand-up-20253617267070cd7b86b214139ac1a41c0d33f486e.jpg",
-   "cekilme_zamani": "2026-12-13 20:43",
+   "fiyat_baslangic": 200,
+   "bilet_linki": "https://www.biletix.com/etkinlik/6YD16/TURKIYE/tr/art-kadikoy-falan-stand-up-gecesi-13-12-2026-istanbul",
+   "kaynak": "biletix",
+   "kaynak_id": "6YD16",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/6YD16-31226.png",
+   "cekilme_zamani": "2026-12-13 21:15",
    "diger_linkler": [],
-   "puan": 4.5,
-   "neden": [
-    "bilinen mekan",
-    "haftada tek gece"
-   ]
+   "puan": 1.5,
+   "neden": []
   },
   {
    "tarih": "2026-12-13",
@@ -284,7 +197,7 @@
    "kaynak": "passo",
    "kaynak_id": "13748334",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-13 20:43",
+   "cekilme_zamani": "2026-12-13 21:16",
    "diger_linkler": [],
    "puan": 1.5,
    "neden": []
@@ -301,7 +214,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5PH72",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/cevizadam-11-8-26-.png",
-   "cekilme_zamani": "2026-12-13 20:42",
+   "cekilme_zamani": "2026-12-13 21:14",
    "diger_linkler": [],
    "puan": 2.0,
    "neden": [
@@ -322,7 +235,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "yeni-yil-masali",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-13 20:43",
+   "cekilme_zamani": "2026-12-13 21:16",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -348,7 +261,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "degisim-donusum",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-13 20:43",
+   "cekilme_zamani": "2026-12-13 21:16",
    "diger_linkler": [],
    "puan": 5.5,
    "neden": [
@@ -368,7 +281,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "dear-new-year-jamie-s",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-13 20:43",
+   "cekilme_zamani": "2026-12-13 21:16",
    "diger_linkler": [],
    "puan": 4.5,
    "neden": [
@@ -387,7 +300,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "new-balance-presents-unseen-kids-tour",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-13 20:43",
+   "cekilme_zamani": "2026-12-13 21:16",
    "diger_linkler": [],
    "puan": 4.0,
    "neden": [
@@ -406,7 +319,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "new-balance-presents-unseen-extreme-tour",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-13 20:43",
+   "cekilme_zamani": "2026-12-13 21:16",
    "diger_linkler": [],
    "puan": 4.0,
    "neden": [
@@ -425,30 +338,13 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "dear-new-year-vol-2",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-13 20:43",
+   "cekilme_zamani": "2026-12-13 21:16",
    "diger_linkler": [],
    "puan": 1.5,
    "neden": [
     "büyük mekan",
     "haftada 8 seans"
    ]
-  },
-  {
-   "tarih": "2026-12-13",
-   "saat": "20:30",
-   "baslik": "Kadıköy Falan Stand Up Gecesi",
-   "kategori": "Stand-up",
-   "mekan": "Entropi Sahne",
-   "semt": "Kadıköy",
-   "fiyat_baslangic": 200,
-   "bilet_linki": "https://www.biletix.com/etkinlik/6YD16/TURKIYE/tr/art-kadikoy-falan-stand-up-gecesi-13-12-2026-istanbul",
-   "kaynak": "biletix",
-   "kaynak_id": "6YD16",
-   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/6YD16-31226.png",
-   "cekilme_zamani": "2026-12-13 20:43",
-   "diger_linkler": [],
-   "puan": 1.5,
-   "neden": []
   }
  ]
 }

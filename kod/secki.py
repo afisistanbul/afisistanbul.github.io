@@ -22,7 +22,7 @@ import sys
 
 from ortak import IST, tr_kucuk
 
-KOTA = {"Konser": 6, "Tiyatro": 4, "Stand-up": 3, "Dans": 2, "Çocuk": 2, "Gece / DJ": 2, "Festival": 1}
+KOTA = {"Konser": 8, "Tiyatro": 4, "Stand-up": 3, "Dans": 2, "Çocuk": 2, "Gece / DJ": 2, "Festival": 1}
 SIRA = ["Konser", "Tiyatro", "Stand-up", "Dans", "Çocuk", "Gece / DJ", "Festival"]
 MEKAN_BASINA = 1
 SEMT_BASINA = 3
@@ -125,17 +125,29 @@ def secki(etkinlikler, tarih):
         if s:
             semt_say[s] += 1
     secilen.sort(key=lambda x: (SIRA.index(x["kategori"]) if x["kategori"] in SIRA else 99, x.get("saat") or "99"))
-    return secilen, len(gunun)
+    secilen_idler = {id(e) for e in secilen}
+    yedek = [e for e in adaylar if id(e) not in secilen_idler and e["puan"] >= EN_DUSUK_PUAN
+             and sade_baslik(e["baslik"]) not in gorulen][:15]
+    return secilen, len(gunun), yedek
 
 
 def main():
-    tarih = sys.argv[1] if len(sys.argv) > 1 else dt.datetime.now(IST).strftime("%Y-%m-%d")
+    if len(sys.argv) > 1:
+        tarihler = sys.argv[1:]
+    else:   # bugün ve yarın
+        bugun = dt.datetime.now(IST).date()
+        tarihler = [bugun.isoformat(), (bugun + dt.timedelta(days=1)).isoformat()]
+    for tarih in tarihler:
+        tek_gun(tarih)
+
+
+def tek_gun(tarih):
     with open(os.path.join(os.path.dirname(__file__), "data", "etkinlikler.json"), encoding="utf-8") as f:
         etkinlikler = json.load(f)
-    secilen, toplam = secki(etkinlikler, tarih)
+    secilen, toplam, yedek = secki(etkinlikler, tarih)
     os.makedirs(CIKTI_KLASORU, exist_ok=True)
     with open(os.path.join(CIKTI_KLASORU, f"{tarih}.json"), "w", encoding="utf-8") as f:
-        json.dump({"tarih": tarih, "toplam_etkinlik": toplam, "secilen": secilen}, f, ensure_ascii=False, indent=1)
+        json.dump({"tarih": tarih, "toplam_etkinlik": toplam, "secilen": secilen, "yedek": yedek}, f, ensure_ascii=False, indent=1)
     print(f"{tarih}: {toplam} etkinlik içinden {len(secilen)} seçildi")
     son = None
     for e in secilen:

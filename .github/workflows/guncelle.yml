@@ -31,15 +31,19 @@ jobs:
         run: |
           python calistir.py 7
           python site/olustur.py
+          python secki.py
+          python site/secki_sayfa.py
 
       - name: Siteyi yerine koy
-        run: cp kod/site/index.html index.html
+        run: |
+          cp kod/site/index.html index.html
+          cp kod/site/secki.html secki.html
 
       - name: Değişiklikleri kaydet
         run: |
           git config user.name "afis-istanbul-bot"
           git config user.email "afis-istanbul-bot@users.noreply.github.com"
-          git add index.html kod/data
+          git add index.html secki.html kod/data
           if git diff --cached --quiet; then
             echo "Değişiklik yok."
           else

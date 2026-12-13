@@ -17,6 +17,7 @@ import paribu
 import sehirtiyatrolari
 import tersane
 import manuel
+import passo
 import zorlu
 from ortak import ALANLAR, IST
 from tekillestir import tekillestir
@@ -24,7 +25,7 @@ from tekillestir import tekillestir
 OKUYUCULAR = {
     "biletix": biletix.oku, "bugece": bugece.oku, "biletinial": biletinial.oku, "paribu": paribu.oku,
     "zorlupsm": zorlu.oku, "tersane": tersane.oku, "sehirtiyatrolari": sehirtiyatrolari.oku,
-    "manuel": manuel.oku,
+    "passo": passo.oku, "manuel": manuel.oku,
 }
 
 

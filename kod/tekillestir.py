@@ -9,7 +9,7 @@ from difflib import SequenceMatcher
 
 from ortak import tr_kucuk
 
-ONCELIK = ["manuel", "zorlupsm", "sehirtiyatrolari", "tersane", "paribu", "biletix", "biletinial", "bugece"]
+ONCELIK = ["manuel", "zorlupsm", "sehirtiyatrolari", "tersane", "paribu", "passo", "biletix", "biletinial", "bugece"]
 KATEGORI_ONCELIK = ["Stand-up", "Çocuk", "Dans", "Tiyatro", "Konser", "Festival", "Gece / DJ"]
 
 

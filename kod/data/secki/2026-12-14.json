@@ -1,27 +1,7 @@
 {
  "tarih": "2026-12-14",
- "toplam_etkinlik": 35,
+ "toplam_etkinlik": 30,
  "secilen": [
-  {
-   "tarih": "2026-12-14",
-   "saat": "20:00",
-   "baslik": "Lirik ve Romantik Ezgiler",
-   "kategori": "Konser",
-   "mekan": "AKM Çok Amaçlı Salon",
-   "semt": null,
-   "fiyat_baslangic": 450.01,
-   "bilet_linki": "https://biletinial.com/tr-tr/muzik/lirik-ve-romantik-ezgiler-akm",
-   "kaynak": "biletinial",
-   "kaynak_id": "76954",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/lirik-ve-romantik-ezgiler-akm-20261130132837a11ada49f41d4e1685aeada96bcd9ded.jpg",
-   "cekilme_zamani": "2026-12-14 15:12",
-   "diger_linkler": [],
-   "puan": 5.5,
-   "neden": [
-    "büyük mekan",
-    "haftada tek gece"
-   ]
-  },
   {
    "tarih": "2026-12-14",
    "saat": "20:30",
@@ -34,7 +14,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "60984",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kayhan-kalhor-erdal-erzincan-20259231771149f762acf23f471a9afd9676bdd9cfb9.jpg",
-   "cekilme_zamani": "2026-12-14 15:12",
+   "cekilme_zamani": "2026-12-14 20:14",
    "diger_linkler": [],
    "puan": 1.5,
    "neden": []
@@ -51,7 +31,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "saffet-emre-tonguc-la-saray-ve-muze-geceleri-dear-new-year-vol2-curated-cheers",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-14 15:12",
+   "cekilme_zamani": "2026-12-14 20:14",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -77,7 +57,7 @@
    "kaynak": "passo",
    "kaynak_id": "13928319",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/aydinlikevler-13-10-26su.png",
-   "cekilme_zamani": "2026-12-14 15:13",
+   "cekilme_zamani": "2026-12-14 20:14",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -103,7 +83,7 @@
    "kaynak": "passo",
    "kaynak_id": "13908321",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/esyanintabiati.png",
-   "cekilme_zamani": "2026-12-14 15:13",
+   "cekilme_zamani": "2026-12-14 20:14",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -129,7 +109,7 @@
    "kaynak": "paribu",
    "kaynak_id": "kirli-sepeti",
    "gorsel": "https://cdn.paribupass.com/web_event_detail_desktop/01a19699-7e93-7a0d-859a-e5698570f155/Kirli Sepeti 2880x1536.jpg",
-   "cekilme_zamani": "2026-12-14 15:12",
+   "cekilme_zamani": "2026-12-14 20:14",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -144,23 +124,6 @@
   },
   {
    "tarih": "2026-12-14",
-   "saat": "20:00",
-   "baslik": "Beşiktaş Stand-up Gecesi - Boğaziçi Komedi Kulübü",
-   "kategori": "Stand-up",
-   "mekan": "Maltica Gastro Pub",
-   "semt": null,
-   "fiyat_baslangic": 280.0,
-   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/besiktas-stand-up-gecesi-bogazici-komedi-kulubu",
-   "kaynak": "biletinial",
-   "kaynak_id": "43927",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/besiktas-stand-up-gecesi-bogazici-komedi-kulubu-2026103120308e5568282292b4d1a9f836216d89260d1.jpg",
-   "cekilme_zamani": "2026-12-14 15:12",
-   "diger_linkler": [],
-   "puan": 1.5,
-   "neden": []
-  },
-  {
-   "tarih": "2026-12-14",
    "saat": "20:30",
    "baslik": "Stand Up Gecesi - Haydaaa Mehmet Mayda",
    "kategori": "Stand-up",
@@ -171,7 +134,7 @@
    "kaynak": "passo",
    "kaynak_id": "14277319",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-14 15:13",
+   "cekilme_zamani": "2026-12-14 20:14",
    "diger_linkler": [],
    "puan": 1.5,
    "neden": []
@@ -188,7 +151,7 @@
    "kaynak": "bugece",
    "kaynak_id": "6b0d6931388609001912292a",
    "gorsel": "https://cdn.bugece.co/cf0b6946-08ad-4263-a0a8-56e9d54648eb",
-   "cekilme_zamani": "2026-12-14 15:12",
+   "cekilme_zamani": "2026-12-14 20:13",
    "diger_linkler": [],
    "puan": 2.5,
    "neden": [
@@ -209,7 +172,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "ilker-ayrikla-gercekler-acidir",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ilker-ayrikla-gercekler-acidir-202611513419b614ad82bb1d4c6f9e257f7cec55f19c.jpg",
-   "cekilme_zamani": "2026-12-14 15:12",
+   "cekilme_zamani": "2026-12-14 20:14",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -235,7 +198,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "baba",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/55G08_bb_914.png",
-   "cekilme_zamani": "2026-12-14 15:12",
+   "cekilme_zamani": "2026-12-14 20:14",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -264,7 +227,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "ibrahim-selim-ile-bu-gece-100-studio",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-14 15:12",
+   "cekilme_zamani": "2026-12-14 20:14",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -272,31 +235,6 @@
     }
    ],
    "puan": 6.0,
-   "neden": [
-    "büyük mekan",
-    "2 sitede satışta"
-   ]
-  },
-  {
-   "tarih": "2026-12-14",
-   "saat": "15:00",
-   "baslik": "İbrahim Selim İle Bu Gece",
-   "kategori": "Stand-up",
-   "mekan": "Zorlu PSM - %100 Studıo",
-   "semt": "Beşiktaş",
-   "fiyat_baslangic": null,
-   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/ibrahim-selim-bu-gece-standup-bilet-zorlupsm/14428321",
-   "kaynak": "zorlupsm",
-   "kaynak_id": "ibrahim-selim-ile-bu-gece-100-studio",
-   "gorsel": null,
-   "cekilme_zamani": "2026-12-14 15:12",
-   "diger_linkler": [
-    {
-     "kaynak": "passo",
-     "link": "https://www.passo.com.tr/tr/etkinlik/ibrahim-selim-bu-gece-standup-bilet-zorlupsm/14428321"
-    }
-   ],
-   "puan": 5.5,
    "neden": [
     "büyük mekan",
     "2 sitede satışta"
@@ -314,7 +252,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "dear-new-year-charlie-nin-cikolata-fabrikasi",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-14 15:12",
+   "cekilme_zamani": "2026-12-14 20:14",
    "diger_linkler": [],
    "puan": 5.5,
    "neden": [
@@ -334,12 +272,31 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "stand-up-aysegul-dogan",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-14 15:12",
+   "cekilme_zamani": "2026-12-14 20:14",
    "diger_linkler": [],
    "puan": 5.5,
    "neden": [
     "büyük mekan",
     "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-14",
+   "saat": "15:00",
+   "baslik": "İbrahim Selim İle Bu Gece",
+   "kategori": "Stand-up",
+   "mekan": "Zorlu PSM - %100 Studıo",
+   "semt": "Beşiktaş",
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/ibrahim-selim-bu-gece-standup-bilet-zorlupsm/14428321",
+   "kaynak": "zorlupsm",
+   "kaynak_id": "ibrahim-selim-ile-bu-gece-100-studio",
+   "gorsel": null,
+   "cekilme_zamani": "2026-12-14 20:14",
+   "diger_linkler": [],
+   "puan": 4.0,
+   "neden": [
+    "büyük mekan"
    ]
   },
   {
@@ -354,7 +311,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5FPAV",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5FPAV-BU27.png",
-   "cekilme_zamani": "2026-12-14 15:11",
+   "cekilme_zamani": "2026-12-14 20:13",
    "diger_linkler": [],
    "puan": 3.5,
    "neden": [
@@ -373,7 +330,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "74265",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/oradan-bakinca-mutluyuz-20261123202116aef6c49ee91e4b8cb797be9c93d51568.jpg",
-   "cekilme_zamani": "2026-12-14 15:12",
+   "cekilme_zamani": "2026-12-14 20:14",
    "diger_linkler": [],
    "puan": 3.0,
    "neden": [
@@ -392,49 +349,11 @@
    "kaynak": "biletix",
    "kaynak_id": "5EFCD",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5EF9E-nazmbu26.png",
-   "cekilme_zamani": "2026-12-14 15:11",
+   "cekilme_zamani": "2026-12-14 20:12",
    "diger_linkler": [],
    "puan": 2.5,
    "neden": [
     "haftada tek gece"
-   ]
-  },
-  {
-   "tarih": "2026-12-14",
-   "saat": "20:00",
-   "baslik": "Aksak Deliryum",
-   "kategori": "Tiyatro",
-   "mekan": "Fitaş Dünya Büyük Salon",
-   "semt": null,
-   "fiyat_baslangic": 831.0,
-   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/aksak-deliryum",
-   "kaynak": "biletinial",
-   "kaynak_id": "76284",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/aksak-deliryum-20261232124483610c58e4d1d451baf870833fe6cb416.jpg",
-   "cekilme_zamani": "2026-12-14 15:12",
-   "diger_linkler": [],
-   "puan": 2.5,
-   "neden": [
-    "haftada tek gece"
-   ]
-  },
-  {
-   "tarih": "2026-12-14",
-   "saat": "20:00",
-   "baslik": "Dönüşüm - Franz Kafka",
-   "kategori": "Tiyatro",
-   "mekan": "Trump Sahne",
-   "semt": "Şişli",
-   "fiyat_baslangic": 643.0,
-   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/donusum-franz-kafka-tiyatro-",
-   "kaynak": "biletinial",
-   "kaynak_id": "68653",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/donusum-franz-kafka-tiyatro-20269102049338b42c93443c44e9da3bb65732fb3037b.jpg",
-   "cekilme_zamani": "2026-12-14 15:12",
-   "diger_linkler": [],
-   "puan": 2.5,
-   "neden": [
-    "bilinen mekan"
    ]
   },
   {
@@ -449,7 +368,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5BPB9",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/cambazincenazesi_3BPS5_24_10.jpg",
-   "cekilme_zamani": "2026-12-14 15:10",
+   "cekilme_zamani": "2026-12-14 20:12",
    "diger_linkler": [],
    "puan": 2.5,
    "neden": [
@@ -468,7 +387,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "64182",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/en-iyi-ikinci-20261291627869a3811fb2474d278901074cfde42485.jpg",
-   "cekilme_zamani": "2026-12-14 15:12",
+   "cekilme_zamani": "2026-12-14 20:14",
    "diger_linkler": [],
    "puan": 2.5,
    "neden": [
@@ -487,7 +406,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "50443",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/metamorfoz-20251112173657c76aff071e3543638655b862b358fa5f.jpg",
-   "cekilme_zamani": "2026-12-14 15:12",
+   "cekilme_zamani": "2026-12-14 20:14",
    "diger_linkler": [],
    "puan": 2.5,
    "neden": [
@@ -506,11 +425,50 @@
    "kaynak": "biletinial",
    "kaynak_id": "29050",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/quasimodo-notre-damein-kamburu-2025131192374281274c5a1455e89df8a1ac5c71988.jpg",
-   "cekilme_zamani": "2026-12-14 15:12",
+   "cekilme_zamani": "2026-12-14 20:14",
    "diger_linkler": [],
    "puan": 2.5,
    "neden": [
     "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-14",
+   "saat": "20:30",
+   "baslik": "Teklif",
+   "kategori": "Tiyatro",
+   "mekan": "Kozzy KM Gönül Ülkü Gazanfer Özcan Sahnesi",
+   "semt": "Kadıköy",
+   "fiyat_baslangic": 1100.0,
+   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/teklif",
+   "kaynak": "biletinial",
+   "kaynak_id": "76570",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/teklif-2026111813940a1ceabcc6b04fa49488c383599a2a0f.jpg",
+   "cekilme_zamani": "2026-12-14 20:14",
+   "diger_linkler": [],
+   "puan": 2.5,
+   "neden": [
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-14",
+   "saat": "17:00",
+   "baslik": "Dear New Year Vol. 2",
+   "kategori": "Festival",
+   "mekan": "Zorlu PSM",
+   "semt": "Beşiktaş",
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.zorlupsm.com/etkinlikler/dear-new-year-vol-2?p=46d9b776-030a-4459-96e2-6a3d77eef83b",
+   "kaynak": "zorlupsm",
+   "kaynak_id": "dear-new-year-vol-2",
+   "gorsel": null,
+   "cekilme_zamani": "2026-12-14 20:14",
+   "diger_linkler": [],
+   "puan": 1.5,
+   "neden": [
+    "büyük mekan",
+    "haftada 8 seans"
    ]
   }
  ]

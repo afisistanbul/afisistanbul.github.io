@@ -2,8 +2,9 @@ name: Etkinlikleri güncelle
 
 on:
   schedule:
-    # Saatler UTC: 03:40, 09:40, 15:40 = İstanbul 06:40, 12:40, 18:40
-    - cron: "40 3,9,15 * * *"   # İstanbul 06:40, 12:40, 18:40
+    # Saatler UTC. GitHub yoğun saatlerde 1-2 saat geciktirebildiği için sabah çalışması erken.
+    - cron: "5 2 * * *"         # İstanbul 05:05
+    - cron: "40 9,15 * * *"     # İstanbul 12:40, 18:40
   workflow_dispatch: {}   # GitHub'da "Run workflow" ile elle de çalıştırılabilir
 
 permissions:
@@ -37,7 +38,9 @@ jobs:
           python calistir.py 7
           python site/olustur.py
           python secki.py
+          mkdir -p site/story && cp -r ../story/. site/story/ 2>/dev/null || true
           python story/uret.py || echo "UYARI: story kartları üretilemedi"
+          python story/carousel.py || echo "UYARI: carousel üretilemedi"
           python site/secki_sayfa.py
 
       - name: Siteyi yerine koy

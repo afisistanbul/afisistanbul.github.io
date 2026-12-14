@@ -40,6 +40,23 @@ def story_bolumu(tarih):
     return f'<h3>Story kartları <span>(dokunarak indir, sırayla paylaş)</span></h3><div class="kartlar">{ogeler}</div>'
 
 
+def carousel_bolumu():
+    kok = os.path.join(KOK, "site", "story")
+    if not os.path.isdir(kok):
+        return ""
+    parcalar = []
+    for on_ek, baslik in (("hafta-", "Haftalık carousel (pazartesi)"), ("haftasonu-", "Hafta sonu carousel'i: Çıkıyor muyuz? (perşembe)")):
+        klasorler = sorted(d for d in os.listdir(kok) if d.startswith(on_ek))
+        if not klasorler:
+            continue
+        d = klasorler[-1]
+        dosyalar = sorted(f for f in os.listdir(os.path.join(kok, d)) if f.endswith(".png"))
+        ogeler = "".join(f'<a href="story/{d}/{f}" download="afis-{d}-{f}"><img src="story/{d}/{f}" alt="Carousel sayfası {f[:-4]}" loading="lazy"></a>'
+                         for f in dosyalar)
+        parcalar.append(f'<h3>{baslik} <span>({len(dosyalar)} sayfa, sırayla tek gönderide paylaş)</span></h3><div class="kartlar">{ogeler}</div>')
+    return ("<h2>Carousel'ler</h2>" + "".join(parcalar)) if parcalar else ""
+
+
 def gun_bolumu(veri):
     s = [f'<h2>{tarih_yaz(veri["tarih"])} <span>{veri["toplam_etkinlik"]} etkinlik içinden {len(veri["secilen"])} seçildi</span></h2>',
          story_bolumu(veri["tarih"]),
@@ -85,6 +102,7 @@ h3 span{{font-weight:500;font-size:13px}}
 <main>
 <div class="not">Değiştirmek istediğin bir şey varsa Claude'a yaz, örneğin: <b>"Kayhan Kalhor'u ekle, buz patenini çıkar"</b>.</div>
 {"".join(bolumler) or "<p>Henüz seçki yok.</p>"}
+{carousel_bolumu()}
 </main></body></html>"""
     with open(os.path.join(KOK, "site", "secki.html"), "w", encoding="utf-8") as f:
         f.write(sayfa)

@@ -14,8 +14,9 @@
    "kaynak": "passo",
    "kaynak_id": "14398352",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/03122026100937-1920x1080.jpg?w=760&h=400",
-   "cekilme_zamani": "2026-12-15 03:39",
+   "cekilme_zamani": "2026-12-15 03:46",
    "diger_linkler": [],
+   "diger_gorseller": [],
    "puan": 2.5,
    "neden": [
     "haftada tek gece"
@@ -33,8 +34,9 @@
    "kaynak": "biletinial",
    "kaynak_id": "77442",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/istanbulda-seb-i-arus-yansimalar-2026128135435db72e7efbf3448e2aa6972aede620073.png",
-   "cekilme_zamani": "2026-12-15 03:39",
+   "cekilme_zamani": "2026-12-15 03:45",
    "diger_linkler": [],
+   "diger_gorseller": [],
    "puan": 2.5,
    "neden": [
     "haftada tek gece"
@@ -52,8 +54,9 @@
    "kaynak": "biletinial",
    "kaynak_id": "56375",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/nagmekr-istanbul-devlet-turk-muzigi-toplulugu-20261214113526b479ab59708f40d38fc5f9aa1270383b.jpg",
-   "cekilme_zamani": "2026-12-15 03:39",
+   "cekilme_zamani": "2026-12-15 03:45",
    "diger_linkler": [],
+   "diger_gorseller": [],
    "puan": 2.5,
    "neden": [
     "haftada tek gece"
@@ -71,8 +74,9 @@
    "kaynak": "biletix",
    "kaynak_id": "5CRSL",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/crr16aralik-26su.png",
-   "cekilme_zamani": "2026-12-15 03:37",
+   "cekilme_zamani": "2026-12-15 03:44",
    "diger_linkler": [],
+   "diger_gorseller": [],
    "puan": 5.5,
    "neden": [
     "büyük mekan",
@@ -91,8 +95,9 @@
    "kaynak": "biletinial",
    "kaynak_id": "70096",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/topragin-sesi-20261127234716d061e4dfd8b14be9a9e7abac0240fc23.jpg",
-   "cekilme_zamani": "2026-12-15 03:39",
+   "cekilme_zamani": "2026-12-15 03:45",
    "diger_linkler": [],
+   "diger_gorseller": [],
    "puan": 5.5,
    "neden": [
     "büyük mekan",
@@ -111,8 +116,9 @@
    "kaynak": "biletix",
    "kaynak_id": "5KAKH",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5KAKH-BU27.png",
-   "cekilme_zamani": "2026-12-15 03:37",
+   "cekilme_zamani": "2026-12-15 03:44",
    "diger_linkler": [],
+   "diger_gorseller": [],
    "puan": 4.5,
    "neden": [
     "bilinen mekan",
@@ -131,8 +137,9 @@
    "kaynak": "biletix",
    "kaynak_id": "5BA09",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5BA09-ecgunduz-1920.png",
-   "cekilme_zamani": "2026-12-15 03:37",
+   "cekilme_zamani": "2026-12-15 03:44",
    "diger_linkler": [],
+   "diger_gorseller": [],
    "puan": 5.5,
    "neden": [
     "büyük mekan",
@@ -151,12 +158,15 @@
    "kaynak": "biletix",
    "kaynak_id": "5O262",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5O262-BU27.png",
-   "cekilme_zamani": "2026-12-15 03:38",
+   "cekilme_zamani": "2026-12-15 03:44",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
      "link": "https://biletinial.com/tr-tr/muzik/onur-turan-una-voice-mille-mondi"
     }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/onur-turan-una-voice-mille-mondi-2026111217341b5addf74dd994a93b229745ca4e8c758.jpg"
    ],
    "puan": 4.0,
    "neden": [
@@ -176,7 +186,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "kel-diva",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/55GB2-26su.png",
-   "cekilme_zamani": "2026-12-15 03:39",
+   "cekilme_zamani": "2026-12-15 03:45",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -186,6 +196,10 @@
      "kaynak": "biletix",
      "link": "https://www.biletix.com/etkinlik/55GB2/TURKIYE/tr/art-kel-diva-16-12-2026-istanbul"
     }
+   ],
+   "diger_gorseller": [
+    "https://image.passo.com.tr/api/r/tr/p/event/10112026155557-213.jpg?w=760&h=400",
+    "https://www.zorlupsm.com/medium/Activity/Image/9c71ff09-7dce-4c3f-98c4-df74fd48e1a9"
    ],
    "puan": 8.5,
    "neden": [
@@ -206,7 +220,7 @@
    "kaynak": "paribu",
    "kaynak_id": "elma-labrador-cimen",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5PS27normal.png",
-   "cekilme_zamani": "2026-12-15 03:39",
+   "cekilme_zamani": "2026-12-15 03:45",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -216,6 +230,10 @@
      "kaynak": "biletinial",
      "link": "https://biletinial.com/tr-tr/tiyatro/elma-labrador-cimen"
     }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/elma-labrador-cimen-202610131540375e6a9caf053646ab93a13d9e039767bc.jpg",
+    "https://cdn.paribupass.com/web_event_detail_desktop/01a19712-fc89-7077-96eb-01c9fcc0cecb/ELC 2880x1536.jpg"
    ],
    "puan": 7.5,
    "neden": [
@@ -236,7 +254,7 @@
    "kaynak": "passo",
    "kaynak_id": "14502320",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5GMOE-ruhS2-1920.png",
-   "cekilme_zamani": "2026-12-15 03:39",
+   "cekilme_zamani": "2026-12-15 03:46",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -246,6 +264,10 @@
      "kaynak": "biletinial",
      "link": "https://biletinial.com/tr-tr/tiyatro/ruh-salatasi"
     }
+   ],
+   "diger_gorseller": [
+    "https://image.passo.com.tr/api/r/tr/p/event/08122026225552-1920x1080.png?w=760&h=400",
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ruh-salatasi-202682711429e09fb8f894e4044b83cdabda8864ff3.jpg"
    ],
    "puan": 5.5,
    "neden": [
@@ -265,12 +287,15 @@
    "kaynak": "biletix",
    "kaynak_id": "5PD63",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5PD63-6-11-26su.png",
-   "cekilme_zamani": "2026-12-15 03:38",
+   "cekilme_zamani": "2026-12-15 03:44",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
      "link": "https://biletinial.com/tr-tr/tiyatro/ozkan-sagin-hayret-nasil-yasiyorum"
     }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozkan-sagin-hayret-nasil-yasiyorum-202611516524978892b493c704f6da79dd3e22ce90e0a.jpeg"
    ],
    "puan": 5.0,
    "neden": [
@@ -291,8 +316,9 @@
    "kaynak": "biletinial",
    "kaynak_id": "33235",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kadikoy-stand-up-gecesi-bogazici-komedi-kulubu-20261051633196b8cb3d5232a4cfb99d79296eadb276a.jpg",
-   "cekilme_zamani": "2026-12-15 03:39",
+   "cekilme_zamani": "2026-12-15 03:45",
    "diger_linkler": [],
+   "diger_gorseller": [],
    "puan": 2.5,
    "neden": [
     "haftada tek gece"
@@ -310,12 +336,15 @@
    "kaynak": "passo",
    "kaynak_id": "13750324",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/27042026213051-beycrsm2030.png?w=760&h=400",
-   "cekilme_zamani": "2026-12-15 03:39",
+   "cekilme_zamani": "2026-12-15 03:46",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
      "link": "https://biletinial.com/tr-tr/tiyatro/beyoglu-stand-up-acik-mikrofon-gecesi"
     }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/beyoglu-stand-up-acik-mikrofon-gecesi-20251113929498a8497fd964c48749f1704227cffd3a5.jpg"
    ],
    "puan": 4.0,
    "neden": [
@@ -335,12 +364,15 @@
    "kaynak": "passo",
    "kaynak_id": "12622347",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/17092026140108-acikmikrofon.jpg?w=760&h=400",
-   "cekilme_zamani": "2026-12-15 03:39",
+   "cekilme_zamani": "2026-12-15 03:46",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
      "link": "https://biletinial.com/tr-tr/tiyatro/kadikoy-acik-mikrofon-stand-up"
     }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kadikoy-acik-mikrofon-stand-up-202691617056c1c32864b7dd43d1850f2b52414d48ae.jpeg"
    ],
    "puan": 3.0,
    "neden": [
@@ -359,8 +391,9 @@
    "kaynak": "biletinial",
    "kaynak_id": "71943",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/lego-ve-resimle-gelecegi-tasarliyorum-yas-grubu-4-7-202611261656598cdb1965849141549900025bbb33b747.jpg",
-   "cekilme_zamani": "2026-12-15 03:39",
+   "cekilme_zamani": "2026-12-15 03:45",
    "diger_linkler": [],
+   "diger_gorseller": [],
    "puan": 5.0,
    "neden": [
     "büyük mekan",
@@ -379,8 +412,9 @@
    "kaynak": "bugece",
    "kaynak_id": "6b12d48c31f740874cbd5fa6",
    "gorsel": "https://cdn.bugece.co/5cb979a0-972a-4bac-9176-260e526d832a",
-   "cekilme_zamani": "2026-12-15 03:38",
+   "cekilme_zamani": "2026-12-15 03:45",
    "diger_linkler": [],
+   "diger_gorseller": [],
    "puan": 2.5,
    "neden": [
     "haftada tek gece"
@@ -398,8 +432,9 @@
    "kaynak": "bugece",
    "kaynak_id": "6b0ffba0feaa7e4fada2d9cb",
    "gorsel": "https://cdn.bugece.co/ae072f65-a221-427d-8210-2f51a3713938",
-   "cekilme_zamani": "2026-12-15 03:38",
+   "cekilme_zamani": "2026-12-15 03:45",
    "diger_linkler": [],
+   "diger_gorseller": [],
    "puan": 2.0,
    "neden": [
     "haftada tek gece"
@@ -419,7 +454,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "saticinin-olumu",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/55GA6_19201080.png",
-   "cekilme_zamani": "2026-12-15 03:39",
+   "cekilme_zamani": "2026-12-15 03:45",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -429,6 +464,10 @@
      "kaynak": "biletix",
      "link": "https://www.biletix.com/etkinlik/55GAG/TURKIYE/tr/art-saticinin-olumu-16-12-2026-istanbul"
     }
+   ],
+   "diger_gorseller": [
+    "https://image.passo.com.tr/api/r/tr/p/event/09032026130930-passo_so.jpg?w=760&h=400",
+    "https://www.zorlupsm.com/medium/Activity/Image/6d59d762-5288-4edb-a74a-3d71a6885558"
    ],
    "puan": 7.5,
    "neden": [
@@ -448,12 +487,15 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "unforgettables-by-cemil-new-year-comes",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/05102023121757-cml_1920x1080_psso.png?w=760&h=400",
-   "cekilme_zamani": "2026-12-15 03:39",
+   "cekilme_zamani": "2026-12-15 03:45",
    "diger_linkler": [
     {
      "kaynak": "passo",
      "link": "https://www.passo.com.tr/tr/etkinlik/unforgettables-by-cemil-new-year-comes-zorlupsm-touche/13635320"
     }
+   ],
+   "diger_gorseller": [
+    "https://www.zorlupsm.com/_assets/images/Logo2-black.svg"
    ],
    "puan": 7.0,
    "neden": [
@@ -474,8 +516,9 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "dear-new-year-oner-karacuha-quartet-feat-dipnot",
    "gorsel": "https://www.zorlupsm.com/medium/Activity/Image/a799d624-2e3d-4382-a205-3ce0fcc81f7a",
-   "cekilme_zamani": "2026-12-15 03:39",
+   "cekilme_zamani": "2026-12-15 03:45",
    "diger_linkler": [],
+   "diger_gorseller": [],
    "puan": 5.5,
    "neden": [
     "büyük mekan",
@@ -494,8 +537,9 @@
    "kaynak": "biletinial",
    "kaynak_id": "76962",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/pisman-olmazsincom-20261129111739b93d1e6c9e2d4addaf72d175e3a57465.jpeg",
-   "cekilme_zamani": "2026-12-15 03:39",
+   "cekilme_zamani": "2026-12-15 03:45",
    "diger_linkler": [],
+   "diger_gorseller": [],
    "puan": 4.5,
    "neden": [
     "bilinen mekan",
@@ -514,8 +558,9 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "istanbul-marketing-summit",
    "gorsel": "https://www.zorlupsm.com/medium/Activity/Image/63d3a3f3-6ce1-414f-a065-26b9ba52ebab",
-   "cekilme_zamani": "2026-12-15 03:39",
+   "cekilme_zamani": "2026-12-15 03:45",
    "diger_linkler": [],
+   "diger_gorseller": [],
    "puan": 4.0,
    "neden": [
     "büyük mekan"
@@ -533,12 +578,15 @@
    "kaynak": "biletix",
    "kaynak_id": "5FP59",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/6FP01-BU26.png",
-   "cekilme_zamani": "2026-12-15 03:37",
+   "cekilme_zamani": "2026-12-15 03:44",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
      "link": "https://biletinial.com/tr-tr/tiyatro/cem-erdost-ileri-ile-portakalalti-bulusmalari"
     }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cem-erdost-ileri-ile-portakalalti-bulusmalari-202671413571867688c2b089e493e8618b354917854f2.jpg"
    ],
    "puan": 4.0,
    "neden": [
@@ -558,12 +606,15 @@
    "kaynak": "biletix",
    "kaynak_id": "5J815",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5J757-metresgazino.png",
-   "cekilme_zamani": "2026-12-15 03:37",
+   "cekilme_zamani": "2026-12-15 03:44",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
      "link": "https://biletinial.com/tr-tr/tiyatro/eglenceli-cinayetler-kumpanyasi-metres-ozel-gazino-gecesi"
     }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/eglenceli-cinayetler-kumpanyasi-metres-ozel-gazino-gecesi-202610151141352ae12bc6d04c46cbba5146ab4250a66b.jpg"
    ],
    "puan": 4.0,
    "neden": [
@@ -583,12 +634,15 @@
    "kaynak": "biletix",
    "kaynak_id": "5SKAX",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/6SK02-BU27.png",
-   "cekilme_zamani": "2026-12-15 03:38",
+   "cekilme_zamani": "2026-12-15 03:44",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
      "link": "https://biletinial.com/tr-tr/tiyatro/ucurtmanin-kuyrugu-tiyatro-oyunu"
     }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ucurtmanin-kuyrugu-tiyatro-oyunu-20261011134227bf845dc27e1b4c138f741f1a6b370bae.png"
    ],
    "puan": 4.0,
    "neden": [
@@ -608,12 +662,15 @@
    "kaynak": "passo",
    "kaynak_id": "14185319",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/10062026132012-evdetiyatro.jpeg?w=760&h=400",
-   "cekilme_zamani": "2026-12-15 03:39",
+   "cekilme_zamani": "2026-12-15 03:46",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
      "link": "https://biletinial.com/tr-tr/tiyatro/metin-zakoglu-ile-yemek-masasinda-kabare"
     }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/yemek-masasi-kabaresi-202578131838bd6ce89a09334c60863c63bfac686ba7.png"
    ],
    "puan": 4.0,
    "neden": [
@@ -633,12 +690,15 @@
    "kaynak": "biletix",
    "kaynak_id": "5A8AH",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5A8AB-icimdekicocuk.png",
-   "cekilme_zamani": "2026-12-15 03:37",
+   "cekilme_zamani": "2026-12-15 03:43",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
      "link": "https://biletinial.com/tr-tr/tiyatro/icimdeki-copluk"
     }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/icimdeki-copluk-20251227191219bc878152f21a4670b9dcd6c76784bc1f.jpg"
    ],
    "puan": 4.0,
    "neden": [
@@ -658,12 +718,15 @@
    "kaynak": "passo",
    "kaynak_id": "14439320",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/04122026211520-dfd.jpg?w=760&h=400",
-   "cekilme_zamani": "2026-12-15 03:39",
+   "cekilme_zamani": "2026-12-15 03:46",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
      "link": "https://biletinial.com/tr-tr/tiyatro/gomercin-kuslari"
     }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/gomercin-kuslari-2025912175645cd0aedbd2798496797405c936e4f81a0.jpg"
    ],
    "puan": 4.0,
    "neden": [
@@ -683,12 +746,15 @@
    "kaynak": "biletix",
    "kaynak_id": "56646",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/365CK-seyfi.jpg",
-   "cekilme_zamani": "2026-12-15 03:37",
+   "cekilme_zamani": "2026-12-15 03:43",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
      "link": "https://biletinial.com/tr-tr/tiyatro/seyfi-bey"
     }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/seyfi-bey-20249111416500c1c3ece25f9464a878ca70fc2e325be.jpg"
    ],
    "puan": 3.0,
    "neden": [
@@ -707,8 +773,9 @@
    "kaynak": "biletinial",
    "kaynak_id": "77407",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/vuslatin-sedasi-tasavvuf-muzigi-konseri-ve-sema-mukabelesi-20261271711584517962da89e4e04a5bfc0c4f358e697.jpg",
-   "cekilme_zamani": "2026-12-15 03:39",
+   "cekilme_zamani": "2026-12-15 03:45",
    "diger_linkler": [],
+   "diger_gorseller": [],
    "puan": 2.5,
    "neden": [
     "haftada tek gece"
@@ -726,8 +793,9 @@
    "kaynak": "biletinial",
    "kaynak_id": "65051",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ay-tedirginligi-bb-20261101034268c4a51e6a10448eca291bfdb7977d1ea.jpg",
-   "cekilme_zamani": "2026-12-15 03:39",
+   "cekilme_zamani": "2026-12-15 03:45",
    "diger_linkler": [],
+   "diger_gorseller": [],
    "puan": 2.5,
    "neden": [
     "haftada tek gece"
@@ -745,8 +813,9 @@
    "kaynak": "biletinial",
    "kaynak_id": "77563",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/engin-orta-faik-pala-20261211105854abb0a108af9d40beb66a6023a23682b1.png",
-   "cekilme_zamani": "2026-12-15 03:39",
+   "cekilme_zamani": "2026-12-15 03:45",
    "diger_linkler": [],
+   "diger_gorseller": [],
    "puan": 2.5,
    "neden": [
     "haftada tek gece"

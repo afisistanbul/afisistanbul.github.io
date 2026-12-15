@@ -20,5 +20,5 @@ def oku(baslangic, bitis):
     kayitlar = []
     for k in liste:
         if baslangic.isoformat() <= k.get("tarih", "") <= bitis.isoformat():
-            kayitlar.append(bos_kayit(**{**k, "kaynak": "manuel"}))
+            kayitlar.append(bos_kayit(**{**k, "kaynak": k.get("kaynak") or "manuel"}))
     return kayitlar, []

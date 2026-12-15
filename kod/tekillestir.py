@@ -46,22 +46,25 @@ def tekillestir(kayitlar):
         gun = gruplar.setdefault(k["tarih"], [])
         es = next((g for g in gun if ayni_mi(g, k)), None)
         if es is None:
-            k = dict(k, diger_linkler=[])
+            k = dict(k, diger_linkler=[], _gorseller=[(_gorsel_sira(k["kaynak"]), k["gorsel"])] if k.get("gorsel") else [])
             gun.append(k)
             kalan.append(k)
             continue
         es["diger_linkler"].append({"kaynak": k["kaynak"], "link": k["bilet_linki"]})
-        for alan in ("saat", "semt", "fiyat_baslangic", "gorsel", "mekan"):
+        for alan in ("saat", "semt", "fiyat_baslangic", "mekan"):
             if not es.get(alan) and k.get(alan):
                 es[alan] = k[alan]
-        if k.get("gorsel") and _gorsel_sira(k["kaynak"]) < _gorsel_sira(es.get("_gorsel_kaynagi") or es["kaynak"]):
-            es["gorsel"], es["_gorsel_kaynagi"] = k["gorsel"], k["kaynak"]
+        if k.get("gorsel"):
+            es["_gorseller"].append((_gorsel_sira(k["kaynak"]), k["gorsel"]))
         if k["fiyat_baslangic"] and es["fiyat_baslangic"] and k["fiyat_baslangic"] < es["fiyat_baslangic"]:
             es["fiyat_baslangic"] = k["fiyat_baslangic"]
         # Daha özel kategori kazanır (ör. Biletix 'Tiyatro' der, Biletinial 'Stand-up')
         ka, kb = es["kategori"], k["kategori"]
         if kb in KATEGORI_ONCELIK and (ka not in KATEGORI_ONCELIK or KATEGORI_ONCELIK.index(kb) < KATEGORI_ONCELIK.index(ka)):
             es["kategori"] = kb
+    # En öncelikli kaynağın afişi asıl afiş; diğerleri, açılmazsa denensin diye yedek
     for k in kalan:
-        k.pop("_gorsel_kaynagi", None)
+        sirali_gorseller = list(dict.fromkeys(u for _, u in sorted(k.pop("_gorseller"), key=lambda x: x[0])))
+        k["gorsel"] = sirali_gorseller[0] if sirali_gorseller else k.get("gorsel")
+        k["diger_gorseller"] = sirali_gorseller[1:]
     return kalan

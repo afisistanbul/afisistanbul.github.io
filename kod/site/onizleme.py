@@ -39,7 +39,8 @@ def salon_sirasi(e):
 def kisa(e):
     return {"d": e["tarih"], "t": e["saat"], "b": temiz(e["baslik"]), "k": e["kategori"], "m": e["mekan"],
             "s": e["semt"], "u": e["bilet_linki"], "src": e["kaynak"],
-            "g": quote(e["gorsel"], safe=":/?&=%#@+,;~") if e.get("gorsel") else ""}
+            "g": quote(e["gorsel"], safe=":/?&=%#@+,;~") if e.get("gorsel") else "",
+            "gs": [quote(g, safe=":/?&=%#@+,;~") for g in e.get("diger_gorseller") or []]}
 
 
 def main():

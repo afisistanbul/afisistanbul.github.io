@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Afiş İstanbul · yeni tasarım önizlemesi</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Afiş İstanbul'un yeni tasarımının önizlemesi: İstanbul'daki konser, tiyatro, stand-up ve gece etkinliklerinin haftalık programı.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff3e3,#111010);--bg2:light-dark(#f6e8d4,#1a1817);--ink:light-dark(#141414,#f2ece2);--soft:light-dark(#6a625a,#a59d93);--line:light-dark(#e6d6c0,#2c2926);--red:#e8352b;--cream:#fff3e3}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:var(--sp,150px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Jost,"Helvetica Neue",sans-serif;overflow-x:clip}
+.band{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.w{max-width:1320px;margin:0 auto}
+h1,h2,h3,.an{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;margin:0;line-height:1.02}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Logo (yayındaki siteden) */
+.lg{display:inline-flex;flex-direction:column;align-items:center;line-height:1}
+.lg-a{font-family:Anton,Impact,sans-serif;line-height:1;margin-bottom:.2em;white-space:nowrap}
+.lg .s,.hk{position:relative;display:inline-block}
+.lg svg,.hk svg{position:absolute;left:50%;top:.9em;width:.26em;height:.26em;transform:translateX(-48%);overflow:visible}
+.lg-b{font-weight:500;letter-spacing:.5em;margin-right:-.5em}
+
+/* Üst çubuk */
+.ust{position:sticky;top:0;z-index:30;background:var(--red);color:var(--cream);display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:12px}
+.ust nav{display:flex;gap:26px;font-size:15px}
+.ust nav a{opacity:.85}.ust nav a:hover{opacity:1}
+@media (max-width:640px){.ust nav a:not(:last-child){display:none}}
+
+/* Kapak: kırmızı alan + tam boy afiş */
+.kapak{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--red);color:var(--cream)}
+.kapak .sol{display:flex;flex-direction:column;justify-content:space-between;gap:28px;padding-block:clamp(28px,3.5vw,52px)}
+.kapak small{font-size:15px;opacity:.85}
+.kapak h1{font-size:clamp(64px,7.4vw,124px);line-height:.9}
+.kapak h1 span{color:#141414}
+.kapak p{margin:0;font-size:18px;font-weight:300;max-width:42ch}
+.dug{display:inline-flex;align-items:center;gap:12px;min-height:50px;padding:0 28px;border:1px solid currentColor;font-size:15px;transition:background .3s,color .3s;align-self:flex-start;justify-self:start}
+.kapak .dug:hover{background:var(--cream);color:var(--red)}
+.kfoto{display:flex;flex-direction:column;background:#141414;margin:0}
+.kfoto a{display:flex;flex-direction:column;flex:1;color:#fff;background:#141414}
+.cer{position:relative;flex:1;overflow:hidden;min-height:320px;background:#141414}
+.cer .bg{position:absolute;inset:-8%;width:116%;height:116%;max-width:none;object-fit:cover;filter:blur(30px) brightness(.55) saturate(1.1)}
+.cer .on{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.kfoto .cer{flex:none;aspect-ratio:16/9;min-height:0}
+.kfoto .on{animation:zum 22s ease-out both}
+@keyframes zum{from{transform:scale(1.06)}to{transform:scale(1)}}
+.kfoto figcaption{flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding:18px max(2vw,16px) 20px;color:#d8d0c4;font-size:14px;font-weight:300;border-top:1px solid #2a2725}
+.kfoto figcaption b{display:block;font:400 clamp(26px,2.6vw,38px)/1.05 Anton,sans-serif;margin-bottom:4px}
+@media (max-width:820px){.kapak{grid-template-columns:minmax(0,1fr);min-height:0}.kfoto{order:2}.cer{aspect-ratio:16/11;min-height:0;flex:none}}
+
+/* Bölüm başlığı */
+.bb{display:flex;justify-content:space-between;align-items:end;gap:16px 24px;flex-wrap:wrap;padding-block:clamp(64px,8vw,120px) 32px}
+.bb h2{font-size:clamp(44px,6vw,84px)}
+.bb p{margin:0;max-width:40ch;color:var(--soft);font-weight:300}
+
+/* Vitrin */
+.vit{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:32px 20px}
+.vit a{grid-column:span 2}.vit a:nth-child(-n+2){grid-column:span 3}
+.vit .fr{position:relative;aspect-ratio:16/9;overflow:hidden;background:#141414}
+
+.vit .cer{min-height:0}
+.vit .on{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.vit a:hover .on,.vit a:focus-visible .on{transform:scale(1.04)}
+.vit .fr::after{content:"";position:absolute;inset:0;background:var(--c);mix-blend-mode:multiply;opacity:0;transition:opacity .6s}
+.vit a:hover .fr::after{opacity:.3}
+.vit .alt{padding-top:12px;display:grid;gap:2px}
+.vit h3{font-size:clamp(20px,1.8vw,26px)}
+.vit a:nth-child(-n+2) h3{font-size:clamp(26px,2.6vw,38px)}
+.vit .m{color:var(--soft);font-size:14px;font-weight:300}
+.etk{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--soft)}
+.etk::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
+@media (max-width:980px){.vit{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding-bottom:6px}.vit a{flex:none;width:min(80vw,520px);scroll-snap-align:start}}
+
+
+/* Program */
+.salon{display:flex;gap:8px;overflow-x:auto;padding-bottom:12px;scrollbar-width:none}
+.salon::-webkit-scrollbar{display:none}
+.salon button{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:99px;background:transparent;cursor:pointer;font-size:15px;transition:background .3s,color .3s,border-color .3s}
+.salon button i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.salon button small{font-size:12px;color:var(--soft)}
+.salon button:hover{border-color:var(--c)}
+.salon button[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#fff}
+.salon button[aria-pressed=true] i{background:#fff}
+.salon button[aria-pressed=true] small{color:inherit;opacity:.8}
+.salon button[data-k=""][aria-pressed=true]{color:var(--bg)}
+#program .bb{padding-block:clamp(40px,5vw,64px) 20px}
+
+.pbar{position:sticky;top:var(--uh,64px);z-index:20;background:var(--bg);border-bottom:1px solid var(--ink)}
+.gunler{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding-block:12px}
+.gunler button{flex:none;scroll-snap-align:start;min-width:70px;min-height:58px;border:1px solid var(--ink);background:transparent;cursor:pointer;line-height:1.1;padding:6px 12px;transition:background .2s,color .2s}
+.gunler button b{display:block;font:400 24px/1 Anton,sans-serif}
+.gunler button small{font-size:13px}
+.gunler button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.arac{display:flex;gap:12px 20px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-block:20px}
+.arac p{margin:0;font:400 clamp(26px,3vw,38px)/1 Anton,sans-serif}
+.arac p span{font:300 16px Jost,sans-serif;color:var(--soft);margin-left:10px}
+#temizle{border:0;background:none;cursor:pointer;font:400 15px Jost,sans-serif;text-decoration:underline;text-underline-offset:4px;min-height:44px;margin-left:10px}
+#ara{flex:0 1 340px;min-height:46px;border:0;border-bottom:1px solid var(--ink);background:transparent;font-size:16px;padding:0 2px}
+#ara::placeholder{color:var(--soft)}
+.kart{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:18px}
+.kart a{display:flex;flex-direction:column;background:var(--bg2);transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s}
+.kart a:hover,.kart a:focus-visible{transform:translateY(-4px);box-shadow:0 18px 40px -18px rgba(0,0,0,.35)}
+.gor{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--c);flex:none}
+.gor.cer{min-height:0}
+.gor .on{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.kart a:hover .gor .on{transform:scale(1.04)}
+.gor .pil{position:absolute;top:10px;left:10px;background:var(--c);color:#fff;font-size:12px;font-weight:500;padding:4px 10px;border-radius:99px}
+.gor .sa{position:absolute;top:10px;right:10px;background:#141414;color:var(--cream);font:400 18px/1 Anton,sans-serif;padding:5px 9px}
+.yok{background:radial-gradient(rgba(0,0,0,.16) 1.1px,transparent 1.5px) 0 0/9px 9px,var(--c)}
+.yok::before{content:"";position:absolute;width:78%;aspect-ratio:1;right:-22%;top:-38%;border-radius:50%;background:rgba(255,243,227,.16)}
+.yok::after{content:"";position:absolute;width:46%;aspect-ratio:1;left:-12%;bottom:-30%;border-radius:50%;border:10px solid rgba(255,243,227,.14)}
+.yok .mk{position:absolute;top:12px;left:14px;color:var(--cream);font:400 15px/1 Anton,sans-serif;letter-spacing:.06em;z-index:1}
+.yok .mk small{font:500 12px Jost,sans-serif;letter-spacing:0;margin-left:6px;opacity:.85}
+.yok .ad{position:absolute;left:14px;right:14px;bottom:12px;z-index:1;color:var(--cream);font:400 clamp(20px,1.8vw,26px)/1.05 Anton,sans-serif;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.yok .pil{display:none}
+.bil h3{font-size:21px;line-height:1.12;margin-bottom:6px;overflow-wrap:anywhere}
+.bil .saat{display:none}
+.bil{padding:12px 16px 14px;display:flex;flex-direction:column;gap:1px;font-size:14px;flex:1}
+.bil .s{margin-bottom:10px}
+.bil .y{font-weight:500;font-size:15px}
+.bil .s{color:var(--soft);font-weight:300}
+.bil .git{margin-top:auto;display:flex;justify-content:space-between;color:var(--soft);font-size:13px;border-top:1px solid var(--line);padding-top:10px}
+.kart a:hover .git span:last-child{color:var(--ink)}
+@media (max-width:600px){.kart{gap:14px}.kart a{display:grid;grid-template-columns:128px minmax(0,1fr)}.gor{aspect-ratio:auto;min-height:118px}.gor .sa{display:none}.gor .pil{top:8px;left:8px;font-size:11px;padding:3px 8px}.yok .mk{top:8px;left:9px;font-size:12px}.yok .mk small{display:none}.yok .ad{left:9px;right:9px;bottom:8px;font-size:15px;-webkit-line-clamp:4}.bil{padding:10px 12px}.bil h3{font-size:18px;margin-bottom:2px}.bil .saat{display:inline;font:400 16px Anton,sans-serif;margin-right:6px}.bil .git{margin-top:6px;padding-top:6px}}
+.bos{padding:48px 0;color:var(--soft);font-size:18px}
+.daha{display:flex;justify-content:center;padding-top:36px}
+.daha .dug{background:none;cursor:pointer;align-self:center}
+.daha .dug:hover{background:var(--ink);color:var(--bg)}
+
+/* Alt */
+.son{margin-top:clamp(80px,10vw,140px);background:#141414;color:#eee;padding-block:56px 28px}
+.son .g{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:32px}
+.son h3{font-size:26px;color:#fff;margin-bottom:8px}
+.son p{margin:0 0 8px;color:#bdb5aa;font-size:15px;font-weight:300;max-width:48ch}
+.son .lg{color:var(--cream);margin-bottom:14px}
+.son .alt2{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:48px;padding-top:18px;border-top:1px solid #333;font-size:13px;color:#9b938a}
+@media (max-width:820px){.son .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<header class="ust band" id="ust">
+  <a class="lg" href="#" aria-label="Afiş İstanbul" style="font-size:38px"><span class="lg-a" aria-hidden="true">AFİ<span class="s">S<svg viewBox="0 0 100 100"><path fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" d="M48 0 V18 C72 20 82 34 81 50 C80 66 66 76 44 75"/></svg></span></span><span class="lg-b" aria-hidden="true" style="font-size:7px">İSTANBUL</span></a>
+  <nav><a href="#vitrin">Vitrin</a><a href="#program">Program</a></nav>
+</header>
+
+<section class="kapak">
+  <div class="sol band">
+    <small id="aralik">İstanbul</small>
+    <h1 aria-label="Çıkıyor muyuz?"><span aria-hidden="true" style="color:inherit"><b class="hk" style="font-weight:400">C<svg viewBox="0 0 100 100"><path fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" d="M48 0 V18 C72 20 82 34 81 50 C80 66 66 76 44 75"/></svg></b>IKIYOR <span>MUYUZ?</span></span></h1>
+    <div style="display:grid;gap:22px"><p id="ozet"></p><a class="dug" href="#program">Bugünün programı <span aria-hidden="true">→</span></a></div>
+  </div>
+  <figure class="kfoto" id="kfoto" style="margin:0"></figure>
+</section>
+
+<main>
+<section class="band" id="vitrin"><div class="w">
+  <div class="bb"><h2>HAFTANIN VİTRİNİ</h2><p>Büyük salonlarda bu hafta öne çıkan geceler.</p></div>
+  <div class="vit" id="vit"></div>
+</div></section>
+
+<section class="band" id="program"><div class="w">
+  <div class="bb"><h2>PROGRAM</h2><p>Günü ve türü seç, saatine göre bütün etkinlikler. Bilet satışı ilgili platformda yapılır.</p></div>
+</div>
+  <div class="pbar"><div class="w"><div class="gunler" id="gunler" role="group" aria-label="Gün seç"></div><div class="salon" id="salon" role="group" aria-label="Tür seç"></div></div></div>
+  <div class="w">
+    <div class="arac"><p id="durum"></p><input id="ara" type="search" placeholder="Sanatçı, oyun ya da mekan ara" aria-label="Ara"></div>
+    <div class="kart" id="kart"></div>
+    <p class="bos" id="bos" hidden>Bu seçime uyan etkinlik yok. Başka bir gün ya da tür dene.</p>
+    <div class="daha"><button class="dug" id="daha" type="button" hidden>Daha fazla göster</button></div>
+  </div>
+</section>
+</main>
+
+<footer class="son band" id="hakkinda"><div class="w">
+  <div class="g">
+    <div><a class="lg" href="#" aria-label="Afiş İstanbul" style="font-size:56px"><span class="lg-a" aria-hidden="true">AFİ<span class="s">S<svg viewBox="0 0 100 100"><path fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" d="M48 0 V18 C72 20 82 34 81 50 C80 66 66 76 44 75"/></svg></span></span><span class="lg-b" aria-hidden="true" style="font-size:10px">İSTANBUL</span></a><p>Şehrin bütün sahnelerini tek afişte toplayan rehber. Her gün güncellenir. Bu sayfa yeni tasarımın önizlemesidir; ana sayfa henüz eski tasarımda.</p></div>
+    <div><h3>Nereden geliyor?</h3><p>Etkinlikler bilet platformlarından ve mekanların kendi sitelerinden otomatik toplanır.</p></div>
+    <div><h3>Takip et</h3><p>Seçkiler ve günlük program Instagram'da: @afis.ist</p></div>
+  </div>
+  <div class="alt2"><span id="guncel"></span><span>İstanbul</span></div>
+</div></footer>
+
+<script>
+{
+const V = __VERI__;
+const KAT = {"Konser":"Konser","Tiyatro":"Tiyatro","Sahne":"Tiyatro","Stand-up":"Stand-up","Dans":"Dans & Opera","Çocuk":"Çocuk & Aile","Gece / DJ":"Gece","Festival":"Festival"};
+const RENK = {"Konser":"#e8352b","Tiyatro":"#1f3fbf","Stand-up":"#a67c00","Dans & Opera":"#c2187a","Çocuk & Aile":"#0f8a8a","Gece":"#3a2a6b","Festival":"#e26a00"};
+const ORDER = Object.keys(RENK);
+const KAYNAK = {biletix:"Biletix",bugece:"BUGECE",biletinial:"Biletinial",paribu:"Paribu Pass",passo:"Passo",zorlupsm:"Zorlu PSM",tersane:"Tersane İstanbul",sehirtiyatrolari:"Şehir Tiyatroları",manuel:"Mekan"};
+const GUN = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
+const AY = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const up = s => String(s ?? "").toLocaleUpperCase("tr");
+const tarih = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
+const img = g => g ? (V.img[g] || g) : "";
+const $ = id => document.getElementById(id);
+const mekan = m => m.split(/ - |\(/)[0].trim();
+const katOf = e => KAT[e.k] || "Konser";
+
+const items = V.e.map(e => ({...e, kat: katOf(e)}));
+const gunler = [...new Set(items.map(e => e.d))].sort();
+const say = k => items.filter(e => e.kat === k).length;
+const now = new Date(), bugun = `${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,"0")}-${String(now.getDate()).padStart(2,"0")}`;
+const SAYFA = 24;
+let st = {gun: gunler.includes(bugun) ? bugun : gunler[0], kat: "", q: "", n: SAYFA};
+try { const s = JSON.parse(localStorage.getItem("afis-mix") || "{}"); if (s.kat && say(s.kat)) st.kat = s.kat; } catch (e) {}
+const kaydet = () => { try { localStorage.setItem("afis-mix", JSON.stringify({kat: st.kat})); } catch (e) {} };
+const gunEt = d => d === bugun ? "Bugün" : (tarih(d) - tarih(bugun)) / 864e5 === 1 ? "Yarın" : GUN[tarih(d).getDay()];
+const gunAd = e => `${GUN[tarih(e.d).getDay()]} ${tarih(e.d).getDate()} ${AY[tarih(e.d).getMonth()]}${e.t ? ", " + e.t : ""}`;
+
+// Kapak
+const ilk = tarih(gunler[0]), son = tarih(gunler[gunler.length-1]);
+$("aralik").textContent = `İstanbul · ${ilk.getDate()}–${son.getDate()} ${AY[son.getMonth()]} ${son.getFullYear()}`;
+$("ozet").textContent = `Konser, tiyatro, stand-up ve gece programı tek yerde: bu hafta ${items.length} etkinlik. Günü seç, türünü seç, biletini al.`;
+const S = V.secki, kap = S[0];
+if (!kap) { $("kfoto").remove(); document.querySelector(".kapak").style.gridTemplateColumns = "minmax(0,1fr)"; $("vitrin").remove(); }
+else $("kfoto").innerHTML = `<a href="${esc(kap.u)}" target="_blank" rel="noopener"><div class="cer"><img class="bg" src="${img(kap.g)}" alt=""><img class="on" src="${img(kap.g)}" alt="${esc(kap.b)} afişi"></div><figcaption><b>${esc(up(kap.b))}</b>${esc(mekan(kap.m))} · ${esc(gunAd(kap))}</figcaption></a>`;
+
+// Vitrin
+if (kap) $("vit").innerHTML = S.filter(e => e !== kap).slice(0, 5).map(e => `<a href="${esc(e.u)}" target="_blank" rel="noopener" style="--c:${RENK[katOf(e)]}">
+  <div class="fr cer"><img class="bg" src="${img(e.g)}" alt="" loading="lazy"><img class="on" src="${img(e.g)}" alt="${esc(e.b)} afişi" loading="lazy"></div>
+  <div class="alt"><span class="etk">${esc(katOf(e))}</span><h3>${esc(up(e.b))}</h3><span class="m">${esc(mekan(e.m))} · ${esc(gunAd(e))}</span></div></a>`).join("");
+
+// Üst çubuk yüksekliği
+const ust = $("ust");
+new ResizeObserver(() => document.documentElement.style.setProperty("--uh", ust.offsetHeight + "px")).observe(ust);
+
+const pbar = document.querySelector(".pbar");
+new ResizeObserver(() => document.documentElement.style.setProperty("--sp", ust.offsetHeight + pbar.offsetHeight + 8 + "px")).observe(pbar);
+const yukari = () => { const d = $("durum"); if (d.getBoundingClientRect().top < ust.offsetHeight + pbar.offsetHeight) d.scrollIntoView(); };
+function ciz() {
+  $("salon").innerHTML = ["", ...ORDER.filter(say)].map(k => `<button type="button" data-k="${esc(k)}" aria-pressed="${k===st.kat}" style="--c:${k ? RENK[k] : "var(--ink)"}"><i></i>${k ? esc(k) : "Hepsi"}<small>${k ? say(k) : items.length}</small></button>`).join("");
+  const q = st.q.toLocaleLowerCase("tr");
+  const uyar = e => (!st.kat || e.kat === st.kat) && (!q || `${e.b} ${e.m} ${e.s}`.toLocaleLowerCase("tr").includes(q));
+  $("gunler").innerHTML = gunler.map(d => `<button type="button" data-g="${d}" aria-pressed="${d===st.gun}"><b>${tarih(d).getDate()}</b><small>${gunEt(d)} · ${items.filter(e => e.d === d && uyar(e)).length}</small></button>`).join("");
+  const l = items.filter(e => e.d === st.gun && uyar(e)).sort((a,b) => (a.t||"").localeCompare(b.t||"") || a.b.localeCompare(b.b, "tr"));
+  const t = tarih(st.gun);
+  $("durum").innerHTML = `${esc(up(`${t.getDate()} ${AY[t.getMonth()]} ${GUN[t.getDay()]}`))}<span>${l.length} etkinlik${st.kat ? " · " + esc(st.kat) : ""}</span>`;
+  $("kart").innerHTML = l.slice(0, st.n).map(e => `<a href="${esc(e.u)}" target="_blank" rel="noopener" style="--c:${RENK[e.kat]}">
+    ${e.g ? `<div class="gor cer"><img class="bg" src="${img(e.g)}" alt="" loading="lazy"><img class="on" src="${img(e.g)}" alt="" loading="lazy">` : `<div class="gor yok"><span class="mk">AFİŞ<small>${esc(e.kat)}</small></span><span class="ad">${esc(up(e.b))}</span>`}<span class="pil">${esc(e.kat)}</span><b class="sa">${esc(e.t || "")}</b></div>
+    <div class="bil"><h3>${e.t ? `<span class="saat">${esc(e.t)}</span>` : ""}${esc(up(e.b))}</h3><span class="y">${esc(e.m)}</span><span class="s">${esc(e.s)}</span><span class="git"><span>Bilet</span><span>${esc(KAYNAK[e.src] || e.src)} →</span></span></div></a>`).join("");
+  $("bos").hidden = l.length > 0;
+  $("daha").hidden = l.length <= st.n;
+  $("daha").textContent = `Daha fazla göster (${Math.max(0, l.length - st.n)})`;
+}
+$("salon").addEventListener("click", ev => { const b = ev.target.closest("button"); if (!b) return; st.kat = b.dataset.k; st.n = SAYFA; kaydet(); ciz(); yukari(); });
+$("gunler").addEventListener("click", ev => { const b = ev.target.closest("button"); if (!b) return; st.gun = b.dataset.g; st.n = SAYFA; ciz(); yukari(); });
+$("durum").addEventListener("click", ev => { if (ev.target.id === "temizle") { st.kat = ""; kaydet(); ciz(); } });
+$("ara").addEventListener("input", ev => { st.q = ev.target.value.trim(); st.n = SAYFA; ciz(); });
+$("daha").addEventListener("click", () => { st.n += SAYFA; ciz(); });
+$("gunler").addEventListener("keydown", ev => {
+  if (ev.key !== "ArrowRight" && ev.key !== "ArrowLeft") return;
+  const i = gunler.indexOf(st.gun) + (ev.key === "ArrowRight" ? 1 : -1);
+  if (gunler[i]) { st.gun = gunler[i]; ciz(); $("gunler").querySelector(`[data-g="${st.gun}"]`).focus(); }
+});
+$("guncel").textContent = `Son güncelleme: ${V.guncel}`;
+ciz();
+}
+</script>
+</body>
+</html>

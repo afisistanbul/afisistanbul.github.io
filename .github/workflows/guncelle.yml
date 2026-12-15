@@ -37,6 +37,7 @@ jobs:
         run: |
           python calistir.py 7
           python site/olustur.py
+          python site/onizleme.py || echo "UYARI: önizleme sayfası üretilemedi"
           python secki.py
           mkdir -p site/story && cp -r ../story/. site/story/ 2>/dev/null || true
           python story/uret.py || echo "UYARI: story kartları üretilemedi"
@@ -47,13 +48,14 @@ jobs:
         run: |
           cp kod/site/index.html index.html
           cp kod/site/secki.html secki.html
+          cp kod/site/onizleme.html onizleme.html || true
           rm -rf story && cp -r kod/site/story story
 
       - name: Değişiklikleri kaydet
         run: |
           git config user.name "afis-istanbul-bot"
           git config user.email "afis-istanbul-bot@users.noreply.github.com"
-          git add -A index.html secki.html story kod/data
+          git add -A index.html secki.html onizleme.html story kod/data
           if git diff --cached --quiet; then
             echo "Değişiklik yok."
           else

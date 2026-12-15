@@ -14,6 +14,7 @@ from ortak import USER_AGENT, anahtar_kelime_kategori, bos_kayit, tr_kucuk
 
 API = "https://ticketingweb.passo.com.tr/api/passoweb/allevents"
 ETKINLIK_URL = "https://www.passo.com.tr/tr/etkinlik/{seo}/{id}"
+GORSEL_TABANI = "https://image.passo.com.tr/api/r/tr/p/event/"   # passo.com.tr ortam ayarındaki homepage_event_images_base_uri
 ISTANBUL = 101          # Passo'nun şehir kodu
 SAYFA = 200
 
@@ -68,6 +69,13 @@ _GORSEL_ALANLARI = ("imageUrl", "image", "imagePath", "thumbnailImageUrl", "thum
 def _gorsel(e):
     """Etkinliğin afiş adresi. Passo alan adını değiştirirse diye birkaç olası alana,
     sonra adında image/img/thumbnail/poster geçen her metin alanına bakar."""
+    # Passo sitesi afişi homePageImagePath'teki dosya adını bu adresin sonuna ekleyerek gösteriyor
+    yol = e.get("homePageImagePath")
+    if isinstance(yol, str) and yol.strip():
+        yol = yol.strip()
+        if yol.startswith("//"):
+            return "https:" + yol
+        return yol if yol.startswith("http") else GORSEL_TABANI + yol.lstrip("/")
     adaylar = [e.get(a) for a in _GORSEL_ALANLARI]
     adaylar += [v for k, v in e.items() if re.search(r"image|img|thumb|poster|banner", k, re.I)]
     for v in adaylar:

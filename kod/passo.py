@@ -61,6 +61,29 @@ def _istek(govde):
             time.sleep(2 * (deneme + 1))
 
 
+_GORSEL_ALANLARI = ("imageUrl", "image", "imagePath", "thumbnailImageUrl", "thumbnailUrl", "thumbnail",
+                    "listImageUrl", "eventImageUrl", "bannerImageUrl", "mobileImageUrl", "posterUrl", "coverImageUrl")
+
+
+def _gorsel(e):
+    """Etkinliğin afiş adresi. Passo alan adını değiştirirse diye birkaç olası alana,
+    sonra adında image/img/thumbnail/poster geçen her metin alanına bakar."""
+    adaylar = [e.get(a) for a in _GORSEL_ALANLARI]
+    adaylar += [v for k, v in e.items() if re.search(r"image|img|thumb|poster|banner", k, re.I)]
+    for v in adaylar:
+        if isinstance(v, dict):
+            v = v.get("url") or v.get("path")
+        if isinstance(v, str) and re.search(r"\.(jpe?g|png|webp)(\?|$)|/image", v, re.I):
+            v = v.strip()
+            if v.startswith("//"):
+                return "https:" + v
+            if v.startswith("/"):
+                return "https://www.passo.com.tr" + v
+            if v.startswith("http"):
+                return v
+    return None
+
+
 def _temiz(metin):
     metin = re.sub(r"\s*\|\s*[İI]stanbul\s*$", "", (metin or "").strip())
     metin = re.sub(r"\s*-\s*[İI]stanbul\s*$", "", metin)
@@ -86,7 +109,7 @@ def _semt(mekan):
 
 
 def oku(baslangic: dt.date, bitis: dt.date):
-    kayitlar, gorulen, bas = [], set(), 0
+    kayitlar, gorulen, bas, ornek = [], set(), 0, None
     while True:
         veri = _istek({"from": bas, "size": SAYFA, "CityId": ISTANBUL})
         liste = veri.get("valueList") or []
@@ -116,11 +139,16 @@ def oku(baslangic: dt.date, bitis: dt.date):
                 bilet_linki=ETKINLIK_URL.format(seo=e.get("seoUrl") or "etkinlik", id=e["id"]),
                 kaynak="passo",
                 kaynak_id=str(e["id"]),
+                gorsel=_gorsel(e),
             ))
+            if ornek is None:
+                ornek = e
         bas += len(liste)
         if not liste or bas >= veri.get("totalItemCount", 0):
             break
         time.sleep(0.5)
+    if kayitlar and not any(k["gorsel"] for k in kayitlar) and ornek:
+        print("UYARI: Passo kayıtlarında afiş bulunamadı; örnek kaydın alanları:", sorted(ornek.keys()))
     return kayitlar
 
 

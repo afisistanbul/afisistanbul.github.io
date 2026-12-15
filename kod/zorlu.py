@@ -43,6 +43,7 @@ def oku(baslangic, bitis):
             saat = re.search(r'<b class="hour">\s*([\d:\.]+)\s*</b>', kart)
             yer = re.search(r'<div class="location place">\s*<p>(.*?)</p>', kart, re.S)
             bilet = re.search(r'href="(https?://[^"]+)"[^>]*>\s*BİLET AL', kart)
+            resim = re.search(r'<img[^>]+src="([^"]+)"', kart)
             detay = re.search(r'href="(/etkinlikler/[^"]+)"[^>]*class="btn btn-primary"', kart)
             if not (baslik and tarih):
                 continue
@@ -63,6 +64,7 @@ def oku(baslangic, bitis):
                 baslik=tr_baslik(baslik) if baslik.isupper() else baslik, kategori=kat,
                 mekan=f"Zorlu PSM - {tr_baslik(sahne)}" if sahne and sahne.upper() != "ZORLU PSM" else "Zorlu PSM", semt="Beşiktaş",
                 bilet_linki=htmlmod.unescape(bilet.group(1)) if bilet else (f"https://www.zorlupsm.com{detay.group(1)}" if detay else None),
+                gorsel=(resim.group(1) if resim.group(1).startswith("http") else "https://www.zorlupsm.com" + resim.group(1)) if resim else None,
                 kaynak="zorlupsm", kaynak_id=detay.group(1).split("?")[0].rsplit("/", 1)[-1] if detay else None,
             ))
         gun += dt.timedelta(days=1)

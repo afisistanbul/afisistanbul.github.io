@@ -33,6 +33,14 @@ def _deneyimler(html):
     return list(bulunan.values())
 
 
+def _gorsel(o):
+    for g in [o.get("cardImage")] + list(o.get("images") or []):
+        url = g.get("url") if isinstance(g, dict) else g
+        if isinstance(url, str) and url.startswith("http"):
+            return url
+    return None
+
+
 def oku(baslangic, bitis):
     kayitlar = []
     for o in _deneyimler(getir(URL)):
@@ -65,6 +73,6 @@ def oku(baslangic, bitis):
                     tarih=g.isoformat(), saat=o.get("startTime") or None, baslik=baslik, kategori=kat,
                     mekan=f"Tersane İstanbul - {o.get('place')}" if o.get("place") else "Tersane İstanbul",
                     semt="Beyoğlu", bilet_linki=f"https://www.tersaneistanbul.com.tr/deneyimler/{(o.get('localizedSlugs') or {}).get('tr') or o['slug']}",
-                    kaynak="tersane", kaynak_id=o.get("id"),
+                    kaynak="tersane", kaynak_id=o.get("id"), gorsel=_gorsel(o),
                 ))
     return kayitlar, []

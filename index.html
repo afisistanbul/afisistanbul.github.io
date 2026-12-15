@@ -180,7 +180,7 @@ $("days").addEventListener("keydown", ev => {
   if (gunler[i]) { st.gun = gunler[i]; ciz(); $("days").querySelector(`[data-g="${st.gun}"]`).focus(); }
 });
 $("ozet").textContent = `İstanbul'un konser, tiyatro, stand-up ve gece programı tek yerde: bu hafta ${items.length} etkinlik. Günü seç, türünü seç, biletini al.`;
-$("guncel").textContent = `Son güncelleme: ${"2026-12-15 03:46"}`;
+$("guncel").textContent = `Son güncelleme: ${"2026-12-15 03:50"}`;
 { const ilk = tarih(gunler[0]), son = tarih(gunler[gunler.length-1]);
   $("proto").textContent = `Prototip · ${new Set(items.map(e=>e.src)).size} kaynaktan, ${ilk.getDate()} ${AY[ilk.getMonth()]} – ${son.getDate()} ${AY[son.getMonth()]} ${son.getFullYear()}`; }
 ciz();

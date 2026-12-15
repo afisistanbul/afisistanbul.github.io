@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Afiş İstanbul · yeni tasarım önizlemesi</title>
+<title>Afiş İstanbul · İstanbul'da bugün ne var?</title>
 <meta name="robots" content="noindex">
 <meta name="description" content="Afiş İstanbul'un yeni tasarımının önizlemesi: İstanbul'daki konser, tiyatro, stand-up ve gece etkinliklerinin haftalık programı.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,7 +12,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#fff3e3,#111010);--bg2:light-dark(#f6e8d4,#1a1817);--ink:light-dark(#141414,#f2ece2);--soft:light-dark(#6a625a,#a59d93);--line:light-dark(#e6d6c0,#2c2926);--red:#e8352b;--cream:#fff3e3}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:var(--sp,150px)}
+html{scroll-padding-top:var(--uh,64px)}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Jost,"Helvetica Neue",sans-serif;overflow-x:clip}
 .band{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .w{max-width:1320px;margin:0 auto}
@@ -34,7 +34,7 @@ img{max-width:100%;display:block}
 .ust{position:sticky;top:0;z-index:30;background:var(--red);color:var(--cream);display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:12px}
 .ust nav{display:flex;gap:26px;font-size:15px}
 .ust nav a{opacity:.85}.ust nav a:hover{opacity:1}
-@media (max-width:640px){.ust nav a:not(:last-child){display:none}}
+@media (max-width:640px){.ust nav{gap:16px;font-size:14px}}
 
 /* Kapak: kırmızı alan + tam boy afiş */
 .kapak{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--red);color:var(--cream)}
@@ -93,13 +93,63 @@ img{max-width:100%;display:block}
 .salon button[aria-pressed=true] small{color:inherit;opacity:.8}
 .salon button[data-k=""][aria-pressed=true]{color:var(--bg)}
 #program .bb{padding-block:clamp(40px,5vw,64px) 20px}
+#program{padding-bottom:clamp(80px,10vw,140px)}
 
 .pbar{position:sticky;top:var(--uh,64px);z-index:20;background:var(--bg);border-bottom:1px solid var(--ink)}
-.gunler{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding-block:12px}
-.gunler button{flex:none;scroll-snap-align:start;min-width:70px;min-height:58px;border:1px solid var(--ink);background:transparent;cursor:pointer;line-height:1.1;padding:6px 12px;transition:background .2s,color .2s}
+.hafta{display:flex;align-items:center;gap:8px;padding-block:12px}
+.gunler{flex:1;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;max-width:640px}
+.gunler button{width:100%;height:60px;border:1px solid var(--ink);background:transparent;cursor:pointer;line-height:1.1;padding:4px 2px;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:background .2s,color .2s}
 .gunler button b{display:block;font:400 24px/1 Anton,sans-serif}
-.gunler button small{font-size:13px}
+.gunler button small{font-size:12px;white-space:nowrap}
+.gunler .kisa{display:none}
+.gunler button.bugun{box-shadow:inset 0 -3px 0 var(--red)}
 .gunler button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.gunler button:disabled{opacity:.3;cursor:default}
+.ok{flex:none;width:40px;height:60px;border:1px solid var(--ink);background:transparent;cursor:pointer;display:grid;place-items:center}
+.ok:disabled{opacity:.25;cursor:default}
+.tak{flex:none;height:60px;display:flex;align-items:center;gap:8px;padding:0 18px;border:1px solid var(--red);background:var(--red);color:var(--cream);cursor:pointer;font-size:15px}
+.tak:hover{background:#c92a21}
+@media (max-width:640px){.hafta{gap:4px}.gunler{gap:3px}.gunler button{height:52px}.gunler button b{font-size:19px}.gunler button small{font-size:10.5px}.gunler .uzun{display:none}.gunler .kisa{display:inline}.ok{width:28px;height:52px}.tak{height:52px;padding:0 10px}.tak span{display:none}}
+.gunb{font:400 clamp(22px,2.4vw,30px)/1 Anton,sans-serif;margin:34px 0 14px;padding-top:14px;border-top:1px solid var(--ink);grid-column:1/-1}
+.gunb:first-child{margin-top:0}
+.gunb small{font:300 15px Jost,sans-serif;color:var(--soft);margin-left:8px}
+
+/* Takvim paneli ve bilet sitesi seçimi */
+.panel,.secim{position:fixed;inset:0;z-index:50;display:none}
+.panel.acik{display:block}.secim.acik{display:flex;align-items:center;justify-content:center;padding:16px}
+.perde{position:absolute;inset:0;background:rgba(0,0,0,.5)}
+.cek{position:absolute;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--bg);padding:24px;overflow-y:auto;box-shadow:-10px 0 30px rgba(0,0,0,.25)}
+.cek header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.cek h2{font-size:34px}
+.kapat{width:44px;height:44px;border:1px solid var(--ink);background:transparent;cursor:pointer;font-size:22px;line-height:1;flex:none}
+.aybas{display:flex;align-items:center;justify-content:space-between;margin:10px 0}
+.aybas b{font:400 26px Anton,sans-serif}
+.aybas button{width:44px;height:44px;border:1px solid var(--ink);background:transparent;cursor:pointer;font-size:20px}
+.aybas button:disabled{opacity:.25;cursor:default}
+.izg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.izg .gb{font-size:12px;text-align:center;color:var(--soft);padding-bottom:4px}
+.izg button{aspect-ratio:1;border:1px solid var(--line);background:var(--bg2);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.05;padding:0}
+.izg button b{font:400 18px Anton,sans-serif}
+.izg button small{font-size:10px;color:var(--soft)}
+.izg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.izg button[aria-pressed=true] small{color:var(--bg)}
+.izg button:disabled{opacity:.3;cursor:default}
+.tumay{width:100%;margin-top:14px;min-height:50px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;font-size:15px}
+.cek .not{font-size:13px;color:var(--soft);margin-top:10px;font-weight:300}
+.secim .kt{position:relative;background:var(--bg);border:1px solid var(--ink);padding:26px;width:min(460px,100%)}
+.secim h2{font-size:28px;padding-right:52px;margin-bottom:6px}
+.secim p{margin:0 0 14px;color:var(--soft);font-weight:300}
+.secim .kapat{position:absolute;top:14px;right:14px}
+.secim a.sec{display:flex;justify-content:space-between;align-items:center;min-height:54px;padding:0 18px;margin-top:8px;border:1px solid var(--ink);font-size:16px;font-weight:500;transition:background .2s,color .2s}
+.secim a.sec:hover{background:var(--ink);color:var(--bg)}
+
+/* İletişim */
+.ilet{background:var(--red);color:var(--cream);padding-block:clamp(56px,7vw,96px)}
+.ilet .w{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px 48px;align-items:end}
+.ilet h2{font-size:clamp(44px,6vw,84px)}
+.ilet p{margin:0 0 20px;font-size:18px;font-weight:300;max-width:52ch}
+.ilet .dug:hover{background:var(--cream);color:var(--red)}
+@media (max-width:820px){.ilet .w{grid-template-columns:minmax(0,1fr)}}
 .arac{display:flex;gap:12px 20px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-block:20px}
 .arac p{margin:0;font:400 clamp(26px,3vw,38px)/1 Anton,sans-serif}
 .arac p span{font:300 16px Jost,sans-serif;color:var(--soft);margin-left:10px}
@@ -137,7 +187,7 @@ img{max-width:100%;display:block}
 .daha .dug:hover{background:var(--ink);color:var(--bg)}
 
 /* Alt */
-.son{margin-top:clamp(80px,10vw,140px);background:#141414;color:#eee;padding-block:56px 28px}
+.son{background:#141414;color:#eee;padding-block:56px 28px}
 .son .g{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:32px}
 .son h3{font-size:26px;color:#fff;margin-bottom:8px}
 .son p{margin:0 0 8px;color:#bdb5aa;font-size:15px;font-weight:300;max-width:48ch}
@@ -150,12 +200,12 @@ img{max-width:100%;display:block}
 
 <header class="ust band" id="ust">
   <a class="lg" href="#" aria-label="Afiş İstanbul" style="font-size:38px"><span class="lg-a" aria-hidden="true">AFİ<span class="s">S<svg viewBox="0 0 100 100"><path fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" d="M48 0 V18 C72 20 82 34 81 50 C80 66 66 76 44 75"/></svg></span></span><span class="lg-b" aria-hidden="true" style="font-size:7px">İSTANBUL</span></a>
-  <nav><a href="#vitrin">Vitrin</a><a href="#program">Program</a></nav>
+  <nav><a href="#vitrin">Vitrin</a><a href="#program">Program</a><a href="#iletisim">İletişim</a></nav>
 </header>
 
 <section class="kapak">
   <div class="sol band">
-    <small id="aralik">İstanbul</small>
+    <small>İstanbul</small>
     <h1 aria-label="Çıkıyor muyuz?"><span aria-hidden="true" style="color:inherit"><b class="hk" style="font-weight:400">C<svg viewBox="0 0 100 100"><path fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" d="M48 0 V18 C72 20 82 34 81 50 C80 66 66 76 44 75"/></svg></b>IKIYOR <span>MUYUZ?</span></span></h1>
     <div style="display:grid;gap:22px"><p id="ozet"></p><a class="dug" href="#program">Bugünün programı <span aria-hidden="true">→</span></a></div>
   </div>
@@ -171,117 +221,218 @@ img{max-width:100%;display:block}
 <section class="band" id="program"><div class="w">
   <div class="bb"><h2>PROGRAM</h2><p>Günü ve türü seç, saatine göre bütün etkinlikler. Bilet satışı ilgili platformda yapılır.</p></div>
 </div>
-  <div class="pbar"><div class="w"><div class="gunler" id="gunler" role="group" aria-label="Gün seç"></div><div class="salon" id="salon" role="group" aria-label="Tür seç"></div></div></div>
+  <div class="pbar"><div class="w"><div class="hafta"><button type="button" class="ok" id="geri" aria-label="Önceki hafta"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><div class="gunler" id="gunler" role="group" aria-label="Gün seç"></div><button type="button" class="ok" id="ileri" aria-label="Sonraki hafta"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button><button type="button" class="tak" id="takAc" aria-haspopup="dialog" aria-controls="takvim"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><span>Takvim</span></button></div><div class="salon" id="salon" role="group" aria-label="Tür seç"></div></div></div>
   <div class="w">
-    <div class="arac"><p id="durum"></p><input id="ara" type="search" placeholder="Sanatçı, oyun ya da mekan ara" aria-label="Ara"></div>
+    <div class="arac"><p id="durum"></p><input id="ara" type="search" placeholder="Sanatçı, oyun ya da mekan ara (tüm tarihler)" aria-label="Tüm tarihlerde ara"></div>
     <div class="kart" id="kart"></div>
     <p class="bos" id="bos" hidden>Bu seçime uyan etkinlik yok. Başka bir gün ya da tür dene.</p>
     <div class="daha"><button class="dug" id="daha" type="button" hidden>Daha fazla göster</button></div>
   </div>
 </section>
+
+<section class="ilet band" id="iletisim"><div class="w">
+  <h2>İLETİŞİM</h2>
+  <div><p>Eksik bir etkinlik ya da yanlış bir bilgi mi gördün? Mekan ya da organizatörsen ve etkinliğinin listede olmasını istiyorsan bize yaz.</p><a class="dug" href="https://ig.me/m/afis.ist" rel="noopener">Instagram'dan mesaj at <span aria-hidden="true">→</span></a>__EPOSTA__</div>
+</div></section>
 </main>
+
+<div class="panel" id="takvim" role="dialog" aria-modal="true" aria-labelledby="takBas">
+  <div class="perde" data-kapat></div>
+  <div class="cek">
+    <header><h2 id="takBas">TAKVİM</h2><button type="button" class="kapat" data-kapat aria-label="Takvimi kapat">×</button></header>
+    <div class="aybas"><button type="button" id="ayGeri" aria-label="Önceki ay">‹</button><b id="ayAdi"></b><button type="button" id="ayIleri" aria-label="Sonraki ay">›</button></div>
+    <div class="izg" id="izg"></div>
+    <button type="button" class="tumay" id="tumAy"></button>
+    <p class="not">Bir güne dokun ya da ayın bütün programını gör. Rakamlar o gündeki etkinlik sayısı.</p>
+  </div>
+</div>
+
+<div class="secim" id="secim" role="dialog" aria-modal="true" aria-labelledby="secBas">
+  <div class="perde" data-kapat></div>
+  <div class="kt"><button type="button" class="kapat" data-kapat aria-label="Kapat">×</button><h2 id="secBas"></h2><p id="secAlt"></p><div id="secLink"></div></div>
+</div>
 
 <footer class="son band" id="hakkinda"><div class="w">
   <div class="g">
-    <div><a class="lg" href="#" aria-label="Afiş İstanbul" style="font-size:56px"><span class="lg-a" aria-hidden="true">AFİ<span class="s">S<svg viewBox="0 0 100 100"><path fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" d="M48 0 V18 C72 20 82 34 81 50 C80 66 66 76 44 75"/></svg></span></span><span class="lg-b" aria-hidden="true" style="font-size:10px">İSTANBUL</span></a><p>Şehrin bütün sahnelerini tek afişte toplayan rehber. Her gün güncellenir. Bu sayfa yeni tasarımın önizlemesidir; ana sayfa henüz eski tasarımda.</p></div>
-    <div><h3>Nereden geliyor?</h3><p>Etkinlikler bilet platformlarından ve mekanların kendi sitelerinden otomatik toplanır.</p></div>
+    <div><a class="lg" href="#" aria-label="Afiş İstanbul" style="font-size:56px"><span class="lg-a" aria-hidden="true">AFİ<span class="s">S<svg viewBox="0 0 100 100"><path fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" d="M48 0 V18 C72 20 82 34 81 50 C80 66 66 76 44 75"/></svg></span></span><span class="lg-b" aria-hidden="true" style="font-size:10px">İSTANBUL</span></a><p>Şehrin bütün sahnelerini tek afişte toplayan rehber. Her gün güncellenir.</p></div>
+    <div><h3>Nereden geliyor?</h3><p>Etkinlikler bilet platformlarından ve mekanların kendi sitelerinden toplanır. Bilet satışı ilgili platformda yapılır; afişler o platformlara aittir.</p></div>
     <div><h3>Takip et</h3><p>Seçkiler ve günlük program Instagram'da: @afis.ist</p></div>
   </div>
   <div class="alt2"><span id="guncel"></span><span>İstanbul</span></div>
 </div></footer>
 
 <script>
-{
-const V = __VERI__;
+(async () => {
 const KAT = {"Konser":"Konser","Tiyatro":"Tiyatro","Sahne":"Tiyatro","Stand-up":"Stand-up","Dans":"Dans & Opera","Çocuk":"Çocuk & Aile","Gece / DJ":"Gece","Festival":"Festival"};
 const RENK = {"Konser":"#e8352b","Tiyatro":"#1f3fbf","Stand-up":"#a67c00","Dans & Opera":"#c2187a","Çocuk & Aile":"#0f8a8a","Gece":"#3a2a6b","Festival":"#e26a00"};
 const ORDER = Object.keys(RENK);
-const KAYNAK = {biletix:"Biletix",bugece:"BUGECE",biletinial:"Biletinial",paribu:"Paribu Pass",passo:"Passo",zorlupsm:"Zorlu PSM",tersane:"Tersane İstanbul",sehirtiyatrolari:"Şehir Tiyatroları",manuel:"Mekan"};
+const KAYNAK = {biletix:"Biletix",bugece:"BUGECE",biletinial:"Biletinial",paribu:"Paribu Pass",passo:"Passo",zorlupsm:"Zorlu PSM",tersane:"Tersane İstanbul",sehirtiyatrolari:"Şehir Tiyatroları",manuel:"Mekan",bubilet:"Bubilet"};
 const GUN = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
+const GK = ["Paz","Pzt","Sal","Çar","Per","Cum","Cmt"];
 const AY = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const up = s => String(s ?? "").toLocaleUpperCase("tr");
+const norm = s => String(s ?? "").toLocaleLowerCase("tr").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 const tarih = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
-const img = g => g ? (V.img[g] || g) : "";
+const iso = t => `${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,"0")}-${String(t.getDate()).padStart(2,"0")}`;
+const ekle = (s, n) => { const t = tarih(s); t.setDate(t.getDate()+n); return iso(t); };
+const pzt = s => { const t = tarih(s); t.setDate(t.getDate() - (t.getDay()+6)%7); return iso(t); };
 const $ = id => document.getElementById(id);
 const mekan = m => m.split(/ - |\(/)[0].trim();
 const katOf = e => KAT[e.k] || "Konser";
-
-const items = V.e.map(e => ({...e, kat: katOf(e)}));
-const gunler = [...new Set(items.map(e => e.d))].sort();
-const say = k => items.filter(e => e.kat === k).length;
-const now = new Date(), bugun = `${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,"0")}-${String(now.getDate()).padStart(2,"0")}`;
-const SAYFA = 24;
-let st = {gun: gunler.includes(bugun) ? bugun : gunler[0], kat: "", q: "", n: SAYFA};
-try { const s = JSON.parse(localStorage.getItem("afis-mix") || "{}"); if (s.kat && say(s.kat)) st.kat = s.kat; } catch (e) {}
-const kaydet = () => { try { localStorage.setItem("afis-mix", JSON.stringify({kat: st.kat})); } catch (e) {} };
-const gunEt = d => d === bugun ? "Bugün" : (tarih(d) - tarih(bugun)) / 864e5 === 1 ? "Yarın" : GUN[tarih(d).getDay()];
+// İstanbul saati (UTC+3)
+const ist = () => { const n = new Date(); return new Date(n.getTime() + n.getTimezoneOffset()*6e4 + 3*36e5); };
+const bugunF = () => iso(ist());
+const simdiF = () => { const s = ist(); return `${iso(s)} ${String(s.getHours()).padStart(2,"0")}:${String(s.getMinutes()).padStart(2,"0")}`; };
 const gunAd = e => `${GUN[tarih(e.d).getDay()]} ${tarih(e.d).getDate()} ${AY[tarih(e.d).getMonth()]}${e.t ? ", " + e.t : ""}`;
+const kaynaklar = e => [[e.src, e.u], ...(e.o || [])];
 
-// Kapak
-const ilk = tarih(gunler[0]), son = tarih(gunler[gunler.length-1]);
-$("aralik").textContent = `İstanbul · ${ilk.getDate()}–${son.getDate()} ${AY[son.getMonth()]} ${son.getFullYear()}`;
-$("ozet").textContent = `Konser, tiyatro, stand-up ve gece programı tek yerde: bu hafta ${items.length} etkinlik. Günü seç, türünü seç, biletini al.`;
-const S = V.secki, kap = S[0];
-if (!kap) { $("kfoto").remove(); document.querySelector(".kapak").style.gridTemplateColumns = "minmax(0,1fr)"; $("vitrin").remove(); }
-else $("kfoto").innerHTML = `<a href="${esc(kap.u)}" target="_blank" rel="noopener" style="--c:${RENK[katOf(kap)]}"><div class="cer" data-b="${esc(up(kap.b))}" data-k="${esc(katOf(kap))}" data-alt="${esc((kap.gs||[]).join(" "))}"><img class="bg" src="${img(kap.g)}" alt=""><img class="on" src="${img(kap.g)}" alt="${esc(kap.b)} afişi"></div><figcaption><b>${esc(up(kap.b))}</b>${esc(mekan(kap.m))} · ${esc(gunAd(kap))}</figcaption></a>`;
+let V;
+try { V = await (await fetch("onizleme-veri.json?v=__SURUM__")).json(); }
+catch (e) { $("bos").hidden = false; $("bos").textContent = "Etkinlikler yüklenemedi. Sayfayı yenilemeyi dene."; return; }
+const tum = V.e.map(e => ({...e, kat: katOf(e), ara: " " + norm(`${e.b} ${e.m} ${e.s || ""}`)}));
+const gecmedi = e => { const b = bugunF(); return e.d > b || (e.d === b && (!e.t || `${e.d} ${e.t}` >= simdiF())); };
+let items = [], sayac = {};
+const yenile = () => { items = tum.filter(gecmedi); sayac = {}; items.forEach(e => sayac[e.d] = (sayac[e.d] || 0) + 1); };
+yenile();
+const sonGun = () => items.length ? items[items.length - 1].d : bugunF();
 
-// Vitrin
-if (kap) $("vit").innerHTML = S.filter(e => e !== kap).slice(0, 5).map(e => `<a href="${esc(e.u)}" target="_blank" rel="noopener" style="--c:${RENK[katOf(e)]}">
-  <div class="fr cer" data-b="${esc(up(e.b))}" data-k="${esc(katOf(e))}" data-alt="${esc((e.gs||[]).join(" "))}"><img class="bg" src="${img(e.g)}" alt="" loading="lazy"><img class="on" src="${img(e.g)}" alt="${esc(e.b)} afişi" loading="lazy"></div>
-  <div class="alt"><span class="etk">${esc(katOf(e))}</span><h3>${esc(up(e.b))}</h3><span class="m">${esc(mekan(e.m))} · ${esc(gunAd(e))}</span></div></a>`).join("");
+// Tıklanınca bilet sitesi seçimi gereken kartlar için kayıt
+const KAYIT = [];
+const kayit = e => { KAYIT.push(e); return KAYIT.length - 1; };
+const link = (e, ic, sinif = "") => `<a${sinif ? ` class="${sinif}"` : ""} href="${esc(e.u)}" target="_blank" rel="noopener" style="--c:${RENK[katOf(e)]}"${kaynaklar(e).length > 1 ? ` data-r="${kayit(e)}" aria-haspopup="dialog"` : ""}>${ic}</a>`;
+const cer = (e, sinif, alt, lazy = true) => `<div class="${sinif} cer" data-b="${esc(up(e.b))}" data-k="${esc(katOf(e))}" data-alt="${esc((e.gs||[]).join(" "))}"><img class="bg" src="${esc(e.g)}" alt=""${lazy ? ' loading="lazy"' : ""} referrerpolicy="no-referrer"><img class="on" src="${esc(e.g)}" alt="${esc(alt)}"${lazy ? ' loading="lazy"' : ""} referrerpolicy="no-referrer">`;
 
-// Üst çubuk yüksekliği
-const ust = $("ust");
-new ResizeObserver(() => document.documentElement.style.setProperty("--uh", ust.offsetHeight + "px")).observe(ust);
+// Kapak ve vitrin (bu haftanın büyük salon geceleri; tarihi geçenler düşer)
+$("ozet").textContent = `Konser, tiyatro, stand-up ve gece programı tek yerde: önümüzdeki günlerde ${items.length} etkinlik. Günü seç, türünü seç, biletini al.`;
+const S = (V.secki || []).filter(gecmedi), kap = S[0];
+if (!kap) { $("kfoto").remove(); document.querySelector(".kapak").style.gridTemplateColumns = "minmax(0,1fr)"; $("vitrin").remove(); document.querySelector('.ust nav a[href="#vitrin"]')?.remove(); }
+else {
+  $("kfoto").innerHTML = link(kap, `${cer(kap, "", kap.b + " afişi", false)}</div><figcaption><b>${esc(up(kap.b))}</b>${esc(mekan(kap.m))} · ${esc(gunAd(kap))}</figcaption>`);
+  $("vit").innerHTML = S.slice(1, 6).map(e => link(e, `${cer(e, "fr", e.b + " afişi")}</div><div class="alt"><span class="etk">${esc(katOf(e))}</span><h3>${esc(up(e.b))}</h3><span class="m">${esc(mekan(e.m))} · ${esc(gunAd(e))}</span></div>`)).join("");
+}
 
-const pbar = document.querySelector(".pbar");
-new ResizeObserver(() => document.documentElement.style.setProperty("--sp", ust.offsetHeight + pbar.offsetHeight + 8 + "px")).observe(pbar);
-const yukari = () => { const d = $("durum"); if (d.getBoundingClientRect().top < ust.offsetHeight + pbar.offsetHeight) d.scrollIntoView(); };
+const VKAYIT = KAYIT.length;
+// Yapışkan çubukların yüksekliği
+const ust = $("ust"), pbar = document.querySelector(".pbar");
+const olc = () => document.documentElement.style.setProperty("--uh", ust.offsetHeight + "px");
+new ResizeObserver(olc).observe(ust);
+const kaydir = el => window.scrollTo({top: el.getBoundingClientRect().top + window.scrollY - ust.offsetHeight, behavior: "smooth"});
+// Menü: bölümün tam başına, üst çubuğun altına
+document.querySelectorAll('.ust nav a, .kapak .dug').forEach(a => a.addEventListener("click", ev => {
+  const h = document.querySelector(a.getAttribute("href")); if (!h) return;
+  ev.preventDefault(); kaydir(h); history.replaceState(null, "", a.getAttribute("href"));
+}));
+const listeye = () => { const d = $("durum"); const ust2 = ust.offsetHeight + pbar.offsetHeight; if (d.getBoundingClientRect().top < ust2) window.scrollTo({top: d.getBoundingClientRect().top + window.scrollY - ust2 - 8}); };
+
+const SAYFA = 24;
+let st = {mod: "gun", gun: bugunF(), ay: bugunF().slice(0,7), hafta: pzt(bugunF()), kat: "", q: "", n: SAYFA, takAy: bugunF().slice(0,7)};
+if (!sayac[st.gun]) { const i = Object.keys(sayac).sort()[0]; if (i) { st.gun = i; st.hafta = pzt(i); } }
+try { const s = JSON.parse(localStorage.getItem("afis-mix") || "{}"); if (s.kat && RENK[s.kat]) st.kat = s.kat; } catch (e) {}
+const kaydet = () => { try { localStorage.setItem("afis-mix", JSON.stringify({kat: st.kat})); } catch (e) {} };
+const gunEt = d => d === bugunF() ? "Bugün" : d === ekle(bugunF(), 1) ? "Yarın" : GK[tarih(d).getDay()];
+
+function haftaCiz() {
+  const b = bugunF();
+  $("gunler").innerHTML = [...Array(7)].map((_, i) => ekle(st.hafta, i)).map(d => { const t = tarih(d);
+    return `<button type="button" class="${d === b ? "bugun" : ""}" data-g="${d}" aria-pressed="${st.mod === "gun" && !st.q && d === st.gun}" ${d < b ? "disabled" : ""} aria-label="${t.getDate()} ${AY[t.getMonth()]} ${GUN[t.getDay()]}, ${sayac[d] || 0} etkinlik"><b>${t.getDate()}</b><small class="uzun">${gunEt(d)} · ${sayac[d] || 0}</small><small class="kisa">${GK[t.getDay()]}</small></button>`; }).join("");
+  $("geri").disabled = st.hafta <= pzt(b);
+  $("ileri").disabled = ekle(st.hafta, 7) > sonGun();
+}
+function kartHtml(e) {
+  const gor = e.g ? `${cer(e, "gor", "")}` : `<div class="gor yok"><span class="mk">AFİŞ<small>${esc(e.kat)}</small></span><span class="ad">${esc(up(e.b))}</span>`;
+  const n = kaynaklar(e).length;
+  return link(e, `${gor}<span class="pil">${esc(e.kat)}</span><b class="sa">${esc(e.t || "")}</b></div>
+    <div class="bil"><h3>${e.t ? `<span class="saat">${esc(e.t)}</span>` : ""}${esc(up(e.b))}</h3><span class="y">${esc(e.m)}</span><span class="s">${esc(e.s)}</span><span class="git"><span>Bilet</span><span>${n > 1 ? `${n} sitede` : esc(KAYNAK[e.src] || e.src)} →</span></span></div>`);
+}
 function ciz() {
-  $("salon").innerHTML = ["", ...ORDER.filter(say)].map(k => `<button type="button" data-k="${esc(k)}" aria-pressed="${k===st.kat}" style="--c:${k ? RENK[k] : "var(--ink)"}"><i></i>${k ? esc(k) : "Hepsi"}<small>${k ? say(k) : items.length}</small></button>`).join("");
-  const q = st.q.toLocaleLowerCase("tr");
-  const uyar = e => (!st.kat || e.kat === st.kat) && (!q || `${e.b} ${e.m} ${e.s}`.toLocaleLowerCase("tr").includes(q));
-  $("gunler").innerHTML = gunler.map(d => `<button type="button" data-g="${d}" aria-pressed="${d===st.gun}"><b>${tarih(d).getDate()}</b><small>${gunEt(d)} · ${items.filter(e => e.d === d && uyar(e)).length}</small></button>`).join("");
-  const l = items.filter(e => e.d === st.gun && uyar(e)).sort((a,b) => (a.t||"").localeCompare(b.t||"") || a.b.localeCompare(b.b, "tr"));
-  const t = tarih(st.gun);
-  $("durum").innerHTML = `${esc(up(`${t.getDate()} ${AY[t.getMonth()]} ${GUN[t.getDay()]}`))}<span>${l.length} etkinlik${st.kat ? " · " + esc(st.kat) : ""}</span>`;
-  $("kart").innerHTML = l.slice(0, st.n).map(e => `<a href="${esc(e.u)}" target="_blank" rel="noopener" style="--c:${RENK[e.kat]}">
-    ${e.g ? `<div class="gor cer" data-b="${esc(up(e.b))}" data-k="${esc(e.kat)}" data-alt="${esc((e.gs||[]).join(" "))}"><img class="bg" src="${img(e.g)}" alt="" loading="lazy"><img class="on" src="${img(e.g)}" alt="" loading="lazy">` : `<div class="gor yok"><span class="mk">AFİŞ<small>${esc(e.kat)}</small></span><span class="ad">${esc(up(e.b))}</span>`}<span class="pil">${esc(e.kat)}</span><b class="sa">${esc(e.t || "")}</b></div>
-    <div class="bil"><h3>${e.t ? `<span class="saat">${esc(e.t)}</span>` : ""}${esc(up(e.b))}</h3><span class="y">${esc(e.m)}</span><span class="s">${esc(e.s)}</span><span class="git"><span>Bilet</span><span>${esc(KAYNAK[e.src] || e.src)} →</span></span></div></a>`).join("");
+  haftaCiz();
+  KAYIT.length = VKAYIT;  // kapak ve vitrin kayıtları kalsın
+  const q = norm(st.q);
+  let havuz, bas;
+  if (q) { havuz = items.filter(e => e.ara.includes(" " + q)); bas = `“${st.q}”`; }
+  else if (st.mod === "ay") { havuz = items.filter(e => e.d.startsWith(st.ay)); const [y, m] = st.ay.split("-").map(Number); bas = up(`${AY[m-1]} ${y}`); }
+  else { havuz = items.filter(e => e.d === st.gun); const t = tarih(st.gun); bas = up(`${t.getDate()} ${AY[t.getMonth()]} ${GUN[t.getDay()]}`); }
+  const say = k => k ? havuz.filter(e => e.kat === k).length : havuz.length;
+  if (st.kat && !say(st.kat)) st.kat = "";
+  $("salon").innerHTML = ["", ...ORDER.filter(say)].map(k => `<button type="button" data-k="${esc(k)}" aria-pressed="${k===st.kat}" style="--c:${k ? RENK[k] : "var(--ink)"}"><i></i>${k ? esc(k) : "Hepsi"}<small>${say(k)}</small></button>`).join("");
+  const l = havuz.filter(e => !st.kat || e.kat === st.kat).sort((a,b) => a.d.localeCompare(b.d) || (a.t||"99").localeCompare(b.t||"99") || a.b.localeCompare(b.b, "tr"));
+  $("durum").innerHTML = `${esc(bas)}<span>${l.length} etkinlik${st.kat ? " · " + esc(st.kat) : ""}</span>`;
+  const g = l.slice(0, st.n);
+  if (q || st.mod === "ay") {
+    let h = "", onceki = "";
+    g.forEach(e => { if (e.d !== onceki) { onceki = e.d; const t = tarih(e.d); h += `<h3 class="gunb">${esc(up(`${t.getDate()} ${AY[t.getMonth()]} ${GUN[t.getDay()]}`))}<small>${l.filter(x => x.d === e.d).length} etkinlik</small></h3>`; } h += kartHtml(e); });
+    $("kart").innerHTML = h;
+  } else $("kart").innerHTML = g.map(kartHtml).join("");
   $("bos").hidden = l.length > 0;
+  $("bos").textContent = q ? "Aramana uyan, tarihi geçmemiş bir etkinlik bulamadık. Başka bir isim ya da mekan dene." : "Bu seçime uyan etkinlik yok. Başka bir gün ya da tür dene.";
   $("daha").hidden = l.length <= st.n;
   $("daha").textContent = `Daha fazla göster (${Math.max(0, l.length - st.n)})`;
 }
-$("salon").addEventListener("click", ev => { const b = ev.target.closest("button"); if (!b) return; st.kat = b.dataset.k; st.n = SAYFA; kaydet(); ciz(); yukari(); });
-$("gunler").addEventListener("click", ev => { const b = ev.target.closest("button"); if (!b) return; st.gun = b.dataset.g; st.n = SAYFA; ciz(); yukari(); });
-$("durum").addEventListener("click", ev => { if (ev.target.id === "temizle") { st.kat = ""; kaydet(); ciz(); } });
+function gunSec(d) { st.mod = "gun"; st.gun = d; st.hafta = pzt(d); st.q = ""; $("ara").value = ""; st.n = SAYFA; ciz(); }
+
+// Takvim paneli
+function takCiz() {
+  const [y, m] = st.takAy.split("-").map(Number), b = bugunF();
+  $("ayAdi").textContent = up(`${AY[m-1]} ${y}`);
+  let h = ["Pzt","Sal","Çar","Per","Cum","Cmt","Paz"].map(g => `<div class="gb">${g}</div>`).join("") + "<div></div>".repeat((new Date(y, m-1, 1).getDay()+6)%7);
+  for (let g = 1; g <= new Date(y, m, 0).getDate(); g++) {
+    const d = iso(new Date(y, m-1, g)), n = sayac[d] || 0;
+    h += `<button type="button" data-g="${d}" ${d < b || !n ? "disabled" : ""} aria-pressed="${st.mod === "gun" && d === st.gun}" aria-label="${g} ${AY[m-1]}, ${n} etkinlik"><b>${g}</b><small>${n || ""}</small></button>`;
+  }
+  $("izg").innerHTML = h;
+  const top = items.filter(e => e.d.startsWith(st.takAy)).length;
+  $("tumAy").textContent = `${AY[m-1]} ayının bütün programı (${top})`;
+  $("tumAy").disabled = !top;
+  $("ayGeri").disabled = st.takAy <= b.slice(0,7);
+  $("ayIleri").disabled = st.takAy >= sonGun().slice(0,7);
+}
+let odak = null;
+const ac = id => { odak = document.activeElement; $(id).classList.add("acik"); document.body.style.overflow = "hidden"; $(id).querySelector(".kapat").focus(); };
+const kapat = id => { $(id).classList.remove("acik"); document.body.style.overflow = ""; odak && odak.focus(); };
+const ayKay = n => { const [y, m] = st.takAy.split("-").map(Number); st.takAy = iso(new Date(y, m-1+n, 1)).slice(0,7); takCiz(); };
+
+$("gunler").addEventListener("click", ev => { const b = ev.target.closest("button"); if (!b || b.disabled) return; gunSec(b.dataset.g); listeye(); });
+$("geri").addEventListener("click", () => { st.hafta = ekle(st.hafta, -7); const i = [...Array(7)].map((_, k) => ekle(st.hafta, k)).find(d => sayac[d]); i ? gunSec(i) : ciz(); });
+$("ileri").addEventListener("click", () => { st.hafta = ekle(st.hafta, 7); const i = [...Array(7)].map((_, k) => ekle(st.hafta, k)).find(d => sayac[d]); i ? gunSec(i) : ciz(); });
+$("takAc").addEventListener("click", () => { st.takAy = (st.mod === "ay" ? st.ay : st.gun).slice(0,7); takCiz(); ac("takvim"); });
+$("ayGeri").addEventListener("click", () => ayKay(-1));
+$("ayIleri").addEventListener("click", () => ayKay(1));
+$("izg").addEventListener("click", ev => { const b = ev.target.closest("button"); if (!b || b.disabled) return; gunSec(b.dataset.g); kapat("takvim"); listeye(); });
+$("tumAy").addEventListener("click", () => { st.mod = "ay"; st.ay = st.takAy; st.q = ""; $("ara").value = ""; st.n = SAYFA; ciz(); kapat("takvim"); listeye(); });
+$("salon").addEventListener("click", ev => { const b = ev.target.closest("button"); if (!b) return; st.kat = b.dataset.k; st.n = SAYFA; kaydet(); ciz(); listeye(); });
 $("ara").addEventListener("input", ev => { st.q = ev.target.value.trim(); st.n = SAYFA; ciz(); });
 $("daha").addEventListener("click", () => { st.n += SAYFA; ciz(); });
-$("gunler").addEventListener("keydown", ev => {
-  if (ev.key !== "ArrowRight" && ev.key !== "ArrowLeft") return;
-  const i = gunler.indexOf(st.gun) + (ev.key === "ArrowRight" ? 1 : -1);
-  if (gunler[i]) { st.gun = gunler[i]; ciz(); $("gunler").querySelector(`[data-g="${st.gun}"]`).focus(); }
+// Birden çok sitede satılan etkinlik: hangi siteden?
+document.addEventListener("click", ev => {
+  const a = ev.target.closest("a[data-r]"); if (!a) return;
+  ev.preventDefault();
+  const e = KAYIT[+a.dataset.r], k = kaynaklar(e);
+  $("secBas").textContent = up(e.b);
+  $("secAlt").textContent = `${gunAd(e)} · ${mekan(e.m)}. Bu etkinlik ${k.length} sitede satışta; biletini hangisinden almak istersin?`;
+  $("secLink").innerHTML = k.map(([s, u]) => `<a class="sec" href="${esc(u)}" target="_blank" rel="noopener">${esc(KAYNAK[s] || s)}<span aria-hidden="true">→</span></a>`).join("");
+  ac("secim");
 });
-// Yüklenemeyen afiş kırık görünmesin: yerine tasarlanmış AFİŞ kartı
+document.querySelectorAll("[data-kapat]").forEach(el => el.addEventListener("click", () => kapat(el.closest(".panel,.secim").id)));
+document.addEventListener("keydown", ev => { if (ev.key === "Escape") ["takvim", "secim"].forEach(id => $(id).classList.contains("acik") && kapat(id)); });
+
+// Yüklenemeyen afiş kırık görünmesin: sıradaki kaynağın afişi, o da yoksa AFİŞ kartı
 document.addEventListener("error", ev => {
   const i = ev.target, c = i.tagName === "IMG" && i.closest(".cer");
   if (!c || c.classList.contains("yok")) return;
   const simdi = c.dataset.cur || c.querySelector("img").getAttribute("src");
-  if (i.getAttribute("src") !== simdi) return;   // bu adres zaten değiştirildi
+  if (i.getAttribute("src") !== simdi) return;
   const yedek = (c.dataset.alt || "").split(" ").filter(Boolean);
-  if (yedek.length) {   // sıradaki kaynağın afişini dene
-    c.dataset.cur = yedek[0]; c.dataset.alt = yedek.slice(1).join(" ");
-    c.querySelectorAll("img").forEach(x => x.src = yedek[0]);
-    return;
-  }
+  if (yedek.length) { c.dataset.cur = yedek[0]; c.dataset.alt = yedek.slice(1).join(" "); c.querySelectorAll("img").forEach(x => x.src = yedek[0]); return; }
   c.classList.add("yok");
   c.querySelectorAll("img").forEach(x => x.remove());
   c.insertAdjacentHTML("afterbegin", `<span class="mk">AFİŞ<small>${esc(c.dataset.k)}</small></span><span class="ad">${esc(c.dataset.b)}</span>`);
 }, true);
 $("guncel").textContent = `Son güncelleme: ${V.guncel}`;
 ciz();
-}
+// Sayfa açık kalırsa saati geçenleri dakikada bir düşür
+setInterval(() => { const once = items.length; yenile(); if (items.length !== once) { if (st.mod === "gun" && !sayac[st.gun]) { const i = Object.keys(sayac).sort()[0]; if (i) { st.gun = i; st.hafta = pzt(i); } } ciz(); } }, 60000);
+})();
 </script>
 </body>
 </html>

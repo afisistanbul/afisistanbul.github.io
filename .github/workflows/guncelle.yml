@@ -48,14 +48,14 @@ jobs:
         run: |
           cp kod/site/index.html index.html && cp kod/site/veri.json veri.json
           cp kod/site/secki.html secki.html
-          cp kod/site/onizleme.html onizleme.html || true
+          cp kod/site/onizleme.html onizleme.html && cp kod/site/onizleme-veri.json onizleme-veri.json || true
           rm -rf story && cp -r kod/site/story story
 
       - name: Değişiklikleri kaydet
         run: |
           git config user.name "afis-istanbul-bot"
           git config user.email "afis-istanbul-bot@users.noreply.github.com"
-          git add -A index.html veri.json secki.html onizleme.html story kod/data
+          git add -A index.html veri.json secki.html onizleme.html onizleme-veri.json story kod/data
           if git diff --cached --quiet; then
             echo "Değişiklik yok."
           else

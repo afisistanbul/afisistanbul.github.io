@@ -10,6 +10,9 @@ from difflib import SequenceMatcher
 from ortak import tr_kucuk
 
 ONCELIK = ["manuel", "zorlupsm", "sehirtiyatrolari", "tersane", "paribu", "passo", "biletix", "biletinial", "bugece"]
+# Afişte bilet platformlarının görseli önce gelir: mekan siteleri (ör. Zorlu PSM) zaman zaman
+# bir etkinliğe başka bir oyunun afişini koyabiliyor.
+GORSEL_ONCELIK = ["manuel", "biletix", "passo", "biletinial", "paribu", "bugece", "sehirtiyatrolari", "tersane", "zorlupsm"]
 KATEGORI_ONCELIK = ["Stand-up", "Çocuk", "Dans", "Tiyatro", "Konser", "Festival", "Gece / DJ"]
 
 
@@ -32,6 +35,10 @@ def ayni_mi(a, b):
     return bool(ma) and ma == mb and SequenceMatcher(None, x, y).ratio() >= 0.6
 
 
+def _gorsel_sira(kaynak):
+    return GORSEL_ONCELIK.index(kaynak) if kaynak in GORSEL_ONCELIK else len(GORSEL_ONCELIK)
+
+
 def tekillestir(kayitlar):
     sirali = sorted(kayitlar, key=lambda k: ONCELIK.index(k["kaynak"]) if k["kaynak"] in ONCELIK else 99)
     kalan, gruplar = [], {}
@@ -47,10 +54,14 @@ def tekillestir(kayitlar):
         for alan in ("saat", "semt", "fiyat_baslangic", "gorsel", "mekan"):
             if not es.get(alan) and k.get(alan):
                 es[alan] = k[alan]
+        if k.get("gorsel") and _gorsel_sira(k["kaynak"]) < _gorsel_sira(es.get("_gorsel_kaynagi") or es["kaynak"]):
+            es["gorsel"], es["_gorsel_kaynagi"] = k["gorsel"], k["kaynak"]
         if k["fiyat_baslangic"] and es["fiyat_baslangic"] and k["fiyat_baslangic"] < es["fiyat_baslangic"]:
             es["fiyat_baslangic"] = k["fiyat_baslangic"]
         # Daha özel kategori kazanır (ör. Biletix 'Tiyatro' der, Biletinial 'Stand-up')
         ka, kb = es["kategori"], k["kategori"]
         if kb in KATEGORI_ONCELIK and (ka not in KATEGORI_ONCELIK or KATEGORI_ONCELIK.index(kb) < KATEGORI_ONCELIK.index(ka)):
             es["kategori"] = kb
+    for k in kalan:
+        k.pop("_gorsel_kaynagi", None)
     return kalan

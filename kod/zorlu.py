@@ -63,7 +63,7 @@ def oku(baslangic, bitis):
                 tarih=t.isoformat(), saat=saat.group(1).replace(".", ":") if saat else None,
                 baslik=tr_baslik(baslik) if baslik.isupper() else baslik, kategori=kat,
                 mekan=f"Zorlu PSM - {tr_baslik(sahne)}" if sahne and sahne.upper() != "ZORLU PSM" else "Zorlu PSM", semt="Beşiktaş",
-                bilet_linki=htmlmod.unescape(bilet.group(1)) if bilet else (f"https://www.zorlupsm.com{detay.group(1)}" if detay else None),
+                bilet_linki=htmlmod.unescape(bilet.group(1)).replace("passo.com.tr/tr/event/", "passo.com.tr/tr/etkinlik/") if bilet else (f"https://www.zorlupsm.com{detay.group(1)}" if detay else None),
                 gorsel=(resim.group(1) if resim.group(1).startswith("http") else "https://www.zorlupsm.com" + resim.group(1)) if resim else None,
                 kaynak="zorlupsm", kaynak_id=detay.group(1).split("?")[0].rsplit("/", 1)[-1] if detay else None,
             ))

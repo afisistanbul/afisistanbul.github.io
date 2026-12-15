@@ -1,67 +1,7 @@
 {
  "tarih": "2026-12-16",
- "toplam_etkinlik": 78,
+ "toplam_etkinlik": 84,
  "secilen": [
-  {
-   "tarih": "2026-12-16",
-   "saat": "19:00",
-   "baslik": "Gabbro Dream Theatre",
-   "kategori": "Konser",
-   "mekan": "Swissotel The Bosphorus",
-   "semt": "Beşiktaş",
-   "fiyat_baslangic": null,
-   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/gabbro-dream-theatre-swissotel-the-bosphorus-istanbul/14398352",
-   "kaynak": "passo",
-   "kaynak_id": "14398352",
-   "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/03122026100937-1920x1080.jpg?w=760&h=400",
-   "cekilme_zamani": "2026-12-15 14:14",
-   "diger_linkler": [],
-   "diger_gorseller": [],
-   "puan": 2.5,
-   "neden": [
-    "haftada tek gece"
-   ]
-  },
-  {
-   "tarih": "2026-12-16",
-   "saat": "19:00",
-   "baslik": "İstanbul'da Şeb-i Arus \"Yansımalar\"",
-   "kategori": "Konser",
-   "mekan": "Muammer Karaca Tiyatrosu",
-   "semt": null,
-   "fiyat_baslangic": null,
-   "bilet_linki": "https://biletinial.com/tr-tr/muzik/istanbulda-seb-i-arus-yansimalar",
-   "kaynak": "biletinial",
-   "kaynak_id": "77442",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/istanbulda-seb-i-arus-yansimalar-2026128135435db72e7efbf3448e2aa6972aede620073.png",
-   "cekilme_zamani": "2026-12-15 14:13",
-   "diger_linkler": [],
-   "diger_gorseller": [],
-   "puan": 2.5,
-   "neden": [
-    "haftada tek gece"
-   ]
-  },
-  {
-   "tarih": "2026-12-16",
-   "saat": "19:30",
-   "baslik": "Nağmekâr",
-   "kategori": "Konser",
-   "mekan": "Türkiye Turing ve Otomobil Kurumu",
-   "semt": "Türkiye Turing Ve Otomobil Kurumu Sanayi Mah. Seyrantepe Girişi Sarıyer",
-   "fiyat_baslangic": 142.51,
-   "bilet_linki": "https://biletinial.com/tr-tr/muzik/nagmekar-istanbul-devlet-turk-muzigi-toplulugu",
-   "kaynak": "biletinial",
-   "kaynak_id": "56375",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/nagmekr-istanbul-devlet-turk-muzigi-toplulugu-20261214113526b479ab59708f40d38fc5f9aa1270383b.jpg",
-   "cekilme_zamani": "2026-12-15 14:13",
-   "diger_linkler": [],
-   "diger_gorseller": [],
-   "puan": 2.5,
-   "neden": [
-    "haftada tek gece"
-   ]
-  },
   {
    "tarih": "2026-12-16",
    "saat": "20:00",
@@ -74,7 +14,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5CRSL",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/crr16aralik-26su.png",
-   "cekilme_zamani": "2026-12-15 14:12",
+   "cekilme_zamani": "2026-12-15 17:36",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 5.5,
@@ -95,7 +35,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "70096",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/topragin-sesi-20261127234716d061e4dfd8b14be9a9e7abac0240fc23.jpg",
-   "cekilme_zamani": "2026-12-15 14:13",
+   "cekilme_zamani": "2026-12-15 17:38",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 5.5,
@@ -116,12 +56,33 @@
    "kaynak": "biletix",
    "kaynak_id": "5KAKH",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5KAKH-BU27.png",
-   "cekilme_zamani": "2026-12-15 14:12",
+   "cekilme_zamani": "2026-12-15 17:36",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 4.5,
    "neden": [
     "bilinen mekan",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-16",
+   "saat": "20:30",
+   "baslik": "Bülent Ersoy",
+   "kategori": "Konser",
+   "mekan": "Bostancı Gösteri Merkezi",
+   "semt": "Kadıköy",
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.bubilet.com.tr/istanbul/etkinlik/bulent-ersoy-konseri/seans/283952",
+   "kaynak": "bubilet",
+   "kaynak_id": "283952",
+   "gorsel": null,
+   "cekilme_zamani": "2026-12-15 17:38",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 5.5,
+   "neden": [
+    "büyük mekan",
     "haftada tek gece"
    ]
   },
@@ -137,12 +98,54 @@
    "kaynak": "biletix",
    "kaynak_id": "5BA09",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5BA09-ecgunduz-1920.png",
-   "cekilme_zamani": "2026-12-15 14:12",
+   "cekilme_zamani": "2026-12-15 17:36",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 5.5,
    "neden": [
     "büyük mekan",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-16",
+   "saat": "21:00",
+   "baslik": "Joker",
+   "kategori": "Konser",
+   "mekan": "Dorock XL Kadıköy",
+   "semt": "Kadıköy",
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.bubilet.com.tr/istanbul/etkinlik/joker-konseri/seans/312031",
+   "kaynak": "bubilet",
+   "kaynak_id": "312031",
+   "gorsel": null,
+   "cekilme_zamani": "2026-12-15 17:38",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 4.5,
+   "neden": [
+    "bilinen mekan",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-16",
+   "saat": "21:30",
+   "baslik": "Batuhan Kordel",
+   "kategori": "Konser",
+   "mekan": "Blind İstanbul",
+   "semt": null,
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.bubilet.com.tr/istanbul/etkinlik/batuhan-kordel-konseri/seans/280037",
+   "kaynak": "bubilet",
+   "kaynak_id": "280037",
+   "gorsel": null,
+   "cekilme_zamani": "2026-12-15 17:38",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 4.5,
+   "neden": [
+    "bilinen mekan",
     "haftada tek gece"
    ]
   },
@@ -158,7 +161,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5O262",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5O262-BU27.png",
-   "cekilme_zamani": "2026-12-15 14:12",
+   "cekilme_zamani": "2026-12-15 17:37",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -186,7 +189,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "kel-diva",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/55GB2-26su.png",
-   "cekilme_zamani": "2026-12-15 14:13",
+   "cekilme_zamani": "2026-12-15 17:38",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -220,7 +223,7 @@
    "kaynak": "paribu",
    "kaynak_id": "elma-labrador-cimen",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5PS27normal.png",
-   "cekilme_zamani": "2026-12-15 14:13",
+   "cekilme_zamani": "2026-12-15 17:38",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -254,7 +257,7 @@
    "kaynak": "passo",
    "kaynak_id": "14502320",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5GMOE-ruhS2-1920.png",
-   "cekilme_zamani": "2026-12-15 14:14",
+   "cekilme_zamani": "2026-12-15 17:38",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -278,49 +281,42 @@
   {
    "tarih": "2026-12-16",
    "saat": "20:30",
-   "baslik": "Özkan Sağın - Hayret Nasıl Yaşıyorum?",
+   "baslik": "Pişman Olmazsın.com",
    "kategori": "Tiyatro",
-   "mekan": "Duru Tiyatro - Watergarden Performans Merkezi",
-   "semt": "Ataşehir",
-   "fiyat_baslangic": 900,
-   "bilet_linki": "https://www.biletix.com/etkinlik/5PD63/TURKIYE/tr/art-ozkan-sagin-hayret-nasil-yasiyorum-16-12-2026-istanbul",
-   "kaynak": "biletix",
-   "kaynak_id": "5PD63",
-   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5PD63-6-11-26su.png",
-   "cekilme_zamani": "2026-12-15 14:12",
-   "diger_linkler": [
-    {
-     "kaynak": "biletinial",
-     "link": "https://biletinial.com/tr-tr/tiyatro/ozkan-sagin-hayret-nasil-yasiyorum"
-    }
-   ],
-   "diger_gorseller": [
-    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozkan-sagin-hayret-nasil-yasiyorum-202611516524978892b493c704f6da79dd3e22ce90e0a.jpeg"
-   ],
-   "puan": 5.0,
+   "mekan": "Tiyatro Akla Kara Kadıköy Sahnesi",
+   "semt": null,
+   "fiyat_baslangic": 1096.0,
+   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/pisman-olmazsincom",
+   "kaynak": "biletinial",
+   "kaynak_id": "76962",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/pisman-olmazsincom-20261129111739b93d1e6c9e2d4addaf72d175e3a57465.jpeg",
+   "cekilme_zamani": "2026-12-15 17:38",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 4.5,
    "neden": [
     "bilinen mekan",
-    "2 sitede satışta",
     "haftada tek gece"
    ]
   },
   {
    "tarih": "2026-12-16",
-   "saat": "20:00",
-   "baslik": "Kadıköy Stand-up Gecesi - Boğaziçi Komedi Kulübü",
+   "saat": "20:30",
+   "baslik": "Uraz Kaygılaroğlu \"Still Standing\"",
    "kategori": "Stand-up",
-   "mekan": "FLU Performance Kadıköy",
-   "semt": "Kadıköy",
-   "fiyat_baslangic": 336.0,
-   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/bogazici-komedi-kulubu-kadikoy-stand-up-gecesi",
-   "kaynak": "biletinial",
-   "kaynak_id": "33235",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kadikoy-stand-up-gecesi-bogazici-komedi-kulubu-20261051633196b8cb3d5232a4cfb99d79296eadb276a.jpg",
-   "cekilme_zamani": "2026-12-15 14:13",
+   "mekan": "Leyla Gencer Opera ve Sanat Merkezi",
+   "semt": null,
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.bubilet.com.tr/istanbul/etkinlik/still-standing-uraz-kaygilaroglu-stand-up-/seans/300462",
+   "kaynak": "bubilet",
+   "kaynak_id": "300462",
+   "gorsel": null,
+   "cekilme_zamani": "2026-12-15 17:38",
    "diger_linkler": [],
    "diger_gorseller": [],
-   "puan": 2.5,
+   "puan": 4.5,
    "neden": [
+    "bilinen mekan",
     "haftada tek gece"
    ]
   },
@@ -336,7 +332,7 @@
    "kaynak": "passo",
    "kaynak_id": "13750324",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/27042026213051-beycrsm2030.png?w=760&h=400",
-   "cekilme_zamani": "2026-12-15 14:14",
+   "cekilme_zamani": "2026-12-15 17:38",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -355,26 +351,26 @@
   {
    "tarih": "2026-12-16",
    "saat": "20:30",
-   "baslik": "Stand up Kadıköy Açık Mikrofon Gecesi",
+   "baslik": "Kadıköy Komedi Kulübü Stand Up Gecesi",
    "kategori": "Stand-up",
-   "mekan": "Corner Kadıköy",
-   "semt": "Kadıköy",
-   "fiyat_baslangic": 175.0,
-   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/standupkadikoyacikmikrofon-cornerkadikoy-passo/12622347",
+   "mekan": "Vohu Sahne",
+   "semt": null,
+   "fiyat_baslangic": 300.0,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/kadikoykomedikulubu-standupgecesi-vohusahne-kadikoy-standup-istanbul-passo/13955342",
    "kaynak": "passo",
-   "kaynak_id": "12622347",
-   "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/17092026140108-acikmikrofon.jpg?w=760&h=400",
-   "cekilme_zamani": "2026-12-15 14:14",
+   "kaynak_id": "13955342",
+   "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/31102026221144-kkksgyty_1.png?w=760&h=400",
+   "cekilme_zamani": "2026-12-15 17:38",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
-     "link": "https://biletinial.com/tr-tr/tiyatro/kadikoy-acik-mikrofon-stand-up"
+     "link": "https://biletinial.com/tr-tr/tiyatro/kadikoy-komedi-kulubu-stand-up-gecesi"
     }
    ],
    "diger_gorseller": [
-    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kadikoy-acik-mikrofon-stand-up-202691617056c1c32864b7dd43d1850f2b52414d48ae.jpeg"
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kadikoy-komedi-kulubu-stand-up-gecesi-2026103020122429d54d65c72a47038427ca4a20884ee8.jpg"
    ],
-   "puan": 3.0,
+   "puan": 2.0,
    "neden": [
     "2 sitede satışta"
    ]
@@ -391,7 +387,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "71943",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/lego-ve-resimle-gelecegi-tasarliyorum-yas-grubu-4-7-202611261656598cdb1965849141549900025bbb33b747.jpg",
-   "cekilme_zamani": "2026-12-15 14:13",
+   "cekilme_zamani": "2026-12-15 17:38",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 5.0,
@@ -412,7 +408,7 @@
    "kaynak": "bugece",
    "kaynak_id": "6b12d48c31f740874cbd5fa6",
    "gorsel": "https://cdn.bugece.co/5cb979a0-972a-4bac-9176-260e526d832a",
-   "cekilme_zamani": "2026-12-15 14:13",
+   "cekilme_zamani": "2026-12-15 17:37",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
@@ -432,7 +428,7 @@
    "kaynak": "bugece",
    "kaynak_id": "6b0ffba0feaa7e4fada2d9cb",
    "gorsel": "https://cdn.bugece.co/ae072f65-a221-427d-8210-2f51a3713938",
-   "cekilme_zamani": "2026-12-15 14:13",
+   "cekilme_zamani": "2026-12-15 17:37",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.0,
@@ -454,7 +450,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "saticinin-olumu",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/55GA6_19201080.png",
-   "cekilme_zamani": "2026-12-15 14:13",
+   "cekilme_zamani": "2026-12-15 17:38",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -487,7 +483,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "unforgettables-by-cemil-new-year-comes",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/05102023121757-cml_1920x1080_psso.png?w=760&h=400",
-   "cekilme_zamani": "2026-12-15 14:13",
+   "cekilme_zamani": "2026-12-15 17:38",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -514,33 +510,12 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "dear-new-year-oner-karacuha-quartet-feat-dipnot",
    "gorsel": "https://www.zorlupsm.com/medium/Activity/Image/a799d624-2e3d-4382-a205-3ce0fcc81f7a",
-   "cekilme_zamani": "2026-12-15 14:13",
+   "cekilme_zamani": "2026-12-15 17:38",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 5.5,
    "neden": [
     "büyük mekan",
-    "haftada tek gece"
-   ]
-  },
-  {
-   "tarih": "2026-12-16",
-   "saat": "20:30",
-   "baslik": "Pişman Olmazsın.com",
-   "kategori": "Tiyatro",
-   "mekan": "Tiyatro Akla Kara Kadıköy Sahnesi",
-   "semt": null,
-   "fiyat_baslangic": 1096.0,
-   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/pisman-olmazsincom",
-   "kaynak": "biletinial",
-   "kaynak_id": "76962",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/pisman-olmazsincom-20261129111739b93d1e6c9e2d4addaf72d175e3a57465.jpeg",
-   "cekilme_zamani": "2026-12-15 14:13",
-   "diger_linkler": [],
-   "diger_gorseller": [],
-   "puan": 4.5,
-   "neden": [
-    "bilinen mekan",
     "haftada tek gece"
    ]
   },
@@ -556,7 +531,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "istanbul-marketing-summit",
    "gorsel": "https://www.zorlupsm.com/medium/Activity/Image/63d3a3f3-6ce1-414f-a065-26b9ba52ebab",
-   "cekilme_zamani": "2026-12-15 14:13",
+   "cekilme_zamani": "2026-12-15 17:38",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 4.0,
@@ -576,7 +551,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5FP59",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/6FP01-BU26.png",
-   "cekilme_zamani": "2026-12-15 14:12",
+   "cekilme_zamani": "2026-12-15 17:36",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -599,12 +574,12 @@
    "kategori": "Tiyatro",
    "mekan": "Dada Salon Kabarett",
    "semt": "Şişli",
-   "fiyat_baslangic": 1800,
+   "fiyat_baslangic": 2120.0,
    "bilet_linki": "https://www.biletix.com/etkinlik/5J815/TURKIYE/tr/art-eglenceli-cinayetler-kumpanyasi-metres-gazino-gecesi-16-12-2026-istanbul",
    "kaynak": "biletix",
    "kaynak_id": "5J815",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5J757-metresgazino.png",
-   "cekilme_zamani": "2026-12-15 14:12",
+   "cekilme_zamani": "2026-12-15 17:36",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -632,7 +607,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5SKAX",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/6SK02-BU27.png",
-   "cekilme_zamani": "2026-12-15 14:12",
+   "cekilme_zamani": "2026-12-15 17:37",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -660,7 +635,7 @@
    "kaynak": "passo",
    "kaynak_id": "14185319",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/10062026132012-evdetiyatro.jpeg?w=760&h=400",
-   "cekilme_zamani": "2026-12-15 14:14",
+   "cekilme_zamani": "2026-12-15 17:38",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -688,7 +663,7 @@
    "kaynak": "passo",
    "kaynak_id": "14439320",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/04122026211520-dfd.jpg?w=760&h=400",
-   "cekilme_zamani": "2026-12-15 14:14",
+   "cekilme_zamani": "2026-12-15 17:38",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -716,7 +691,7 @@
    "kaynak": "biletix",
    "kaynak_id": "56646",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/365CK-seyfi.jpg",
-   "cekilme_zamani": "2026-12-15 14:11",
+   "cekilme_zamani": "2026-12-15 17:36",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -733,6 +708,93 @@
   },
   {
    "tarih": "2026-12-16",
+   "saat": "20:30",
+   "baslik": "Stand up Kadıköy Açık Mikrofon Gecesi",
+   "kategori": "Stand-up",
+   "mekan": "Corner Kadıköy",
+   "semt": "Kadıköy",
+   "fiyat_baslangic": 175.0,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/standupkadikoyacikmikrofon-cornerkadikoy-passo/12622347",
+   "kaynak": "passo",
+   "kaynak_id": "12622347",
+   "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/17092026140108-acikmikrofon.jpg?w=760&h=400",
+   "cekilme_zamani": "2026-12-15 17:38",
+   "diger_linkler": [
+    {
+     "kaynak": "biletinial",
+     "link": "https://biletinial.com/tr-tr/tiyatro/kadikoy-acik-mikrofon-stand-up"
+    }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kadikoy-acik-mikrofon-stand-up-202691617056c1c32864b7dd43d1850f2b52414d48ae.jpeg"
+   ],
+   "puan": 3.0,
+   "neden": [
+    "2 sitede satışta"
+   ]
+  },
+  {
+   "tarih": "2026-12-16",
+   "saat": "19:00",
+   "baslik": "Gabbro Dream Theatre",
+   "kategori": "Konser",
+   "mekan": "Swissotel The Bosphorus",
+   "semt": "Beşiktaş",
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/gabbro-dream-theatre-swissotel-the-bosphorus-istanbul/14398352",
+   "kaynak": "passo",
+   "kaynak_id": "14398352",
+   "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/03122026100937-1920x1080.jpg?w=760&h=400",
+   "cekilme_zamani": "2026-12-15 17:38",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 2.5,
+   "neden": [
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-16",
+   "saat": "19:00",
+   "baslik": "İstanbul'da Şeb-i Arus \"Yansımalar\"",
+   "kategori": "Konser",
+   "mekan": "Muammer Karaca Tiyatrosu",
+   "semt": null,
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://biletinial.com/tr-tr/muzik/istanbulda-seb-i-arus-yansimalar",
+   "kaynak": "biletinial",
+   "kaynak_id": "77442",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/istanbulda-seb-i-arus-yansimalar-2026128135435db72e7efbf3448e2aa6972aede620073.png",
+   "cekilme_zamani": "2026-12-15 17:38",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 2.5,
+   "neden": [
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-16",
+   "saat": "19:30",
+   "baslik": "Nağmekâr",
+   "kategori": "Konser",
+   "mekan": "Türkiye Turing ve Otomobil Kurumu",
+   "semt": "Türkiye Turing Ve Otomobil Kurumu Sanayi Mah. Seyrantepe Girişi Sarıyer",
+   "fiyat_baslangic": 142.51,
+   "bilet_linki": "https://biletinial.com/tr-tr/muzik/nagmekar-istanbul-devlet-turk-muzigi-toplulugu",
+   "kaynak": "biletinial",
+   "kaynak_id": "56375",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/nagmekr-istanbul-devlet-turk-muzigi-toplulugu-20261214113526b479ab59708f40d38fc5f9aa1270383b.jpg",
+   "cekilme_zamani": "2026-12-15 17:38",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 2.5,
+   "neden": [
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-16",
    "saat": "19:30",
    "baslik": "Vuslatın Sedası: Tasavvuf Müziği Konseri ve Sema Mukabelesi Feyzullah Çelebi & PROF.DR. Mim Kemal Öke",
    "kategori": "Konser",
@@ -743,67 +805,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "77407",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/vuslatin-sedasi-tasavvuf-muzigi-konseri-ve-sema-mukabelesi-20261271711584517962da89e4e04a5bfc0c4f358e697.jpg",
-   "cekilme_zamani": "2026-12-15 14:13",
-   "diger_linkler": [],
-   "diger_gorseller": [],
-   "puan": 2.5,
-   "neden": [
-    "haftada tek gece"
-   ]
-  },
-  {
-   "tarih": "2026-12-16",
-   "saat": "20:00",
-   "baslik": "Ay Tedirginliği",
-   "kategori": "Tiyatro",
-   "mekan": "İBB Baruthane sahnesi",
-   "semt": "Bakırköy",
-   "fiyat_baslangic": 67.0,
-   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/ay-tedirginligi-bb",
-   "kaynak": "biletinial",
-   "kaynak_id": "65051",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ay-tedirginligi-bb-20261101034268c4a51e6a10448eca291bfdb7977d1ea.jpg",
-   "cekilme_zamani": "2026-12-15 14:13",
-   "diger_linkler": [],
-   "diger_gorseller": [],
-   "puan": 2.5,
-   "neden": [
-    "haftada tek gece"
-   ]
-  },
-  {
-   "tarih": "2026-12-16",
-   "saat": "20:00",
-   "baslik": "Engin Orta & Faik Pala",
-   "kategori": "Konser",
-   "mekan": "İBB Hoca Ahmet Yesevi Kültür Merkezi",
-   "semt": null,
-   "fiyat_baslangic": null,
-   "bilet_linki": "https://biletinial.com/tr-tr/muzik/engin-orta-faik-pala",
-   "kaynak": "biletinial",
-   "kaynak_id": "77563",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/engin-orta-faik-pala-20261211105854abb0a108af9d40beb66a6023a23682b1.png",
-   "cekilme_zamani": "2026-12-15 14:13",
-   "diger_linkler": [],
-   "diger_gorseller": [],
-   "puan": 2.5,
-   "neden": [
-    "haftada tek gece"
-   ]
-  },
-  {
-   "tarih": "2026-12-16",
-   "saat": "20:00",
-   "baslik": "Fehim Paşa Konağı",
-   "kategori": "Tiyatro",
-   "mekan": "Pendik Yunus Emre Kültür Merkezi",
-   "semt": null,
-   "fiyat_baslangic": 548.0,
-   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/fehim-pasa-konagi-1001snt",
-   "kaynak": "biletinial",
-   "kaynak_id": "17127",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/fehim-pasa-konagi-2026414151727cdcc6ef158aa48e9a63e789ab8060047.jpg",
-   "cekilme_zamani": "2026-12-15 14:13",
+   "cekilme_zamani": "2026-12-15 17:38",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,

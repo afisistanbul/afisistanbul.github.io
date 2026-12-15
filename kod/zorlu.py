@@ -43,7 +43,8 @@ def oku(baslangic, bitis):
             saat = re.search(r'<b class="hour">\s*([\d:\.]+)\s*</b>', kart)
             yer = re.search(r'<div class="location place">\s*<p>(.*?)</p>', kart, re.S)
             bilet = re.search(r'href="(https?://[^"]+)"[^>]*>\s*BİLET AL', kart)
-            resim = re.search(r'<img[^>]+src="([^"]+)"', kart)
+            # Yalnızca etkinlik görseli: son kartın içine sayfa altındaki logo/captcha görselleri de düşüyor
+            resim = re.search(r'<img[^>]+src="([^"]*/Activity/Image/[^"]+)"', kart)
             detay = re.search(r'href="(/etkinlikler/[^"]+)"[^>]*class="btn btn-primary"', kart)
             if not (baslik and tarih):
                 continue

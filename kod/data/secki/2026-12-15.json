@@ -14,7 +14,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "77319",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/yayli-dinleti-2026124171025e3c7d482cc984983a8e20e7ffff18339.jpg",
-   "cekilme_zamani": "2026-12-14 20:14",
+   "cekilme_zamani": "2026-12-15 03:18",
    "diger_linkler": [],
    "puan": 2.0,
    "neden": [
@@ -33,7 +33,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "76869",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-cinarin-izinden-yucel-pasmakciya-vefa-konseri-202611261543432fcf7192c5a34aa584e7a35c37f10189.jpg",
-   "cekilme_zamani": "2026-12-14 20:14",
+   "cekilme_zamani": "2026-12-15 03:18",
    "diger_linkler": [],
    "puan": 5.5,
    "neden": [
@@ -53,30 +53,11 @@
    "kaynak": "biletix",
    "kaynak_id": "5CRSK",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/crr15aralik-26su.png",
-   "cekilme_zamani": "2026-12-14 20:12",
+   "cekilme_zamani": "2026-12-15 03:15",
    "diger_linkler": [],
    "puan": 5.5,
    "neden": [
     "büyük mekan",
-    "haftada tek gece"
-   ]
-  },
-  {
-   "tarih": "2026-12-15",
-   "saat": "20:00",
-   "baslik": "Abdullah Kaymak ile Meşk – 6 Konser, 6 Farklı Tema",
-   "kategori": "Konser",
-   "mekan": "Kızlarağası Medresesi",
-   "semt": null,
-   "fiyat_baslangic": 1000.0,
-   "bilet_linki": "https://biletinial.com/tr-tr/muzik/abdullah-kaymak-ile-mesk-6-konser-6-farkli-tema",
-   "kaynak": "biletinial",
-   "kaynak_id": "76150",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/abdullah-kaymak-ile-mesk-6-konser-6-farkli-tema-20261192212a1d48c66c77a41a3b9c0910eb5b04c39.jpg",
-   "cekilme_zamani": "2026-12-14 20:14",
-   "diger_linkler": [],
-   "puan": 2.5,
-   "neden": [
     "haftada tek gece"
    ]
   },
@@ -92,12 +73,29 @@
    "kaynak": "biletinial",
    "kaynak_id": "76169",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/seb-i-ars-ozel-sem-mukbelesi-20261127205944a0d79870157340a8b64ab3b82fd9d649.jpg",
-   "cekilme_zamani": "2026-12-14 20:14",
+   "cekilme_zamani": "2026-12-15 03:18",
    "diger_linkler": [],
    "puan": 2.5,
    "neden": [
     "haftada tek gece"
    ]
+  },
+  {
+   "tarih": "2026-12-15",
+   "saat": "20:00",
+   "baslik": "Abdullah Kaymak ile Meşk – 6 Konser, 6 Farklı Tema",
+   "kategori": "Konser",
+   "mekan": "Kızlarağası Medresesi",
+   "semt": null,
+   "fiyat_baslangic": 1000.0,
+   "bilet_linki": "https://biletinial.com/tr-tr/muzik/abdullah-kaymak-ile-mesk-6-konser-6-farkli-tema",
+   "kaynak": "biletinial",
+   "kaynak_id": "76150",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/abdullah-kaymak-ile-mesk-6-konser-6-farkli-tema-20261192212a1d48c66c77a41a3b9c0910eb5b04c39.jpg",
+   "cekilme_zamani": "2026-12-15 03:18",
+   "diger_linkler": [],
+   "puan": 1.5,
+   "neden": []
   },
   {
    "tarih": "2026-12-15",
@@ -111,7 +109,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "72835",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/melodic-candle-20268111044202993d98723014c58beaf9ef5448a5c68.jpeg",
-   "cekilme_zamani": "2026-12-14 20:14",
+   "cekilme_zamani": "2026-12-15 03:18",
    "diger_linkler": [],
    "puan": 1.5,
    "neden": []
@@ -128,7 +126,7 @@
    "kaynak": "biletix",
    "kaynak_id": "565DG",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/ozgearsln-12-12-26su.png",
-   "cekilme_zamani": "2026-12-14 20:12",
+   "cekilme_zamani": "2026-12-15 03:15",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -153,7 +151,7 @@
    "kaynak": "biletix",
    "kaynak_id": "50A71",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/50A43-bu26.png",
-   "cekilme_zamani": "2026-12-14 20:12",
+   "cekilme_zamani": "2026-12-15 03:15",
    "diger_linkler": [],
    "puan": 1.5,
    "neden": []
@@ -169,8 +167,8 @@
    "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/saticinin-olumu-zorlupsm-turkcell-sahnesi-biletleri/13337321",
    "kaynak": "zorlupsm",
    "kaynak_id": "saticinin-olumu",
-   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/55GA6_19201080.png",
-   "cekilme_zamani": "2026-12-14 20:14",
+   "gorsel": "https://www.zorlupsm.com/medium/Activity/Image/d38beef2-b6a9-48be-bc0b-fc167f6a87da",
+   "cekilme_zamani": "2026-12-15 03:18",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -199,18 +197,17 @@
    "kaynak": "biletix",
    "kaynak_id": "56648",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/alipoyraz-singirsingirr.png",
-   "cekilme_zamani": "2026-12-14 20:12",
+   "cekilme_zamani": "2026-12-15 03:15",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
      "link": "https://biletinial.com/tr-tr/tiyatro/ali-poyrazoglu-singir-singir-beyoglu"
     }
    ],
-   "puan": 6.0,
+   "puan": 5.0,
    "neden": [
     "bilinen mekan",
-    "2 sitede satışta",
-    "haftada tek gece"
+    "2 sitede satışta"
    ]
   },
   {
@@ -225,7 +222,7 @@
    "kaynak": "passo",
    "kaynak_id": "14510319",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/karanlikta-kumpas-202611241671e00f1f4ff3ca4f67be39fa569366b79c.jpg",
-   "cekilme_zamani": "2026-12-14 20:14",
+   "cekilme_zamani": "2026-12-15 03:18",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -251,7 +248,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5YS3H",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5YS42-alperkul.png",
-   "cekilme_zamani": "2026-12-14 20:13",
+   "cekilme_zamani": "2026-12-15 03:17",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -276,7 +273,7 @@
    "kaynak": "passo",
    "kaynak_id": "12622346",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kadikoy-acik-mikrofon-stand-up-202691617056c1c32864b7dd43d1850f2b52414d48ae.jpeg",
-   "cekilme_zamani": "2026-12-14 20:14",
+   "cekilme_zamani": "2026-12-15 03:18",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -300,12 +297,10 @@
    "kaynak": "passo",
    "kaynak_id": "14280320",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-14 20:14",
+   "cekilme_zamani": "2026-12-15 03:18",
    "diger_linkler": [],
-   "puan": 2.5,
-   "neden": [
-    "haftada tek gece"
-   ]
+   "puan": 1.5,
+   "neden": []
   },
   {
    "tarih": "2026-12-15",
@@ -319,65 +314,13 @@
    "kaynak": "biletinial",
    "kaynak_id": "75864",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/stand-up-test-yayini-2026113152242578568494fdc413d8413da2e6d932f8b.jpg",
-   "cekilme_zamani": "2026-12-14 20:14",
+   "cekilme_zamani": "2026-12-15 03:17",
    "diger_linkler": [],
-   "puan": 2.5,
-   "neden": [
-    "haftada tek gece"
-   ]
-  },
-  {
-   "tarih": "2026-12-15",
-   "saat": "17:00",
-   "baslik": "Kasımpaşa Mevlevihanesi'nde Semazen Töreni",
-   "kategori": "Dans",
-   "mekan": "Kasımpaşa Mevlevihanesi",
-   "semt": "Beyoğlu",
-   "fiyat_baslangic": 1400.0,
-   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/kasimpasa-mevlevihanesinde-semazen-toreni-biletleri-passo/14158326",
-   "kaynak": "passo",
-   "kaynak_id": "14158326",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kasimpasa-mevlevihanesi-semazen-toreni-2026724144845a5d8fafb212e4bd9aa6e470e418f30b8.jpeg",
-   "cekilme_zamani": "2026-12-14 20:14",
-   "diger_linkler": [
-    {
-     "kaynak": "biletinial",
-     "link": "https://biletinial.com/tr-tr/muzik/kasimpasa-mevlevihanesi-semazen-toreni"
-    }
-   ],
    "puan": 1.5,
-   "neden": [
-    "2 sitede satışta"
-   ]
+   "neden": []
   }
  ],
  "yedek": [
-  {
-   "tarih": "2026-12-15",
-   "saat": "21:00",
-   "baslik": "Melis İşiten İle Zaten Şov",
-   "kategori": "Tiyatro",
-   "mekan": "Zorlu PSM - Touché By N Kolay",
-   "semt": "Beşiktaş",
-   "fiyat_baslangic": null,
-   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/melis-isiten-ile-zaten-sov-zorlupsm-touche/13680321",
-   "kaynak": "zorlupsm",
-   "kaynak_id": "melis-isiten-ile-zaten-sov-15-aralik",
-   "gorsel": null,
-   "cekilme_zamani": "2026-12-14 20:14",
-   "diger_linkler": [
-    {
-     "kaynak": "passo",
-     "link": "https://www.passo.com.tr/tr/etkinlik/melis-isiten-ile-zaten-sov-zorlupsm-touche/13680321"
-    }
-   ],
-   "puan": 7.0,
-   "neden": [
-    "büyük mekan",
-    "2 sitede satışta",
-    "haftada tek gece"
-   ]
-  },
   {
    "tarih": "2026-12-15",
    "saat": "21:00",
@@ -389,8 +332,8 @@
    "bilet_linki": "https://www.passo.com.tr/tr/event/ibrahim-selim-ile-eller-kadir-kiymet-bilmiyor-standup-bilet-zorlupsm/13575319",
    "kaynak": "zorlupsm",
    "kaynak_id": "ibrahim-selim-ile-eller-kadir-kiymet-bilmiyor",
-   "gorsel": null,
-   "cekilme_zamani": "2026-12-14 20:14",
+   "gorsel": "https://www.zorlupsm.com/medium/Activity/Image/25a2991a-4af8-4b6e-9181-1272ae822822",
+   "cekilme_zamani": "2026-12-15 03:18",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -415,8 +358,8 @@
    "bilet_linki": "https://www.passo.com.tr/tr/event/baba-bilet-zorlupsm-passo/13895320",
    "kaynak": "zorlupsm",
    "kaynak_id": "baba",
-   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/55G08_bb_914.png",
-   "cekilme_zamani": "2026-12-14 20:14",
+   "gorsel": "https://www.zorlupsm.com/medium/Activity/Image/a799d624-2e3d-4382-a205-3ce0fcc81f7a",
+   "cekilme_zamani": "2026-12-15 03:18",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -435,6 +378,31 @@
   },
   {
    "tarih": "2026-12-15",
+   "saat": "21:00",
+   "baslik": "Melis İşiten İle Zaten Şov",
+   "kategori": "Tiyatro",
+   "mekan": "Zorlu PSM - Touché By N Kolay",
+   "semt": "Beşiktaş",
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/melis-isiten-ile-zaten-sov-zorlupsm-touche/13680321",
+   "kaynak": "zorlupsm",
+   "kaynak_id": "melis-isiten-ile-zaten-sov-15-aralik",
+   "gorsel": "https://www.zorlupsm.com/_assets/images/Logo2-black.svg",
+   "cekilme_zamani": "2026-12-15 03:18",
+   "diger_linkler": [
+    {
+     "kaynak": "passo",
+     "link": "https://www.passo.com.tr/tr/etkinlik/melis-isiten-ile-zaten-sov-zorlupsm-touche/13680321"
+    }
+   ],
+   "puan": 6.0,
+   "neden": [
+    "büyük mekan",
+    "2 sitede satışta"
+   ]
+  },
+  {
+   "tarih": "2026-12-15",
    "saat": "20:30",
    "baslik": "Dear New Year: Biz Bize Quız Nıght: Dizi Film Müzik Magazin",
    "kategori": "Konser",
@@ -444,8 +412,8 @@
    "bilet_linki": "https://www.zorlupsm.com/etkinlikler/dear-new-year-biz-bize-quiz-night-dizi-film-muzik-magazin?p=baf00502-1c90-4b2d-a3ce-f8360247cf6a",
    "kaynak": "zorlupsm",
    "kaynak_id": "dear-new-year-biz-bize-quiz-night-dizi-film-muzik-magazin",
-   "gorsel": null,
-   "cekilme_zamani": "2026-12-14 20:14",
+   "gorsel": "https://www.zorlupsm.com/medium/Activity/Image/41ad9852-b0ac-4e1a-b52a-42f3fe8d8121",
+   "cekilme_zamani": "2026-12-15 03:18",
    "diger_linkler": [],
    "puan": 5.5,
    "neden": [
@@ -464,8 +432,8 @@
    "bilet_linki": "https://etkinlikler.istanbulmarketingsummit.com/e/istanbul-marketing-summit-2026",
    "kaynak": "zorlupsm",
    "kaynak_id": "istanbul-marketing-summit",
-   "gorsel": null,
-   "cekilme_zamani": "2026-12-14 20:14",
+   "gorsel": "https://www.zorlupsm.com/medium/Activity/Image/63d3a3f3-6ce1-414f-a065-26b9ba52ebab",
+   "cekilme_zamani": "2026-12-15 03:18",
    "diger_linkler": [],
    "puan": 4.0,
    "neden": [
@@ -483,8 +451,8 @@
    "bilet_linki": "https://www.zorlupsm.com/etkinlikler/dear-new-year-jamie-s?p=85df48c8-c0b7-4589-b55b-395adb5caadb",
    "kaynak": "zorlupsm",
    "kaynak_id": "dear-new-year-jamie-s",
-   "gorsel": null,
-   "cekilme_zamani": "2026-12-14 20:14",
+   "gorsel": "https://www.zorlupsm.com/medium/Activity/Image/b2a03052-ea61-4486-a2cd-2fc769cb7a53",
+   "cekilme_zamani": "2026-12-15 03:18",
    "diger_linkler": [],
    "puan": 4.0,
    "neden": [
@@ -503,7 +471,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5AY22",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/4AY39-muzeyyen.jpg",
-   "cekilme_zamani": "2026-12-14 20:12",
+   "cekilme_zamani": "2026-12-15 03:15",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -527,7 +495,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5FKKM",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/calikusu-28-8-26.png",
-   "cekilme_zamani": "2026-12-14 20:12",
+   "cekilme_zamani": "2026-12-15 03:16",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -551,7 +519,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "70822",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/basarisiz-tiyatro-oyunu-20261113105737861d8a0c75d24faa88e0f4d585f8f196.jpg",
-   "cekilme_zamani": "2026-12-14 20:14",
+   "cekilme_zamani": "2026-12-15 03:17",
    "diger_linkler": [],
    "puan": 2.5,
    "neden": [
@@ -570,7 +538,7 @@
    "kaynak": "biletix",
    "kaynak_id": "52754",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/52732normal.png",
-   "cekilme_zamani": "2026-12-14 20:12",
+   "cekilme_zamani": "2026-12-15 03:15",
    "diger_linkler": [],
    "puan": 2.5,
    "neden": [
@@ -589,7 +557,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "63976",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/frida-kahlo-tiyatro-oyunu-2026711427172be7b96c441444f4bd97d31377a51d1b.jpg",
-   "cekilme_zamani": "2026-12-14 20:14",
+   "cekilme_zamani": "2026-12-15 03:17",
    "diger_linkler": [],
    "puan": 2.5,
    "neden": [
@@ -608,7 +576,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "62822",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/asagidaki-pencere-20251111430237e0ac020683a413db619bb798cb4fa59.jpg",
-   "cekilme_zamani": "2026-12-14 20:14",
+   "cekilme_zamani": "2026-12-15 03:17",
    "diger_linkler": [],
    "puan": 2.5,
    "neden": [
@@ -627,7 +595,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "42826",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-adamla-iliskiler-tevfik-urgancioglu-20267211033231d5b98f3f14b460eaa2d2023456bcbbd.jpg",
-   "cekilme_zamani": "2026-12-14 20:14",
+   "cekilme_zamani": "2026-12-15 03:17",
    "diger_linkler": [],
    "puan": 2.5,
    "neden": [
@@ -646,7 +614,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5FJ42",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5FJ42-bu26.png",
-   "cekilme_zamani": "2026-12-14 20:12",
+   "cekilme_zamani": "2026-12-15 03:16",
    "diger_linkler": [],
    "puan": 2.5,
    "neden": [
@@ -665,7 +633,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "51265",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hrisantosu-kim-oldurdu-20258271425106599990a8e4d4ec1b74ce2965eb4c5b9.jpg",
-   "cekilme_zamani": "2026-12-14 20:14",
+   "cekilme_zamani": "2026-12-15 03:17",
    "diger_linkler": [],
    "puan": 2.5,
    "neden": [

@@ -224,11 +224,11 @@ $("aralik").textContent = `İstanbul · ${ilk.getDate()}–${son.getDate()} ${AY
 $("ozet").textContent = `Konser, tiyatro, stand-up ve gece programı tek yerde: bu hafta ${items.length} etkinlik. Günü seç, türünü seç, biletini al.`;
 const S = V.secki, kap = S[0];
 if (!kap) { $("kfoto").remove(); document.querySelector(".kapak").style.gridTemplateColumns = "minmax(0,1fr)"; $("vitrin").remove(); }
-else $("kfoto").innerHTML = `<a href="${esc(kap.u)}" target="_blank" rel="noopener"><div class="cer"><img class="bg" src="${img(kap.g)}" alt=""><img class="on" src="${img(kap.g)}" alt="${esc(kap.b)} afişi"></div><figcaption><b>${esc(up(kap.b))}</b>${esc(mekan(kap.m))} · ${esc(gunAd(kap))}</figcaption></a>`;
+else $("kfoto").innerHTML = `<a href="${esc(kap.u)}" target="_blank" rel="noopener" style="--c:${RENK[katOf(kap)]}"><div class="cer" data-b="${esc(up(kap.b))}" data-k="${esc(katOf(kap))}"><img class="bg" src="${img(kap.g)}" alt=""><img class="on" src="${img(kap.g)}" alt="${esc(kap.b)} afişi"></div><figcaption><b>${esc(up(kap.b))}</b>${esc(mekan(kap.m))} · ${esc(gunAd(kap))}</figcaption></a>`;
 
 // Vitrin
 if (kap) $("vit").innerHTML = S.filter(e => e !== kap).slice(0, 5).map(e => `<a href="${esc(e.u)}" target="_blank" rel="noopener" style="--c:${RENK[katOf(e)]}">
-  <div class="fr cer"><img class="bg" src="${img(e.g)}" alt="" loading="lazy"><img class="on" src="${img(e.g)}" alt="${esc(e.b)} afişi" loading="lazy"></div>
+  <div class="fr cer" data-b="${esc(up(e.b))}" data-k="${esc(katOf(e))}"><img class="bg" src="${img(e.g)}" alt="" loading="lazy"><img class="on" src="${img(e.g)}" alt="${esc(e.b)} afişi" loading="lazy"></div>
   <div class="alt"><span class="etk">${esc(katOf(e))}</span><h3>${esc(up(e.b))}</h3><span class="m">${esc(mekan(e.m))} · ${esc(gunAd(e))}</span></div></a>`).join("");
 
 // Üst çubuk yüksekliği
@@ -247,7 +247,7 @@ function ciz() {
   const t = tarih(st.gun);
   $("durum").innerHTML = `${esc(up(`${t.getDate()} ${AY[t.getMonth()]} ${GUN[t.getDay()]}`))}<span>${l.length} etkinlik${st.kat ? " · " + esc(st.kat) : ""}</span>`;
   $("kart").innerHTML = l.slice(0, st.n).map(e => `<a href="${esc(e.u)}" target="_blank" rel="noopener" style="--c:${RENK[e.kat]}">
-    ${e.g ? `<div class="gor cer"><img class="bg" src="${img(e.g)}" alt="" loading="lazy"><img class="on" src="${img(e.g)}" alt="" loading="lazy">` : `<div class="gor yok"><span class="mk">AFİŞ<small>${esc(e.kat)}</small></span><span class="ad">${esc(up(e.b))}</span>`}<span class="pil">${esc(e.kat)}</span><b class="sa">${esc(e.t || "")}</b></div>
+    ${e.g ? `<div class="gor cer" data-b="${esc(up(e.b))}" data-k="${esc(e.kat)}"><img class="bg" src="${img(e.g)}" alt="" loading="lazy"><img class="on" src="${img(e.g)}" alt="" loading="lazy">` : `<div class="gor yok"><span class="mk">AFİŞ<small>${esc(e.kat)}</small></span><span class="ad">${esc(up(e.b))}</span>`}<span class="pil">${esc(e.kat)}</span><b class="sa">${esc(e.t || "")}</b></div>
     <div class="bil"><h3>${e.t ? `<span class="saat">${esc(e.t)}</span>` : ""}${esc(up(e.b))}</h3><span class="y">${esc(e.m)}</span><span class="s">${esc(e.s)}</span><span class="git"><span>Bilet</span><span>${esc(KAYNAK[e.src] || e.src)} →</span></span></div></a>`).join("");
   $("bos").hidden = l.length > 0;
   $("daha").hidden = l.length <= st.n;
@@ -263,6 +263,14 @@ $("gunler").addEventListener("keydown", ev => {
   const i = gunler.indexOf(st.gun) + (ev.key === "ArrowRight" ? 1 : -1);
   if (gunler[i]) { st.gun = gunler[i]; ciz(); $("gunler").querySelector(`[data-g="${st.gun}"]`).focus(); }
 });
+// Yüklenemeyen afiş kırık görünmesin: yerine tasarlanmış AFİŞ kartı
+document.addEventListener("error", ev => {
+  const i = ev.target, c = i.tagName === "IMG" && i.closest(".cer");
+  if (!c || c.classList.contains("yok")) return;
+  c.classList.add("yok");
+  c.querySelectorAll("img").forEach(x => x.remove());
+  c.insertAdjacentHTML("afterbegin", `<span class="mk">AFİŞ<small>${esc(c.dataset.k)}</small></span><span class="ad">${esc(c.dataset.b)}</span>`);
+}, true);
 $("guncel").textContent = `Son güncelleme: ${V.guncel}`;
 ciz();
 }

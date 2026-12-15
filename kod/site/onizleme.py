@@ -8,6 +8,7 @@ import json
 import os
 import re
 import sys
+from urllib.parse import quote
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, KOK)
@@ -37,7 +38,8 @@ def salon_sirasi(e):
 
 def kisa(e):
     return {"d": e["tarih"], "t": e["saat"], "b": temiz(e["baslik"]), "k": e["kategori"], "m": e["mekan"],
-            "s": e["semt"], "u": e["bilet_linki"], "src": e["kaynak"], "g": e.get("gorsel") or ""}
+            "s": e["semt"], "u": e["bilet_linki"], "src": e["kaynak"],
+            "g": quote(e["gorsel"], safe=":/?&=%#@+,;~") if e.get("gorsel") else ""}
 
 
 def main():

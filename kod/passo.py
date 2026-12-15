@@ -109,7 +109,7 @@ def _semt(mekan):
 
 
 def oku(baslangic: dt.date, bitis: dt.date):
-    kayitlar, gorulen, bas, ornek = [], set(), 0, None
+    kayitlar, gorulen, bas, ornekler = [], set(), 0, []
     while True:
         veri = _istek({"from": bas, "size": SAYFA, "CityId": ISTANBUL})
         liste = veri.get("valueList") or []
@@ -141,14 +141,15 @@ def oku(baslangic: dt.date, bitis: dt.date):
                 kaynak_id=str(e["id"]),
                 gorsel=_gorsel(e),
             ))
-            if ornek is None:
-                ornek = e
+            if not kayitlar[-1]["gorsel"] and len(ornekler) < 5:
+                ornekler.append({k: v for k, v in e.items() if re.search(r"image|img|thumb|poster|banner", k, re.I)})
         bas += len(liste)
         if not liste or bas >= veri.get("totalItemCount", 0):
             break
         time.sleep(0.5)
-    if kayitlar and not any(k["gorsel"] for k in kayitlar) and ornek:
-        print("UYARI: Passo kayıtlarında afiş bulunamadı; örnek kaydın alanları:", sorted(ornek.keys()))
+    eksik = [k for k in kayitlar if not k["gorsel"]]
+    if eksik and ornekler:
+        print(f"UYARI: Passo'da {len(eksik)} kayıtta afiş yok; örnek görsel alanları:", ornekler[:5])
     return kayitlar
 
 

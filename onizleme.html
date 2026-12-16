@@ -288,7 +288,7 @@ const gunAd = e => `${GUN[tarih(e.d).getDay()]} ${tarih(e.d).getDate()} ${AY[tar
 const kaynaklar = e => [[e.src, e.u], ...(e.o || [])];
 
 let V;
-try { V = await (await fetch("onizleme-veri.json?v=202612160552")).json(); }
+try { V = await (await fetch("onizleme-veri.json?v=202612161335")).json(); }
 catch (e) { $("bos").hidden = false; $("bos").textContent = "Etkinlikler yüklenemedi. Sayfayı yenilemeyi dene."; return; }
 const tum = V.e.map(e => ({...e, kat: katOf(e), ara: " " + norm(`${e.b} ${e.m} ${e.s || ""}`)}));
 const gecmedi = e => { const b = bugunF(); return e.d > b || (e.d === b && (!e.t || `${e.d} ${e.t}` >= simdiF())); };

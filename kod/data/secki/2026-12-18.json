@@ -14,7 +14,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5CRSN",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/crr18aralik-26su.png",
-   "cekilme_zamani": "2026-12-17 05:46",
+   "cekilme_zamani": "2026-12-17 13:21",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 5.5,
@@ -35,7 +35,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "coca-cola-presents-triggerfinger-the-ringo-jets",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/55GB8_19201080.png",
-   "cekilme_zamani": "2026-12-17 05:54",
+   "cekilme_zamani": "2026-12-17 13:27",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -69,7 +69,7 @@
    "kaynak": "paribu",
    "kaynak_id": "emrah-karaduman",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5JM91-BU27.png",
-   "cekilme_zamani": "2026-12-17 05:54",
+   "cekilme_zamani": "2026-12-17 13:27",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -102,7 +102,7 @@
    "kaynak": "passo",
    "kaynak_id": "14128323",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/55AL7_19201080.png",
-   "cekilme_zamani": "2026-12-17 05:56",
+   "cekilme_zamani": "2026-12-17 13:29",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -130,7 +130,7 @@
    "kaynak": "paribu",
    "kaynak_id": "tugrul-tulek-ile-date-night",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5PS29normal.png",
-   "cekilme_zamani": "2026-12-17 05:54",
+   "cekilme_zamani": "2026-12-17 13:27",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -159,7 +159,7 @@
    "kaynak": "passo",
    "kaynak_id": "12740329",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/31082026185500-1920x1080as.jpg?w=760&h=400",
-   "cekilme_zamani": "2026-12-17 05:56",
+   "cekilme_zamani": "2026-12-17 13:29",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 5.5,
@@ -180,7 +180,7 @@
    "kaynak": "passo",
    "kaynak_id": "12685349",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5POJ6-noland-1920.png",
-   "cekilme_zamani": "2026-12-17 05:56",
+   "cekilme_zamani": "2026-12-17 13:29",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -208,7 +208,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5SCEP",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/anatolian-bu26.png",
-   "cekilme_zamani": "2026-12-17 05:48",
+   "cekilme_zamani": "2026-12-17 13:23",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -237,7 +237,7 @@
    "kaynak": "sehirtiyatrolari",
    "kaynak_id": "savas-ve-baris",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/savas-ve-baris-20239281618379c4a15e46f1046ae84893e7b5c56d80d.jpg",
-   "cekilme_zamani": "2026-12-17 05:56",
+   "cekilme_zamani": "2026-12-17 13:29",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -263,7 +263,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "61987",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/herkes-farkli-olur-2026120154136acef332df28142c2b8eb77312c344b5b.jpg",
-   "cekilme_zamani": "2026-12-17 05:54",
+   "cekilme_zamani": "2026-12-17 13:27",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 3.5,
@@ -273,30 +273,22 @@
   },
   {
    "tarih": "2026-12-18",
-   "saat": "20:30",
-   "baslik": "Hayri Fitler",
+   "saat": "20:00",
+   "baslik": "RUMUZ GONCAGÜL",
    "kategori": "Tiyatro",
-   "mekan": "Altı Üstü Kabare",
-   "semt": "Ataşehir",
-   "fiyat_baslangic": 850,
-   "bilet_linki": "https://www.biletix.com/etkinlik/5AGLY/TURKIYE/tr/art-hayri-fitler-18-12-2026-istanbul",
-   "kaynak": "biletix",
-   "kaynak_id": "5AGLY",
-   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5AGLK-gorsel_110826.png",
-   "cekilme_zamani": "2026-12-17 05:45",
-   "diger_linkler": [
-    {
-     "kaynak": "biletinial",
-     "link": "https://biletinial.com/tr-tr/tiyatro/hayri-fitler-tiyatro-oyunu"
-    }
-   ],
-   "diger_gorseller": [
-    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hayri-fitler-202683104657862b57cde09e4aae9568c45a0daa9d27.jpg"
-   ],
-   "puan": 4.0,
+   "mekan": "AKM Tiyatro Salonu",
+   "semt": "Beyoğlu",
+   "fiyat_baslangic": 200.01,
+   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/rumuz-goncagul-dt",
+   "kaynak": "biletinial",
+   "kaynak_id": "29357",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/rumuz-goncagul-20261211203010c1a7458ef1654dfd95b492c76337f401.jpg",
+   "cekilme_zamani": "2026-12-17 13:27",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 3.5,
    "neden": [
-    "2 sitede satışta",
-    "haftada tek gece"
+    "büyük mekan"
    ]
   },
   {
@@ -311,7 +303,7 @@
    "kaynak": "passo",
    "kaynak_id": "14034320",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/55AD9-karakiz-26bu.png",
-   "cekilme_zamani": "2026-12-17 05:56",
+   "cekilme_zamani": "2026-12-17 13:29",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -330,35 +322,20 @@
   {
    "tarih": "2026-12-18",
    "saat": "20:30",
-   "baslik": "Beyoğlu Stand up Gecesi",
+   "baslik": "İsmail Nuri - Stand Up (Yeni Gösteri)",
    "kategori": "Stand-up",
-   "mekan": "Efsahne Beyoğlu",
-   "semt": "Beyoğlu",
-   "fiyat_baslangic": 350.0,
-   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/beyoglu-standup-gecesi-efsahne-beyoglu-istanbul-bilet-passo/14282320",
-   "kaynak": "passo",
-   "kaynak_id": "14282320",
-   "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/09012026132408-standupgecesi2025.jpg?w=760&h=400",
-   "cekilme_zamani": "2026-12-17 05:56",
-   "diger_linkler": [
-    {
-     "kaynak": "passo",
-     "link": "https://www.passo.com.tr/tr/etkinlik/standuptaksim-beyoglugecesicuma-infiniti-sahne-passo/13744324"
-    },
-    {
-     "kaynak": "biletinial",
-     "link": "https://biletinial.com/tr-tr/tiyatro/stand-up-taksim-beyoglu-gecesi-infiniti"
-    }
-   ],
-   "diger_gorseller": [
-    "https://image.passo.com.tr/api/r/tr/p/event/25102026005146-cm.png?w=760&h=400",
-    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/stand-up-taksim-beyoglu-gecesi-infiniti-sahne-2026331123118cbcb0a6ca9314b62b9da8c0c8b8529f9.jpg"
-   ],
-   "puan": 2.0,
-   "neden": [
-    "3 sitede satışta",
-    "haftada 6 seans"
-   ]
+   "mekan": "PizzaExpress Nişantaşı",
+   "semt": null,
+   "fiyat_baslangic": 700.0,
+   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/ismail-nuri-stand-up-yeni-gosteri",
+   "kaynak": "biletinial",
+   "kaynak_id": "58586",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ismail-nuri-stand-up-yeni-gosteri-2026318133543bd3d15265ef94a979c69a66855f83226.jpg",
+   "cekilme_zamani": "2026-12-17 13:27",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 1.5,
+   "neden": []
   },
   {
    "tarih": "2026-12-18",
@@ -372,7 +349,7 @@
    "kaynak": "passo",
    "kaynak_id": "13940321",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/31102026224935-yty_1.png?w=760&h=400",
-   "cekilme_zamani": "2026-12-17 05:56",
+   "cekilme_zamani": "2026-12-17 13:29",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -399,7 +376,7 @@
    "kaynak": "passo",
    "kaynak_id": "13744332",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/25102026005146-cm.png?w=760&h=400",
-   "cekilme_zamani": "2026-12-17 05:56",
+   "cekilme_zamani": "2026-12-17 13:29",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -426,7 +403,7 @@
    "kaynak": "passo",
    "kaynak_id": "13624320",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/thenutr-bu26.png",
-   "cekilme_zamani": "2026-12-17 05:56",
+   "cekilme_zamani": "2026-12-17 13:29",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -454,7 +431,7 @@
    "kaynak": "bugece",
    "kaynak_id": "6b1bc0835ca38e3e3183b309",
    "gorsel": "https://cdn.bugece.co/b157b5b3-1de9-450c-8ece-881254d1d0b5",
-   "cekilme_zamani": "2026-12-17 05:53",
+   "cekilme_zamani": "2026-12-17 13:27",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
@@ -474,7 +451,7 @@
    "kaynak": "bugece",
    "kaynak_id": "6a6e1bbc29d51f0ec0dce95c",
    "gorsel": "https://cdn.bugece.co/f1a458b2-e4ba-4654-bfa4-178793a1a294",
-   "cekilme_zamani": "2026-12-17 05:53",
+   "cekilme_zamani": "2026-12-17 13:27",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 4.0,
@@ -497,7 +474,7 @@
    "kaynak": "paribu",
    "kaynak_id": "oguzhan-koc",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/44U10-oguzhan-2025bu.jpg",
-   "cekilme_zamani": "2026-12-17 05:54",
+   "cekilme_zamani": "2026-12-17 13:27",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -530,7 +507,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "ferit-odman-quintet",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/25022024210149-fo_1920x1080_psso_17hzrn.png?w=760&h=400",
-   "cekilme_zamani": "2026-12-17 05:54",
+   "cekilme_zamani": "2026-12-17 13:27",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -556,7 +533,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "dear-new-year-bir-hayal-bir-dokunus-isilti",
    "gorsel": "https://www.zorlupsm.com/medium/Activity/Image/b280be83-b980-4b57-8f1b-77161f743a20",
-   "cekilme_zamani": "2026-12-17 05:54",
+   "cekilme_zamani": "2026-12-17 13:27",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 5.5,
@@ -577,7 +554,7 @@
    "kaynak": "paribu",
    "kaynak_id": "ersay-uner",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5JM64-BU26.png",
-   "cekilme_zamani": "2026-12-17 05:54",
+   "cekilme_zamani": "2026-12-17 13:27",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -610,7 +587,7 @@
    "kaynak": "biletix",
    "kaynak_id": "57S16",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/yyk_27112712_19201080.png",
-   "cekilme_zamani": "2026-12-17 05:45",
+   "cekilme_zamani": "2026-12-17 13:20",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 5.0,
@@ -631,7 +608,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "berguzar-korel-hatirladikca-amfi",
    "gorsel": "https://www.zorlupsm.com/medium/Activity/Image/fcc5ddca-73cc-4f0f-b96e-3b1403389b21",
-   "cekilme_zamani": "2026-12-17 05:54",
+   "cekilme_zamani": "2026-12-17 13:27",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 4.5,
@@ -651,7 +628,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "49730",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/date-night-with-tugrul-tulek-2026116133334dfe66cd5f49743e08a12613106c80385.jpg",
-   "cekilme_zamani": "2026-12-17 05:54",
+   "cekilme_zamani": "2026-12-17 13:27",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 4.5,
@@ -672,7 +649,7 @@
    "kaynak": "paribu",
    "kaynak_id": "irem-derici",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/4JM03iremderici-2025su.jpg",
-   "cekilme_zamani": "2026-12-17 05:54",
+   "cekilme_zamani": "2026-12-17 13:27",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -700,7 +677,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5O263",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5O263-BU27.png",
-   "cekilme_zamani": "2026-12-17 05:47",
+   "cekilme_zamani": "2026-12-17 13:22",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -728,7 +705,7 @@
    "kaynak": "tersane",
    "kaynak_id": "vxcjnHNcsHqqj6AHp9Wk",
    "gorsel": "https://cdn.tersaneistanbul.com.tr/images/facilities/1796803346114-pink_bar_food_37.jpg",
-   "cekilme_zamani": "2026-12-17 05:56",
+   "cekilme_zamani": "2026-12-17 13:29",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 4.0,
@@ -748,32 +725,12 @@
    "kaynak": "bugece",
    "kaynak_id": "6a64b752e267bd00193191fc",
    "gorsel": "https://cdn.bugece.co/6c186aa4-eb4d-4d8d-abd6-4a3094375bf5",
-   "cekilme_zamani": "2026-12-17 05:53",
+   "cekilme_zamani": "2026-12-17 13:27",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 3.5,
    "neden": [
     "bilinen mekan"
-   ]
-  },
-  {
-   "tarih": "2026-12-18",
-   "saat": "20:00",
-   "baslik": "RUMUZ GONCAGÜL",
-   "kategori": "Tiyatro",
-   "mekan": "AKM Tiyatro Salonu",
-   "semt": "Beyoğlu",
-   "fiyat_baslangic": 200.01,
-   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/rumuz-goncagul-dt",
-   "kaynak": "biletinial",
-   "kaynak_id": "29357",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/rumuz-goncagul-20261211203010c1a7458ef1654dfd95b492c76337f401.jpg",
-   "cekilme_zamani": "2026-12-17 05:54",
-   "diger_linkler": [],
-   "diger_gorseller": [],
-   "puan": 3.5,
-   "neden": [
-    "büyük mekan"
    ]
   },
   {
@@ -788,7 +745,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "60950",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cirkin-bbt-2026121134625ece89841de8a490d959a16eff6edf697.jpg",
-   "cekilme_zamani": "2026-12-17 05:54",
+   "cekilme_zamani": "2026-12-17 13:27",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 3.5,
@@ -808,7 +765,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5SCY1",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5SCY1-101226-26su.png",
-   "cekilme_zamani": "2026-12-17 05:48",
+   "cekilme_zamani": "2026-12-17 13:23",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 3.5,
@@ -828,10 +785,30 @@
    "kaynak": "biletix",
    "kaynak_id": "5LD45",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5LD45-egunlugu-1920.png",
-   "cekilme_zamani": "2026-12-17 05:47",
+   "cekilme_zamani": "2026-12-17 13:22",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 3.5,
+   "neden": [
+    "bilinen mekan"
+   ]
+  },
+  {
+   "tarih": "2026-12-18",
+   "saat": "00:00",
+   "baslik": "Kukla Kabare - Canlı Show",
+   "kategori": "Tiyatro",
+   "mekan": "Paribu Art Ana Sahne",
+   "semt": null,
+   "fiyat_baslangic": 950.0,
+   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/kukla-kabare-bilgi-deryasi-canli",
+   "kaynak": "biletinial",
+   "kaynak_id": "70105",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kukla-kabare-bilgi-deryasi-canli-20269141655501e6a814670cb4e3eb6070ab3edb382d3.jpg",
+   "cekilme_zamani": "2026-12-17 13:27",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 3.0,
    "neden": [
     "bilinen mekan"
    ]

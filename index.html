@@ -225,7 +225,7 @@ const bugunIso = () => iso(istSimdi());
 const simdiDk = () => { const s = istSimdi(); return `${iso(s)} ${String(s.getHours()).padStart(2,"0")}:${String(s.getMinutes()).padStart(2,"0")}`; };
 
 let VERI = [];
-try { VERI = await (await fetch("veri.json?v=202612170556")).json(); } catch (e) { $("bos").hidden = false; $("bos").textContent = "Etkinlikler yüklenemedi. Sayfayı yenilemeyi dene."; return; }
+try { VERI = await (await fetch("veri.json?v=202612171329")).json(); } catch (e) { $("bos").hidden = false; $("bos").textContent = "Etkinlikler yüklenemedi. Sayfayı yenilemeyi dene."; return; }
 const tum = VERI.map(e => ({...e, kat: (KAT[e.k] || {ad:"Konser"}).ad, ara: " " + norm(`${e.b} ${e.m} ${e.s||""}`)}));
 
 // geçmiş etkinlikleri at: günü bitenler ve saati geçenler
@@ -349,7 +349,7 @@ document.querySelectorAll("[data-git]").forEach(a => a.addEventListener("click",
 // bugün etkinlik yoksa (ör. gece geç saat) ilk dolu güne geç
 if (!sayac[st.gun]) { const ilk = Object.keys(sayac).sort()[0]; if (ilk) { st.gun = ilk; st.hafta = pazartesi(ilk); } }
 $("ozet").textContent = `İstanbul'un konser, tiyatro, stand-up ve gece programı tek yerde: önümüzdeki günlerde ${items.length} etkinlik. Günü seç, türünü seç, biletini al.`;
-$("guncel").textContent = `Son güncelleme: ${"17.12.2026 05:56"}`;
+$("guncel").textContent = `Son güncelleme: ${"17.12.2026 13:29"}`;
 ciz();
 // sayfa açık kalırsa saati geçenleri dakikada bir temizle
 setInterval(() => { const once = items.length; guncelle(); if (items.length !== once) { gunSay(); if (st.mod === "gun" && !sayac[st.gun]) { const ilk = Object.keys(sayac).sort()[0]; if (ilk) gunSec(ilk); } ciz(); } }, 60000);

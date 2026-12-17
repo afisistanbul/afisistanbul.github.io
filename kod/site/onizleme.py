@@ -87,7 +87,7 @@ def main():
         pass
     veri = {"e": [kisa(e) for e in d], "secki": [kisa(e) for e in secki[:9]], "guncel": guncel}
     js = json.dumps(veri, ensure_ascii=False, separators=(",", ":"))
-    eposta = os.environ.get("AFIS_EPOSTA", "").strip()
+    eposta = os.environ.get("AFIS_EPOSTA", "info@afisistanbul.com").strip()
     with open(os.path.join(KOK, "site", "sablon_onizleme.html"), encoding="utf-8") as f:
         html = (f.read().replace("__SURUM__", simdi.strftime("%Y%m%d%H%M"))
                 .replace("__EPOSTA__", f' <a class="dug" href="mailto:{eposta}">{eposta}</a>' if eposta else ""))

@@ -10,7 +10,7 @@ from datetime import datetime, timedelta, timezone
 
 AY = "Ocak|Şubat|Mart|Nisan|Mayıs|Haziran|Temmuz|Ağustos|Eylül|Ekim|Kasım|Aralık"
 IST = timezone(timedelta(hours=3))
-EPOSTA = os.environ.get("AFIS_EPOSTA", "").strip()  # iletişim e-postası, belli olunca doldurulur
+EPOSTA = os.environ.get("AFIS_EPOSTA", "info@afisistanbul.com").strip()  # iletişim e-postası, belli olunca doldurulur
 
 
 def temiz(b):

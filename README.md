@@ -1,7 +1,7 @@
 # Afiş İstanbul
 
 İstanbul'un konser, tiyatro, stand-up, dans, çocuk ve gece etkinliklerini tek sayfada toplayan rehber.
-Site: https://afisistanbul.github.io
+Site: https://afisistanbul.com
 
 - `kod/` : etkinlik okuyucuları (Biletix, Biletinial, BUGECE, Paribu Pass, Passo, Zorlu PSM, Tersane İstanbul, Şehir Tiyatroları) ve site şablonu
 - `kod/data/manuel.json` : elle eklenen etkinlikler (ör. Müze Gazhane)

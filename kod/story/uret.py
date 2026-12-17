@@ -20,7 +20,7 @@ sys.path.insert(0, KOD)
 from ortak import IST, tr_baslik, tr_kucuk  # noqa: E402
 
 BURASI = os.path.dirname(os.path.abspath(__file__))
-SITE_ADRESI = "afisistanbul.github.io"   # alan adı alınınca: afisistanbul.com.tr
+SITE_ADRESI = "afisistanbul.com"
 KIRMIZI, MUREKKEP, KREM = "#e8352b", "#141414", "#fff3e3"
 KAT = {  # kategori: (görünen ad, bant rengi, bant yazı rengi, saat rengi)
     "Konser": ("KONSER", "#e8352b", KREM, "#e8352b"),

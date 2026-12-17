@@ -90,7 +90,7 @@ def main():
     eposta = os.environ.get("AFIS_EPOSTA", "info@afisistanbul.com").strip()
     with open(os.path.join(KOK, "site", "sablon_onizleme.html"), encoding="utf-8") as f:
         html = (f.read().replace("__SURUM__", simdi.strftime("%Y%m%d%H%M"))
-                .replace("__EPOSTA__", f' <a class="dug" href="mailto:{eposta}">{eposta}</a>' if eposta else ""))
+                .replace("__EPOSTA__", f'<p class="ilet-l"><a href="mailto:{eposta}">{eposta}</a></p>' if eposta else ""))
     with open(os.path.join(KOK, "site", "onizleme.html"), "w", encoding="utf-8") as f:
         f.write(html)
     with open(os.path.join(KOK, "site", "onizleme-veri.json"), "w", encoding="utf-8") as f:

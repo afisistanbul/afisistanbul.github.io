@@ -51,7 +51,7 @@ try:
 except ValueError:
     guncel_yazi = guncel
 
-eposta = (f' <a class="dugme" href="mailto:{EPOSTA}">{EPOSTA}</a>' if EPOSTA else "")
+eposta = (f'<p class="ilet-l"><a href="mailto:{EPOSTA}">{EPOSTA}</a></p>' if EPOSTA else "")
 html = open("site/sablon.html", encoding="utf-8").read()
 html = (html.replace("__GUNCEL__", guncel_yazi).replace("__SURUM__", simdi.strftime("%Y%m%d%H%M"))
         .replace("__EPOSTA__", eposta))

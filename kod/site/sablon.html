@@ -124,11 +124,8 @@ button,input{font:inherit}
 .foot h3{font-size:28px;color:#fff;margin-bottom:8px}
 .foot p{margin:0 0 8px;color:#bdbdbd;font-size:15px;max-width:60ch}
 .foot .lg{color:#fff3e3}
-.iletisim{background:var(--red);color:#fff3e3;padding-block:40px}
-.iletisim .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;align-items:start}
-.iletisim h2{font-size:clamp(36px,6vw,64px)}
-.iletisim p{margin:0 0 10px;font-size:17px;max-width:56ch}
-.iletisim a.dugme{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 18px;background:#141414;color:#fff3e3;text-decoration:none;font-weight:700;border-radius:6px;margin:4px 8px 4px 0}
+.foot .ilet-l a{color:#fff3e3;text-decoration:underline;text-underline-offset:4px;display:inline-block;min-height:32px}
+.foot .ilet-l a:hover{color:#fff}
 </style>
 </head>
 <body>
@@ -184,18 +181,11 @@ button,input{font:inherit}
   </div>
 </div>
 
-<section class="iletisim band" id="iletisim"><div class="wrap">
-  <div><h2>İLETİŞİM</h2></div>
-  <div>
-    <p>Bir etkinliği eksik mi gördün, bir bilgi mi yanlış? Mekan ya da organizatörsen ve etkinliğinin listede yer almasını istiyorsan bize yaz.</p>
-    <a class="dugme" href="https://ig.me/m/afis.ist" rel="noopener">Instagram'dan mesaj at</a>__EPOSTA__
-  </div>
-</div></section>
 
 <footer class="foot band" id="hakkinda"><div class="wrap">
   <div><a class="lg" href="#" aria-label="Afiş İstanbul" style="font-size:56px"><span class="lg-a" aria-hidden="true">AFİ<span class="s">S<svg viewBox="0 0 100 100"><path fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" d="M48 0 V18 C72 20 82 34 81 50 C80 66 66 76 44 75"/></svg></span></span><span class="lg-b" aria-hidden="true" style="font-size:10px">İSTANBUL</span></a><p style="margin-top:14px">Şehrin bütün sahnelerini tek afişte toplayan rehber. Her gün güncellenir.</p></div>
   <div><h3>Bilgilendirme</h3><p>Afiş İstanbul bilgilendirme amaçlı bir etkinlik rehberidir. Etkinlik bilgileri bilet platformlarından ve mekanların kendi sitelerinden derlenir; kesin saat, mekan ve bilet durumu için ilgili platform esas alınmalıdır. Afiş ve görsellerin hakları sahiplerine aittir. Düzeltme ve kaldırma talepleri için iletişim bölümünden bize ulaşabilirsiniz.</p></div>
-  <div><h3>Takip et</h3><p>Seçkiler ve günlük program Instagram'da: @afis.ist</p><p id="guncel"></p></div>
+  <div id="iletisim"><h3>İletişim</h3><p>Eksik bir etkinlik ya da yanlış bir bilgi mi gördün? Mekan ya da organizatörsen ve etkinliğinin listede olmasını istiyorsan bize yaz.</p><p class="ilet-l"><a href="https://ig.me/m/afis.ist" rel="noopener">Instagram: @afis.ist</a></p>__EPOSTA__<p id="guncel"></p></div>
 </div></footer>
 
 <script>

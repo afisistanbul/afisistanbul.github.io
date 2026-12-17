@@ -46,9 +46,10 @@ jobs:
 
       - name: Siteyi yerine koy
         run: |
-          cp kod/site/index.html index.html && cp kod/site/veri.json veri.json
+          cp kod/site/veri.json veri.json
           cp kod/site/secki.html secki.html
-          cp kod/site/onizleme.html onizleme.html && cp kod/site/onizleme-veri.json onizleme-veri.json || true
+          # Ana sayfa yeni tasarım (kapak + vitrin + program); onizleme.html eski bağlantılar için aynı sayfa
+          cp kod/site/onizleme.html index.html && cp kod/site/onizleme.html onizleme.html && cp kod/site/onizleme-veri.json onizleme-veri.json
           rm -rf story && cp -r kod/site/story story
 
       - name: Değişiklikleri kaydet

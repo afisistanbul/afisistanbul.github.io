@@ -60,5 +60,7 @@ jobs:
             echo "Değişiklik yok."
           else
             git commit -m "Etkinlikler güncellendi: $(TZ=Europe/Istanbul date '+%Y-%m-%d %H:%M')"
+            # Çalışma sürerken repoya başka bir değişiklik geldiyse önce onu al (üretilen dosyalarda bu çalışmanınki geçerli)
+            git pull --rebase -X theirs origin main
             git push
           fi

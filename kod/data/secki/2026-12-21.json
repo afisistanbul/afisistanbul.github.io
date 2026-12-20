@@ -1,0 +1,694 @@
+{
+ "tarih": "2026-12-21",
+ "toplam_etkinlik": 46,
+ "secilen": [
+  {
+   "tarih": "2026-12-21",
+   "saat": "19:30",
+   "baslik": "Zuhal Karabulut - Adem Aslandoğan - Arzu Şahin",
+   "kategori": "Konser",
+   "mekan": "İBB Sancaktepe Eyüpsultan Kültür Merkezi",
+   "semt": null,
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://biletinial.com/tr-tr/muzik/zuhal-karabulut-adem-aslandogan-arzu-sahin",
+   "kaynak": "biletinial",
+   "kaynak_id": "77864",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/zuhal-karabulut-adem-aslandogan-arzu-sahin-20261218152340dcd075f44e14469d9db03a2a3c27ab79.png",
+   "cekilme_zamani": "2026-12-20 16:00",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 2.5,
+   "neden": [
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "20:00",
+   "baslik": "Ahmet Selçuk İlkan",
+   "kategori": "Konser",
+   "mekan": "İBB Prof. Dr. Adem Baştürk Kültür Merkezi",
+   "semt": null,
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://biletinial.com/tr-tr/muzik/ahmet-selcuk-ilkan",
+   "kaynak": "biletinial",
+   "kaynak_id": "77816",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ahmet-selcuk-ilkan-2026121811144299aa0eb5cb5c42c29017e08bbbb97e87.png",
+   "cekilme_zamani": "2026-12-20 16:00",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 2.5,
+   "neden": [
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "20:00",
+   "baslik": "En Uzun Gece",
+   "kategori": "Konser",
+   "mekan": "Forsa Performans Sanatları Merkezi",
+   "semt": "Beyoğlu",
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://biletinial.com/tr-tr/muzik/en-uzun-gece---",
+   "kaynak": "biletinial",
+   "kaynak_id": "77838",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/en-uzun-gece-202612191140184059243026aa406ea9af83804a3c16ae.jpg",
+   "cekilme_zamani": "2026-12-20 16:00",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 2.5,
+   "neden": [
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "20:30",
+   "baslik": "İKSV Lale Kart Yeni Yıl Özel Konseri: Ezgi Alaş ile Kadife Bir Gece",
+   "kategori": "Konser",
+   "mekan": "Fiba Salon İKSV",
+   "semt": null,
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/lale-kart-yilbasi-partisi-salon-iksv-konser-biletleri/13960319",
+   "kaynak": "passo",
+   "kaynak_id": "13960319",
+   "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/11112026135744-lk26.jpg?w=760&h=400",
+   "cekilme_zamani": "2026-12-20 16:03",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 5.5,
+   "neden": [
+    "büyük mekan",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "20:30",
+   "baslik": "Nurettin Rençber Konseri",
+   "kategori": "Konser",
+   "mekan": "Mall Of İstanbul Biletinial Moi Sahne",
+   "semt": null,
+   "fiyat_baslangic": 1150.0,
+   "bilet_linki": "https://biletinial.com/tr-tr/muzik/nurettin-rencber-konseri",
+   "kaynak": "biletinial",
+   "kaynak_id": "21486",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/nurettin-rencber-konseri-202495161123e6e8433293f14348a3be36171d21f1e2.jpg",
+   "cekilme_zamani": "2026-12-20 16:00",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 1.5,
+   "neden": []
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "21:00",
+   "baslik": "Cantada Duo",
+   "kategori": "Konser",
+   "mekan": "Paribu Art",
+   "semt": "Kadıköy",
+   "fiyat_baslangic": 1350.0,
+   "bilet_linki": "https://pass.paribu.com/muzik/cantada-duo",
+   "kaynak": "paribu",
+   "kaynak_id": "cantada-duo",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5PS30-BU277.png",
+   "cekilme_zamani": "2026-12-20 16:01",
+   "diger_linkler": [
+    {
+     "kaynak": "biletix",
+     "link": "https://www.biletix.com/etkinlik/5PS30/TURKIYE/tr/music-cantada-duo-21-12-2026-istanbul"
+    },
+    {
+     "kaynak": "biletinial",
+     "link": "https://biletinial.com/tr-tr/muzik/cantada-duo"
+    }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cantada-duo-2026116143177f9c4a7628ab4edd8a2fe27a39ad71c7.jpg",
+    "https://cdn.paribupass.com/web_event_detail_desktop/01a1b080-2af8-7c5e-8d1f-c76e00597799/Cantada Duo 2880x1536.png"
+   ],
+   "puan": 7.5,
+   "neden": [
+    "bilinen mekan",
+    "3 sitede satışta",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "20:30",
+   "baslik": "Masterclass Lıve - Volga Tamöz (konuk Moderatör: Yasemin Şefik)",
+   "kategori": "Tiyatro",
+   "mekan": "Zorlu PSM - Touché By N Kolay",
+   "semt": "Beşiktaş",
+   "fiyat_baslangic": 3000,
+   "bilet_linki": "https://www.biletix.com/etkinlik/5VAT0/ISTANBUL/tr/art-masterclass-live-volga-tamoz-21-12-2026-istanbul",
+   "kaynak": "zorlupsm",
+   "kaynak_id": "masterclass-live-volga-tamoz-konuk-moderator-yasemin-sefik",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5VAT0-GORSEL-121226.png",
+   "cekilme_zamani": "2026-12-20 16:01",
+   "diger_linkler": [
+    {
+     "kaynak": "biletix",
+     "link": "https://www.biletix.com/etkinlik/5VAT0/TURKIYE/tr/art-masterclass-live-volga-tamoz-konuk-sanatci-gunes-moderator-yasemin-sefik-21-12-2026-istanbul"
+    }
+   ],
+   "diger_gorseller": [
+    "https://www.zorlupsm.com/medium/Activity/Image/52b37bf1-fb72-47b8-b771-5e8c0d0c8860"
+   ],
+   "puan": 7.0,
+   "neden": [
+    "büyük mekan",
+    "2 sitede satışta",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "20:30",
+   "baslik": "Her Şey Biraz Yalan",
+   "kategori": "Tiyatro",
+   "mekan": "Caddebostan Kültür Merkezi Büyük Salon",
+   "semt": "Caddebostan",
+   "fiyat_baslangic": 1400,
+   "bilet_linki": "https://www.biletix.com/etkinlik/62905/TURKIYE/tr/art-her-sey-biraz-yalan-21-12-2026-istanbul",
+   "kaynak": "biletix",
+   "kaynak_id": "62905",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/52730bu26.png",
+   "cekilme_zamani": "2026-12-20 15:53",
+   "diger_linkler": [
+    {
+     "kaynak": "biletinial",
+     "link": "https://biletinial.com/tr-tr/tiyatro/her-sey-biraz-yalan"
+    }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/her-sey-biraz-yalan-202610151341335a4129452afc4eacb3158f28d4bde59a.jpg"
+   ],
+   "puan": 5.0,
+   "neden": [
+    "bilinen mekan",
+    "2 sitede satışta"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "20:30",
+   "baslik": "Sevgili Arsız Ölüm - Dirmit",
+   "kategori": "Tiyatro",
+   "mekan": "Maximum UNIQ Hall",
+   "semt": "Sarıyer",
+   "fiyat_baslangic": 1100,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/sevgili-arsiz-olum-dirmit-maximum-uniq-hall-biletleri/13957320",
+   "kaynak": "passo",
+   "kaynak_id": "13957320",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/55AU2_19201080.png",
+   "cekilme_zamani": "2026-12-20 16:03",
+   "diger_linkler": [
+    {
+     "kaynak": "biletix",
+     "link": "https://www.biletix.com/etkinlik/55AU2/TURKIYE/tr/art-sevgili-arsiz-olum-dirmit-21-12-2026-istanbul"
+    }
+   ],
+   "diger_gorseller": [
+    "https://image.passo.com.tr/api/r/tr/p/event/06112026151346-dirmit_061126.jpg?w=760&h=400"
+   ],
+   "puan": 5.0,
+   "neden": [
+    "bilinen mekan",
+    "2 sitede satışta"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "20:30",
+   "baslik": "Soytarılar",
+   "kategori": "Tiyatro",
+   "mekan": "KOZZY Gönül Ülkü Gazanfer Özcan Sahnesi",
+   "semt": "Kozyatağı",
+   "fiyat_baslangic": 1394.0,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/soytarilar-tiyatro-bileti-kozzy-gonul-ulku-gazanfer-ozcan-sahnesi-istanbul/14170319",
+   "kaynak": "passo",
+   "kaynak_id": "14170319",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/soytarilar548193388_26su.png",
+   "cekilme_zamani": "2026-12-20 16:03",
+   "diger_linkler": [
+    {
+     "kaynak": "biletix",
+     "link": "https://www.biletix.com/etkinlik/5BPBN/TURKIYE/tr/art-soytarilar-21-12-2026-istanbul"
+    },
+    {
+     "kaynak": "biletinial",
+     "link": "https://biletinial.com/tr-tr/tiyatro/soytarilar-tiyatro-oyunu"
+    }
+   ],
+   "diger_gorseller": [
+    "https://image.passo.com.tr/api/r/tr/p/event/20112026094600-soytarilar-tiyatro-bilet-passo.jpg?w=760&h=400",
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/soytarilar-tiyatro-oyunu-20266162022662bb99a45fc14c8a8ed3063f63cb5fb8.jpg"
+   ],
+   "puan": 4.5,
+   "neden": [
+    "3 sitede satışta"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "20:00",
+   "baslik": "Hikmeti Tabiyeci - Hisli Tanık - Tek Kişilik Gösteri",
+   "kategori": "Stand-up",
+   "mekan": "Motto Sahne Kadıköy",
+   "semt": "Kadıköy",
+   "fiyat_baslangic": 486,
+   "bilet_linki": "https://www.biletix.com/etkinlik/5GX40/TURKIYE/tr/art-hikmeti-tabiyeci-hisli-tanik-tek-kisilik-gosteri-21-12-2026-istanbul",
+   "kaynak": "biletix",
+   "kaynak_id": "5GX40",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5GX15-bu26.png",
+   "cekilme_zamani": "2026-12-20 15:52",
+   "diger_linkler": [
+    {
+     "kaynak": "biletinial",
+     "link": "https://biletinial.com/tr-tr/tiyatro/hikmeti-tabiyeci-hisli-tanik"
+    }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hikmeti-tabiyeci-hisli-tanik-202691211954afb85a1a377a4f03ab319e1b9acd02e8.jpg"
+   ],
+   "puan": 4.0,
+   "neden": [
+    "2 sitede satışta",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "20:00",
+   "baslik": "Beşiktaş Stand-up Gecesi - Boğaziçi Komedi Kulübü",
+   "kategori": "Stand-up",
+   "mekan": "Maltica Gastro Pub",
+   "semt": null,
+   "fiyat_baslangic": 280.0,
+   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/besiktas-stand-up-gecesi-bogazici-komedi-kulubu",
+   "kaynak": "biletinial",
+   "kaynak_id": "43927",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/besiktas-stand-up-gecesi-bogazici-komedi-kulubu-2026103120308e5568282292b4d1a9f836216d89260d1.jpg",
+   "cekilme_zamani": "2026-12-20 15:59",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 1.5,
+   "neden": []
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "20:30",
+   "baslik": "Stand Up Gecesi - Haydaaa Mehmet Mayda",
+   "kategori": "Stand-up",
+   "mekan": "Efsahne Beyoğlu",
+   "semt": "Beyoğlu",
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/standup-gecesi-haydaaa-mehmet-mayda-efsahne-beyoglu-istanbul-bilet-passo/14277320",
+   "kaynak": "passo",
+   "kaynak_id": "14277320",
+   "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/29082025132754-haydaa.jpg?w=760&h=400",
+   "cekilme_zamani": "2026-12-20 16:03",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 1.5,
+   "neden": []
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "10:00",
+   "baslik": "YILIN EN UZUN GECESİ",
+   "kategori": "Gece / DJ",
+   "mekan": "Check The Location",
+   "semt": null,
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://bugece.co/tr/event/yilin-en-uzun-gecesi-12-21-26--be25dfb1",
+   "kaynak": "bugece",
+   "kaynak_id": "6b25131a2948c10013cc9863",
+   "gorsel": "https://cdn.bugece.co/7ead7346-de11-4e79-b31b-82a6c94a4676",
+   "cekilme_zamani": "2026-12-20 15:58",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 2.0,
+   "neden": [
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "20:30",
+   "baslik": "Selectist Cinema: A Night in Tennessee - Scarface",
+   "kategori": "Gece / DJ",
+   "mekan": "Frankhan Selectist",
+   "semt": null,
+   "fiyat_baslangic": 750,
+   "bilet_linki": "https://bugece.co/tr/event/selectist-cinema-a-night-in-tennessee-scarface-12-21-26--21a8b72e",
+   "kaynak": "bugece",
+   "kaynak_id": "6b0dae8b38cdbfbbc0fbd8a1",
+   "gorsel": "https://cdn.bugece.co/a7bfbeb6-2951-44a7-aac0-eedc777ae260",
+   "cekilme_zamani": "2026-12-20 15:58",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 2.5,
+   "neden": [
+    "haftada tek gece"
+   ]
+  }
+ ],
+ "yedek": [
+  {
+   "tarih": "2026-12-21",
+   "saat": "20:30",
+   "baslik": "Paris! The Show",
+   "kategori": "Tiyatro",
+   "mekan": "Zorlu PSM - Turkcell Sahnesi",
+   "semt": "Beşiktaş",
+   "fiyat_baslangic": 1650,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/paris-the-show-zorlupsm-turkcell-sahnesi-biletleri/9642321",
+   "kaynak": "zorlupsm",
+   "kaynak_id": "paris-the-show",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/45g63_gnl.jpg",
+   "cekilme_zamani": "2026-12-20 16:01",
+   "diger_linkler": [
+    {
+     "kaynak": "biletix",
+     "link": "https://www.biletix.com/etkinlik/45G63/TURKIYE/tr/art-paris-the-show-21-12-2026-istanbul"
+    }
+   ],
+   "diger_gorseller": [
+    "https://www.zorlupsm.com/medium/Activity/Image/1f81942b-6960-4c7e-8cff-702abc248807"
+   ],
+   "puan": 7.0,
+   "neden": [
+    "büyük mekan",
+    "2 sitede satışta",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "20:30",
+   "baslik": "Vıvıdent Sunar: Talihsiz Serüvenler Dizisi",
+   "kategori": "Konser",
+   "mekan": "Zorlu PSM - Vestel Amfi",
+   "semt": "Beşiktaş",
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.zorlupsm.com/etkinlikler/dear-new-year-talihsiz-seruvenler-dizisi?p=6ebd8c6a-5b9e-4adc-b89e-7b96a49b20e1",
+   "kaynak": "zorlupsm",
+   "kaynak_id": "dear-new-year-talihsiz-seruvenler-dizisi",
+   "gorsel": "https://www.zorlupsm.com/medium/Activity/Image/0c2f62f1-fe63-48bf-b357-213856479f62",
+   "cekilme_zamani": "2026-12-20 16:01",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 5.5,
+   "neden": [
+    "büyük mekan",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "21:00",
+   "baslik": "İbrahim Selim İle Bu Gece",
+   "kategori": "Stand-up",
+   "mekan": "Zorlu PSM - %100 Studıo",
+   "semt": "Beşiktaş",
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/ibrahim-selim-bu-gece-standup-bilet-zorlupsm/13677321",
+   "kaynak": "zorlupsm",
+   "kaynak_id": "ibrahim-selim-ile-bu-gece-100-studio",
+   "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/26042024200615-isibg_1920x1080_px.png?w=760&h=400",
+   "cekilme_zamani": "2026-12-20 16:01",
+   "diger_linkler": [
+    {
+     "kaynak": "passo",
+     "link": "https://www.passo.com.tr/tr/etkinlik/ibrahim-selim-bu-gece-standup-bilet-zorlupsm/13677321"
+    }
+   ],
+   "diger_gorseller": [],
+   "puan": 5.0,
+   "neden": [
+    "büyük mekan",
+    "2 sitede satışta"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "20:00",
+   "baslik": "TuzBiber 6’lı",
+   "kategori": "Tiyatro",
+   "mekan": "JJ Pub Kanyon",
+   "semt": "Şişli",
+   "fiyat_baslangic": 307.8,
+   "bilet_linki": "https://pass.paribu.com/gosteri/tuzbiber-6-li",
+   "kaynak": "paribu",
+   "kaynak_id": "tuzbiber-6-li",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/tuzbiber_2025su.jpg",
+   "cekilme_zamani": "2026-12-20 16:01",
+   "diger_linkler": [
+    {
+     "kaynak": "biletix",
+     "link": "https://www.biletix.com/etkinlik/5JS77/TURKIYE/tr/art-tuzbiber-6-li-21-12-2026-istanbul"
+    },
+    {
+     "kaynak": "biletinial",
+     "link": "https://biletinial.com/tr-tr/tiyatro/tuz-biber-6li-jj"
+    }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/tuz-biber-6li-jj-202562317414cd74dc6ad77c47b5bf09f38e4307fc6c.jpg",
+    "https://cdn.paribupass.com/web_event_detail_desktop/01a1e944-ecff-7c0e-adf3-87c7442ef9cc/Tuz Biber 6lı 2880x1536.jpg"
+   ],
+   "puan": 3.5,
+   "neden": [
+    "3 sitede satışta"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "20:30",
+   "baslik": "Baba - Haluk Bilginer",
+   "kategori": "Tiyatro",
+   "mekan": "Leyla Gencer Opera ve Sanat Merkezi",
+   "semt": "Bakırköy",
+   "fiyat_baslangic": 2475,
+   "bilet_linki": "https://www.biletix.com/etkinlik/52755/TURKIYE/tr/art-baba-haluk-bilginer-21-12-2026-istanbul",
+   "kaynak": "biletix",
+   "kaynak_id": "52755",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/52694-28-8-26.png",
+   "cekilme_zamani": "2026-12-20 15:51",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 3.5,
+   "neden": [
+    "bilinen mekan"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "18:30",
+   "baslik": "Woyzeck",
+   "kategori": "Tiyatro",
+   "mekan": "Moda Sahnesi",
+   "semt": "Kadıköy",
+   "fiyat_baslangic": 831.0,
+   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/woyzeck-tiyatro-oyunu",
+   "kaynak": "biletinial",
+   "kaynak_id": "74230",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/woyzeck-tiyatro-oyunu-202692410305836a5062ee82348259305aac2a0707a9b.jpg",
+   "cekilme_zamani": "2026-12-20 15:59",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 3.0,
+   "neden": [
+    "bilinen mekan"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "20:00",
+   "baslik": "Ruh Öküzüm",
+   "kategori": "Tiyatro",
+   "mekan": "Avcılar Barış Manço Kültür Merkezi",
+   "semt": "Avcılar",
+   "fiyat_baslangic": 660,
+   "bilet_linki": "https://www.biletix.com/etkinlik/5FN9C/TURKIYE/tr/art-ruh-okuzum-21-12-2026-istanbul",
+   "kaynak": "biletix",
+   "kaynak_id": "5FN9C",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5FN07-ruhokuzubu26.png",
+   "cekilme_zamani": "2026-12-20 15:52",
+   "diger_linkler": [
+    {
+     "kaynak": "biletinial",
+     "link": "https://biletinial.com/tr-tr/tiyatro/ruh-okuzum-ss"
+    }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ruh-okuzum-finitolar-2025915232555207e9e59f7b642dc949dbc348958c21b.jpg"
+   ],
+   "puan": 3.0,
+   "neden": [
+    "2 sitede satışta"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "19:30",
+   "baslik": "Gece Yarısı Kütüphanesi",
+   "kategori": "Tiyatro",
+   "mekan": "Taksim Oda Tiyatrosu",
+   "semt": "Beyoğlu",
+   "fiyat_baslangic": 200,
+   "bilet_linki": "https://www.biletix.com/etkinlik/5MEC4/TURKIYE/tr/art-gece-yarisi-kutuphanesi-21-12-2026-istanbul",
+   "kaynak": "biletix",
+   "kaynak_id": "5MEC4",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5R025-26su.png",
+   "cekilme_zamani": "2026-12-20 15:53",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 2.5,
+   "neden": [
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "20:30",
+   "baslik": "Baba",
+   "kategori": "Tiyatro",
+   "mekan": "Leyla Gencer Opera ve Sanat Merkezi",
+   "semt": "Beyoğlu",
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/baba-tiyatro-bileti-leyla-gencer-opera-sanat-merkezi-passo/13876319",
+   "kaynak": "passo",
+   "kaynak_id": "13876319",
+   "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/30102025105943-babapasso.jpg?w=760&h=400",
+   "cekilme_zamani": "2026-12-20 16:03",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 2.5,
+   "neden": [
+    "bilinen mekan"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "20:30",
+   "baslik": "Hamlet",
+   "kategori": "Tiyatro",
+   "mekan": "Taksim İstiklal Sahne",
+   "semt": "Beyoğlu",
+   "fiyat_baslangic": 300,
+   "bilet_linki": "https://www.biletix.com/etkinlik/6FK11/TURKIYE/tr/art-hamlet-21-12-2026-istanbul",
+   "kaynak": "biletix",
+   "kaynak_id": "6FK11",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/6FK11-BU27.png",
+   "cekilme_zamani": "2026-12-20 15:55",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 2.5,
+   "neden": [
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "20:30",
+   "baslik": "Nezihe Meriç Hikaye Dinletisi ‘Yaşamak Denince…’",
+   "kategori": "Tiyatro",
+   "mekan": "İş Sanat İş Kuleleri Salonu",
+   "semt": "4.levent",
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.biletix.com/etkinlik/5ISDW/TURKIYE/tr/art-nezihe-meric-hikaye-dinletisi-yasamak-denince-21-12-2026-istanbul",
+   "kaynak": "biletix",
+   "kaynak_id": "5ISDW",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5ISDW-26su.png",
+   "cekilme_zamani": "2026-12-20 15:52",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 2.5,
+   "neden": [
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "18:00",
+   "baslik": "Masumiyet Müzesi",
+   "kategori": "Tiyatro",
+   "mekan": "Kadıköy BBS Sahne",
+   "semt": "Kadıköy",
+   "fiyat_baslangic": 200,
+   "bilet_linki": "https://www.biletix.com/etkinlik/5MEC1/TURKIYE/tr/art-masumiyet-muzesi-21-12-2026-istanbul",
+   "kaynak": "biletix",
+   "kaynak_id": "5MEC1",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5FTM5-masumiyetbu26.png",
+   "cekilme_zamani": "2026-12-20 15:53",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 2.0,
+   "neden": [
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "17:00",
+   "baslik": "Dear New Year Vol. 2",
+   "kategori": "Festival",
+   "mekan": "Zorlu PSM",
+   "semt": "Beşiktaş",
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.zorlupsm.com/etkinlikler/dear-new-year-vol-2?p=027ade00-8398-4996-ad43-ca3351411649",
+   "kaynak": "zorlupsm",
+   "kaynak_id": "dear-new-year-vol-2",
+   "gorsel": "https://www.zorlupsm.com/medium/Activity/Image/e1fbe686-dc19-4ffb-8f09-0e1ff6a7c9d8",
+   "cekilme_zamani": "2026-12-20 16:01",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 1.5,
+   "neden": [
+    "büyük mekan",
+    "haftada 11 seans"
+   ]
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "19:20",
+   "baslik": "Son Perde",
+   "kategori": "Tiyatro",
+   "mekan": "Bakırköy Oda Tiyatrosu",
+   "semt": "Bakırköy",
+   "fiyat_baslangic": 238,
+   "bilet_linki": "https://www.biletix.com/etkinlik/5EFCI/TURKIYE/tr/art-son-perde-21-12-2026-istanbul",
+   "kaynak": "biletix",
+   "kaynak_id": "5EFCI",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5EFCI-BU27.png",
+   "cekilme_zamani": "2026-12-20 15:52",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 1.5,
+   "neden": []
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "19:30",
+   "baslik": "Fareler ve İnsanlar",
+   "kategori": "Tiyatro",
+   "mekan": "Kadıköy BBS Sahne",
+   "semt": "Kadıköy",
+   "fiyat_baslangic": 200,
+   "bilet_linki": "https://www.biletix.com/etkinlik/5MEC2/TURKIYE/tr/art-fareler-ve-insanlar-21-12-2026-istanbul",
+   "kaynak": "biletix",
+   "kaynak_id": "5MEC2",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5PX99-26su.png",
+   "cekilme_zamani": "2026-12-20 15:53",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 1.5,
+   "neden": []
+  }
+ ]
+}

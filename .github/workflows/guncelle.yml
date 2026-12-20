@@ -62,6 +62,8 @@ jobs:
           else
             git commit -m "Etkinlikler güncellendi: $(TZ=Europe/Istanbul date '+%Y-%m-%d %H:%M')"
             # Çalışma sürerken repoya başka bir değişiklik geldiyse önce onu al (üretilen dosyalarda bu çalışmanınki geçerli)
+            # Kaydedilmeyen ara dosyalar çekmeyi engellemesin
+            git reset -q --hard HEAD
             git pull --rebase -X theirs origin main
             git push
           fi

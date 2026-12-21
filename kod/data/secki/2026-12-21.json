@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-21",
- "toplam_etkinlik": 46,
+ "toplam_etkinlik": 43,
  "secilen": [
   {
    "tarih": "2026-12-21",
@@ -14,7 +14,7 @@
    "kaynak": "passo",
    "kaynak_id": "13960319",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/11112026135744-lk26.jpg?w=760&h=400",
-   "cekilme_zamani": "2026-12-21 13:36",
+   "cekilme_zamani": "2026-12-21 19:30",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 5.5,
@@ -35,7 +35,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "77864",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/zuhal-karabulut-adem-aslandogan-arzu-sahin-20261218152340dcd075f44e14469d9db03a2a3c27ab79.png",
-   "cekilme_zamani": "2026-12-21 13:33",
+   "cekilme_zamani": "2026-12-21 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
@@ -55,7 +55,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "77816",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ahmet-selcuk-ilkan-2026121811144299aa0eb5cb5c42c29017e08bbbb97e87.png",
-   "cekilme_zamani": "2026-12-21 13:33",
+   "cekilme_zamani": "2026-12-21 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
@@ -75,7 +75,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "77838",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/en-uzun-gece-202612191140184059243026aa406ea9af83804a3c16ae.jpg",
-   "cekilme_zamani": "2026-12-21 13:33",
+   "cekilme_zamani": "2026-12-21 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
@@ -95,7 +95,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "21486",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/nurettin-rencber-konseri-202495161123e6e8433293f14348a3be36171d21f1e2.jpg",
-   "cekilme_zamani": "2026-12-21 13:33",
+   "cekilme_zamani": "2026-12-21 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 1.5,
@@ -113,7 +113,7 @@
    "kaynak": "paribu",
    "kaynak_id": "cantada-duo",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5PS30-BU277.png",
-   "cekilme_zamani": "2026-12-21 13:34",
+   "cekilme_zamani": "2026-12-21 19:28",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -138,24 +138,24 @@
   {
    "tarih": "2026-12-21",
    "saat": "20:30",
-   "baslik": "Masterclass Lıve - Volga Tamöz (konuk Moderatör: Yasemin Şefik)",
+   "baslik": "Paris! The Show",
    "kategori": "Tiyatro",
-   "mekan": "Zorlu PSM - Touché By N Kolay",
+   "mekan": "Zorlu PSM - Turkcell Sahnesi",
    "semt": "Beşiktaş",
-   "fiyat_baslangic": 3000,
-   "bilet_linki": "https://www.biletix.com/etkinlik/5VAT0/ISTANBUL/tr/art-masterclass-live-volga-tamoz-21-12-2026-istanbul",
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/paris-the-show-zorlupsm-turkcell-sahnesi-biletleri/9642321",
    "kaynak": "zorlupsm",
-   "kaynak_id": "masterclass-live-volga-tamoz-konuk-moderator-yasemin-sefik",
-   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5VAT0-GORSEL-121226.png",
-   "cekilme_zamani": "2026-12-21 13:34",
+   "kaynak_id": "paris-the-show",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/45g63_gnl.jpg",
+   "cekilme_zamani": "2026-12-21 19:28",
    "diger_linkler": [
     {
      "kaynak": "biletix",
-     "link": "https://www.biletix.com/etkinlik/5VAT0/TURKIYE/tr/art-masterclass-live-volga-tamoz-konuk-sanatci-gunes-moderator-yasemin-sefik-21-12-2026-istanbul"
+     "link": "https://www.biletix.com/etkinlik/45G63/TURKIYE/tr/art-paris-the-show-21-12-2026-istanbul"
     }
    ],
    "diger_gorseller": [
-    "https://www.zorlupsm.com/medium/Activity/Image/e1fbe686-dc19-4ffb-8f09-0e1ff6a7c9d8"
+    "https://www.zorlupsm.com/medium/Activity/Image/52b37bf1-fb72-47b8-b771-5e8c0d0c8860"
    ],
    "puan": 7.0,
    "neden": [
@@ -176,7 +176,7 @@
    "kaynak": "biletix",
    "kaynak_id": "62905",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/52730bu26.png",
-   "cekilme_zamani": "2026-12-21 13:29",
+   "cekilme_zamani": "2026-12-21 19:23",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -204,7 +204,7 @@
    "kaynak": "passo",
    "kaynak_id": "13957320",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/55AU2_19201080.png",
-   "cekilme_zamani": "2026-12-21 13:36",
+   "cekilme_zamani": "2026-12-21 19:30",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -232,7 +232,7 @@
    "kaynak": "passo",
    "kaynak_id": "14170319",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/soytarilar548193388_26su.png",
-   "cekilme_zamani": "2026-12-21 13:36",
+   "cekilme_zamani": "2026-12-21 19:30",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -264,7 +264,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5GX40",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5GX15-bu26.png",
-   "cekilme_zamani": "2026-12-21 13:28",
+   "cekilme_zamani": "2026-12-21 19:22",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -292,7 +292,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "43927",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/besiktas-stand-up-gecesi-bogazici-komedi-kulubu-2026103120308e5568282292b4d1a9f836216d89260d1.jpg",
-   "cekilme_zamani": "2026-12-21 13:33",
+   "cekilme_zamani": "2026-12-21 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 1.5,
@@ -310,7 +310,7 @@
    "kaynak": "passo",
    "kaynak_id": "14277320",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/29082025132754-haydaa.jpg?w=760&h=400",
-   "cekilme_zamani": "2026-12-21 13:36",
+   "cekilme_zamani": "2026-12-21 19:30",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 1.5,
@@ -328,7 +328,7 @@
    "kaynak": "bugece",
    "kaynak_id": "6b25131a2948c10013cc9863",
    "gorsel": "https://cdn.bugece.co/7ead7346-de11-4e79-b31b-82a6c94a4676",
-   "cekilme_zamani": "2026-12-21 13:33",
+   "cekilme_zamani": "2026-12-21 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.0,
@@ -348,7 +348,7 @@
    "kaynak": "bugece",
    "kaynak_id": "6b0dae8b38cdbfbbc0fbd8a1",
    "gorsel": "https://cdn.bugece.co/a7bfbeb6-2951-44a7-aac0-eedc777ae260",
-   "cekilme_zamani": "2026-12-21 13:33",
+   "cekilme_zamani": "2026-12-21 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
@@ -361,29 +361,21 @@
   {
    "tarih": "2026-12-21",
    "saat": "20:30",
-   "baslik": "Paris! The Show",
-   "kategori": "Tiyatro",
-   "mekan": "Zorlu PSM - Turkcell Sahnesi",
+   "baslik": "Masterclass Lıve - Volga Tamöz (konuk Moderatör: Yasemin Şefik)",
+   "kategori": "Konser",
+   "mekan": "Zorlu PSM - Touché By N Kolay",
    "semt": "Beşiktaş",
-   "fiyat_baslangic": 1650,
-   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/paris-the-show-zorlupsm-turkcell-sahnesi-biletleri/9642321",
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.biletix.com/etkinlik/5VAT0/ISTANBUL/tr/art-masterclass-live-volga-tamoz-21-12-2026-istanbul",
    "kaynak": "zorlupsm",
-   "kaynak_id": "paris-the-show",
-   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/45g63_gnl.jpg",
-   "cekilme_zamani": "2026-12-21 13:34",
-   "diger_linkler": [
-    {
-     "kaynak": "biletix",
-     "link": "https://www.biletix.com/etkinlik/45G63/TURKIYE/tr/art-paris-the-show-21-12-2026-istanbul"
-    }
-   ],
-   "diger_gorseller": [
-    "https://www.zorlupsm.com/medium/Activity/Image/52b37bf1-fb72-47b8-b771-5e8c0d0c8860"
-   ],
-   "puan": 7.0,
+   "kaynak_id": "masterclass-live-volga-tamoz-konuk-moderator-yasemin-sefik",
+   "gorsel": "https://www.zorlupsm.com/medium/Activity/Image/e1fbe686-dc19-4ffb-8f09-0e1ff6a7c9d8",
+   "cekilme_zamani": "2026-12-21 19:28",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 5.5,
    "neden": [
     "büyük mekan",
-    "2 sitede satışta",
     "haftada tek gece"
    ]
   },
@@ -399,7 +391,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "dear-new-year-talihsiz-seruvenler-dizisi",
    "gorsel": "https://www.zorlupsm.com/medium/Activity/Image/0c2f62f1-fe63-48bf-b357-213856479f62",
-   "cekilme_zamani": "2026-12-21 13:34",
+   "cekilme_zamani": "2026-12-21 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 5.5,
@@ -420,7 +412,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "ibrahim-selim-ile-bu-gece-100-studio",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/26042024200615-isibg_1920x1080_px.png?w=760&h=400",
-   "cekilme_zamani": "2026-12-21 13:34",
+   "cekilme_zamani": "2026-12-21 19:28",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -446,7 +438,7 @@
    "kaynak": "paribu",
    "kaynak_id": "tuzbiber-6-li",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/tuzbiber_2025su.jpg",
-   "cekilme_zamani": "2026-12-21 13:34",
+   "cekilme_zamani": "2026-12-21 19:28",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -478,30 +470,10 @@
    "kaynak": "biletix",
    "kaynak_id": "52755",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/52694-28-8-26.png",
-   "cekilme_zamani": "2026-12-21 13:27",
+   "cekilme_zamani": "2026-12-21 19:22",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 3.5,
-   "neden": [
-    "bilinen mekan"
-   ]
-  },
-  {
-   "tarih": "2026-12-21",
-   "saat": "18:30",
-   "baslik": "Woyzeck",
-   "kategori": "Tiyatro",
-   "mekan": "Moda Sahnesi",
-   "semt": "Kadıköy",
-   "fiyat_baslangic": 831.0,
-   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/woyzeck-tiyatro-oyunu",
-   "kaynak": "biletinial",
-   "kaynak_id": "74230",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/woyzeck-tiyatro-oyunu-202692410305836a5062ee82348259305aac2a0707a9b.jpg",
-   "cekilme_zamani": "2026-12-21 13:33",
-   "diger_linkler": [],
-   "diger_gorseller": [],
-   "puan": 3.0,
    "neden": [
     "bilinen mekan"
    ]
@@ -518,7 +490,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5FN9C",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5FN07-ruhokuzubu26.png",
-   "cekilme_zamani": "2026-12-21 13:28",
+   "cekilme_zamani": "2026-12-21 19:22",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -545,7 +517,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5MEC4",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5R025-26su.png",
-   "cekilme_zamani": "2026-12-21 13:28",
+   "cekilme_zamani": "2026-12-21 19:23",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
@@ -565,7 +537,7 @@
    "kaynak": "passo",
    "kaynak_id": "13876319",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/30102025105943-babapasso.jpg?w=760&h=400",
-   "cekilme_zamani": "2026-12-21 13:36",
+   "cekilme_zamani": "2026-12-21 19:30",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
@@ -585,7 +557,7 @@
    "kaynak": "biletix",
    "kaynak_id": "6FK11",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/6FK11-BU27.png",
-   "cekilme_zamani": "2026-12-21 13:30",
+   "cekilme_zamani": "2026-12-21 19:25",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
@@ -605,30 +577,10 @@
    "kaynak": "biletix",
    "kaynak_id": "5ISDW",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5ISDW-26su.png",
-   "cekilme_zamani": "2026-12-21 13:28",
+   "cekilme_zamani": "2026-12-21 19:22",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
-   "neden": [
-    "haftada tek gece"
-   ]
-  },
-  {
-   "tarih": "2026-12-21",
-   "saat": "18:00",
-   "baslik": "Masumiyet Müzesi",
-   "kategori": "Tiyatro",
-   "mekan": "Kadıköy BBS Sahne",
-   "semt": "Kadıköy",
-   "fiyat_baslangic": 200,
-   "bilet_linki": "https://www.biletix.com/etkinlik/5MEC1/TURKIYE/tr/art-masumiyet-muzesi-21-12-2026-istanbul",
-   "kaynak": "biletix",
-   "kaynak_id": "5MEC1",
-   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5FTM5-masumiyetbu26.png",
-   "cekilme_zamani": "2026-12-21 13:28",
-   "diger_linkler": [],
-   "diger_gorseller": [],
-   "puan": 2.0,
    "neden": [
     "haftada tek gece"
    ]
@@ -645,7 +597,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "dear-new-year-vol-2",
    "gorsel": "https://www.zorlupsm.com/medium/Activity/Image/1f81942b-6960-4c7e-8cff-702abc248807",
-   "cekilme_zamani": "2026-12-21 13:34",
+   "cekilme_zamani": "2026-12-21 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 1.5,
@@ -666,7 +618,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5EFCI",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5EFCI-BU27.png",
-   "cekilme_zamani": "2026-12-21 13:27",
+   "cekilme_zamani": "2026-12-21 19:22",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 1.5,
@@ -684,7 +636,43 @@
    "kaynak": "biletix",
    "kaynak_id": "5MEC2",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5PX99-26su.png",
-   "cekilme_zamani": "2026-12-21 13:28",
+   "cekilme_zamani": "2026-12-21 19:23",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 1.5,
+   "neden": []
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "19:30",
+   "baslik": "Sinekli Bakkal",
+   "kategori": "Tiyatro",
+   "mekan": "Taksim İstiklal Sahne",
+   "semt": "Beyoğlu",
+   "fiyat_baslangic": 400,
+   "bilet_linki": "https://www.biletix.com/etkinlik/5FKGT/TURKIYE/tr/art-sinekli-bakkal-21-12-2026-istanbul",
+   "kaynak": "biletix",
+   "kaynak_id": "5FKGT",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5R312sinekli-26su.png",
+   "cekilme_zamani": "2026-12-21 19:22",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 1.5,
+   "neden": []
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "20:30",
+   "baslik": "#ilkbahar #uyanis",
+   "kategori": "Tiyatro",
+   "mekan": "Pax Sahne",
+   "semt": "Kadıköy",
+   "fiyat_baslangic": 750.0,
+   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/ilkbahar-uyanisi",
+   "kaynak": "biletinial",
+   "kaynak_id": "67597",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ilkbahar-uyanisi-202633012414876d22c5521f44565ab8f6340bf4b905a.jpg",
+   "cekilme_zamani": "2026-12-21 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 1.5,

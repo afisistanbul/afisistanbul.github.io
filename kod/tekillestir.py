@@ -22,10 +22,29 @@ def _sade(baslik):
     return re.sub(r"[^a-z0-9çğıöşü]+", "", b)
 
 
+def _dakika(saat):
+    s, d = saat.split(":")
+    return int(s) * 60 + int(d)
+
+
+def _ayni_mekan(a, b):
+    ma, mb = _sade(a.get("mekan")), _sade(b.get("mekan"))
+    n = min(len(ma), len(mb), 10)
+    return n >= 4 and ma[:n] == mb[:n]  # 'Blind' / 'Blind İstanbul'
+
+
 def ayni_mi(a, b):
-    if a["tarih"] != b["tarih"] or (a["saat"] and b["saat"] and a["saat"] != b["saat"]):
+    if a["tarih"] != b["tarih"]:
         return False
     x, y = _sade(a["baslik"]), _sade(b["baslik"])
+    if a["saat"] and b["saat"] and a["saat"] != b["saat"]:
+        # BUGECE çoğu zaman kapı saatini yazıyor (20:00), Biletix/Passo başlangıcı (21:00). Yalnızca
+        # BUGECE ile başka bir site arasında, aynı mekanda, 75 dakikaya kadar farkta ve başlıklar
+        # birebir/içerme ile tutuyorsa aynı etkinlik say (aynı sitedeki iki seans hiç birleşmez).
+        bugece_cifti = (a["kaynak"] == "bugece") != (b["kaynak"] == "bugece")
+        baslik_tutar = bool(x and y) and (x == y or (min(len(x), len(y)) >= 5 and (x in y or y in x)))
+        return (bugece_cifti and baslik_tutar and _ayni_mekan(a, b)
+                and abs(_dakika(a["saat"]) - _dakika(b["saat"])) <= 75)
     if not x or not y:
         return False
     if x == y or (min(len(x), len(y)) >= 6 and (x in y or y in x)):

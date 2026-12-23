@@ -2,27 +2,27 @@
  "biletix": {
   "etkinlik": 820,
   "hata": 0,
-  "sure_sn": 474
+  "sure_sn": 388
  },
  "bugece": {
   "etkinlik": 109,
   "hata": 0,
-  "sure_sn": 3
+  "sure_sn": 2
  },
  "biletinial": {
   "etkinlik": 2172,
   "hata": 0,
-  "sure_sn": 41
+  "sure_sn": 30
  },
  "paribu": {
   "etkinlik": 167,
   "hata": 0,
-  "sure_sn": 2
+  "sure_sn": 1
  },
  "zorlupsm": {
   "etkinlik": 169,
   "hata": 0,
-  "sure_sn": 139
+  "sure_sn": 99
  },
  "tersane": {
   "etkinlik": 1,
@@ -32,7 +32,7 @@
  "sehirtiyatrolari": {
   "etkinlik": 133,
   "hata": 0,
-  "sure_sn": 5
+  "sure_sn": 3
  },
  "passo": {
   "etkinlik": 519,
@@ -42,17 +42,23 @@
  "babylon": {
   "etkinlik": 15,
   "hata": 0,
-  "sure_sn": 46
+  "sure_sn": 37
  },
  "mobilet": {
   "etkinlik": 137,
   "hata": 0,
-  "sure_sn": 54
+  "sure_sn": 50
  },
  "kucukciftlik": {
   "etkinlik": 0,
-  "hata": 0,
-  "sure_sn": 1
+  "hata": 1,
+  "sure_sn": 0,
+  "hata_ornek": [
+   [
+    "https://kucukciftlikpark.com/etkinlikler/yakinda/",
+    "liste yok; 7606 bayt, başlık: One moment, please..."
+   ]
+  ]
  },
  "manuel": {
   "etkinlik": 0,

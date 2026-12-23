@@ -9,10 +9,10 @@ from difflib import SequenceMatcher
 
 from ortak import tr_kucuk
 
-ONCELIK = ["manuel", "bubilet", "zorlupsm", "sehirtiyatrolari", "tersane", "paribu", "passo", "biletix", "biletinial", "bugece", "babylon"]
+ONCELIK = ["manuel", "bubilet", "zorlupsm", "sehirtiyatrolari", "tersane", "kucukciftlik", "paribu", "passo", "biletix", "biletinial", "mobilet", "bugece", "babylon"]
 # Afişte bilet platformlarının görseli önce gelir: mekan siteleri (ör. Zorlu PSM) zaman zaman
 # bir etkinliğe başka bir oyunun afişini koyabiliyor.
-GORSEL_ONCELIK = ["manuel", "biletix", "passo", "biletinial", "paribu", "bugece", "sehirtiyatrolari", "tersane", "zorlupsm"]
+GORSEL_ONCELIK = ["manuel", "biletix", "passo", "biletinial", "paribu", "bugece", "sehirtiyatrolari", "tersane", "zorlupsm", "mobilet", "babylon", "kucukciftlik"]
 KATEGORI_ONCELIK = ["Stand-up", "Çocuk", "Dans", "Tiyatro", "Konser", "Festival", "Gece / DJ"]
 
 

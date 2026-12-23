@@ -2,27 +2,27 @@
  "biletix": {
   "etkinlik": 820,
   "hata": 0,
-  "sure_sn": 388
+  "sure_sn": 414
  },
  "bugece": {
-  "etkinlik": 109,
+  "etkinlik": 110,
   "hata": 0,
-  "sure_sn": 2
+  "sure_sn": 3
  },
  "biletinial": {
   "etkinlik": 2172,
   "hata": 0,
-  "sure_sn": 30
+  "sure_sn": 34
  },
  "paribu": {
   "etkinlik": 167,
   "hata": 0,
-  "sure_sn": 1
+  "sure_sn": 3
  },
  "zorlupsm": {
   "etkinlik": 169,
   "hata": 0,
-  "sure_sn": 99
+  "sure_sn": 117
  },
  "tersane": {
   "etkinlik": 1,
@@ -30,38 +30,27 @@
   "sure_sn": 0
  },
  "sehirtiyatrolari": {
-  "etkinlik": 133,
+  "etkinlik": 134,
   "hata": 0,
-  "sure_sn": 3
+  "sure_sn": 4
  },
  "passo": {
-  "etkinlik": 519,
+  "etkinlik": 520,
   "hata": 0,
   "sure_sn": 10
  },
  "babylon": {
   "etkinlik": 15,
   "hata": 0,
-  "sure_sn": 37
+  "sure_sn": 43
  },
  "mobilet": {
   "etkinlik": 137,
   "hata": 0,
-  "sure_sn": 50
- },
- "kucukciftlik": {
-  "etkinlik": 0,
-  "hata": 1,
-  "sure_sn": 0,
-  "hata_ornek": [
-   [
-    "https://kucukciftlikpark.com/etkinlikler/yakinda/",
-    "liste yok; 7606 bayt, başlık: One moment, please..."
-   ]
-  ]
+  "sure_sn": 53
  },
  "manuel": {
-  "etkinlik": 0,
+  "etkinlik": 3,
   "hata": 0,
   "sure_sn": 0
  }

@@ -28,7 +28,7 @@ from tekillestir import tekillestir
 OKUYUCULAR = {
     "biletix": biletix.oku, "bugece": bugece.oku, "biletinial": biletinial.oku, "paribu": paribu.oku,
     "zorlupsm": zorlu.oku, "tersane": tersane.oku, "sehirtiyatrolari": sehirtiyatrolari.oku,
-    "passo": passo.oku, "babylon": babylon.oku, "mobilet": mobilet.oku, "kucukciftlik": kucukciftlik.oku, "manuel": manuel.oku,
+    "passo": passo.oku, "babylon": babylon.oku, "mobilet": mobilet.oku, "manuel": manuel.oku,
 }
 
 

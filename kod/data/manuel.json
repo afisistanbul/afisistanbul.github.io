@@ -1,230 +1,56 @@
 [
  {
-  "tarih": "2026-12-15",
-  "saat": "22:00",
-  "baslik": "Maalesef",
+  "tarih": "2026-12-25",
+  "saat": "16:00",
+  "baslik": "Yeni Yıl Kasabası: Mert Demir",
   "kategori": "Konser",
-  "mekan": "Hayal Kahvesi Aqua Florya",
-  "semt": "Bakırköy",
-  "bilet_linki": "https://www.bubilet.com.tr/istanbul/etkinlik/maalesef-konseri/seans/317518",
-  "kaynak": "bubilet",
-  "kaynak_id": "317518",
-  "gorsel": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=640,quality=85,format=auto/files/Etkinlik/maalesef-konseri-20261127115929490-327cb3876868.jpg"
- },
- {
-  "tarih": "2026-12-16",
-  "saat": "20:30",
-  "baslik": "Bülent Ersoy",
-  "kategori": "Konser",
-  "mekan": "Bostancı Gösteri Merkezi",
-  "semt": "Kadıköy",
-  "bilet_linki": "https://www.bubilet.com.tr/istanbul/etkinlik/bulent-ersoy-konseri/seans/283952",
-  "kaynak": "bubilet",
-  "kaynak_id": "283952",
-  "gorsel": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=640,quality=85,format=auto/files/Etkinlik/bulent-ersoy-konseri-85683.jpg"
- },
- {
-  "tarih": "2026-12-16",
-  "saat": "20:00",
-  "baslik": "Yahya \"Albüm Lansman\"",
-  "kategori": "Konser",
-  "mekan": "The Wall Kadıköy",
-  "semt": "Kadıköy",
-  "bilet_linki": "https://www.bubilet.com.tr/istanbul/etkinlik/yahya-album-lansman/seans/312485",
-  "kaynak": "bubilet",
-  "kaynak_id": "312485",
-  "gorsel": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=640,quality=85,format=auto/files/Etkinlik/yahya-album-lansman-20261111135541707-561e6228381d.png"
- },
- {
-  "tarih": "2026-12-16",
-  "saat": "20:30",
-  "baslik": "Uraz Kaygılaroğlu \"Still Standing\"",
-  "kategori": "Stand-up",
-  "mekan": "Leyla Gencer Opera ve Sanat Merkezi",
-  "semt": null,
-  "bilet_linki": "https://www.bubilet.com.tr/istanbul/etkinlik/still-standing-uraz-kaygilaroglu-stand-up-/seans/300462",
-  "kaynak": "bubilet",
-  "kaynak_id": "300462",
-  "gorsel": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=640,quality=85,format=auto/files/Etkinlik/still-standing-uraz-kaygilaroglu-stand-up--31579.png"
- },
- {
-  "tarih": "2026-12-16",
-  "saat": "21:00",
-  "baslik": "Joker",
-  "kategori": "Konser",
-  "mekan": "Dorock XL Kadıköy",
-  "semt": "Kadıköy",
-  "bilet_linki": "https://www.bubilet.com.tr/istanbul/etkinlik/joker-konseri/seans/312031",
-  "kaynak": "bubilet",
-  "kaynak_id": "312031",
-  "gorsel": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=640,quality=85,format=auto/files/Etkinlik/joker-konseri-20261109142327241-07f8a478cc94.png"
- },
- {
-  "tarih": "2026-12-16",
-  "saat": "21:00",
-  "baslik": "Mert Fırat'ın Sesinden Sevdiğimiz Şarkılar",
-  "kategori": "Konser",
-  "mekan": "Nişantaşı PizzaExpress Live",
+  "mekan": "KüçükÇiftlik Park",
   "semt": "Şişli",
-  "bilet_linki": "https://www.bubilet.com.tr/istanbul/etkinlik/mert-firatin-sesinden-sevdigimiz-sarkilar/seans/314479",
-  "kaynak": "bubilet",
-  "kaynak_id": "314479",
-  "gorsel": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=640,quality=85,format=auto/files/Etkinlik/mert-firatin-sesinden-sevdigimiz-sarkilar-20260922065652108-d2d15d506e53.png"
+  "bilet_linki": "https://kucukciftlikpark.com/event/yeni-yil-kasabasi-mert-demir/",
+  "kaynak": "kucukciftlik",
+  "kaynak_id": "5957",
+  "gorsel": "https://kucukciftlikpark.com/wp-content/uploads/2026/10/yyk-26-post.jpg",
+  "diger_linkler": [
+   {
+    "kaynak": "kucukciftlik",
+    "link": "https://yeniyilkasabasi.com/"
+   }
+  ]
  },
  {
-  "tarih": "2026-12-16",
-  "saat": "21:30",
-  "baslik": "Batuhan Kordel",
-  "kategori": "Konser",
-  "mekan": "Blind İstanbul",
-  "semt": null,
-  "bilet_linki": "https://www.bubilet.com.tr/istanbul/etkinlik/batuhan-kordel-konseri/seans/280037",
-  "kaynak": "bubilet",
-  "kaynak_id": "280037",
-  "gorsel": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=640,quality=85,format=auto/files/Etkinlik/batuhan-kordel-konseri-19910.jpg"
- },
- {
-  "tarih": "2026-12-16",
-  "saat": "22:00",
-  "baslik": "Taladro",
-  "kategori": "Konser",
-  "mekan": "Hayal Kahvesi Aqua Florya",
-  "semt": "Bakırköy",
-  "bilet_linki": "https://www.bubilet.com.tr/istanbul/etkinlik/taladro/seans/291390",
-  "kaynak": "bubilet",
-  "kaynak_id": "291390",
-  "gorsel": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=640,quality=85,format=auto/files/Etkinlik/taladro-63305.jpeg"
- },
- {
-  "tarih": "2026-12-17",
-  "saat": "20:30",
-  "baslik": "Özgür Turhan \"Yepyenisi\"",
-  "kategori": "Stand-up",
-  "mekan": "Kartal Bülent Ecevit Kültür Merkezi",
-  "semt": "Kartal",
-  "bilet_linki": "https://www.bubilet.com.tr/istanbul/etkinlik/ozgur-turhan-yepyenisi/seans/286525",
-  "kaynak": "bubilet",
-  "kaynak_id": "286525",
-  "gorsel": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=640,quality=85,format=auto/files/Etkinlik/ozgur-turhan-yepyenisi-95904.png"
- },
- {
-  "tarih": "2026-12-17",
-  "saat": "21:00",
-  "baslik": "Rewşan",
-  "kategori": "Konser",
-  "mekan": "Mall of İstanbul MOİ Sahne",
-  "semt": "Başakşehir",
-  "bilet_linki": "https://www.bubilet.com.tr/istanbul/etkinlik/rewsan-konseri/seans/302862",
-  "kaynak": "bubilet",
-  "kaynak_id": "302862",
-  "gorsel": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=640,quality=85,format=auto/files/Etkinlik/rewsan-konseri-54762.jpg"
- },
- {
-  "tarih": "2026-12-17",
-  "saat": "22:00",
-  "baslik": "Pera",
-  "kategori": "Konser",
-  "mekan": "Dorock XL Kadıköy",
-  "semt": "Kadıköy",
-  "bilet_linki": "https://www.bubilet.com.tr/istanbul/etkinlik/pera-konseri/seans/291253",
-  "kaynak": "bubilet",
-  "kaynak_id": "291253",
-  "gorsel": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=640,quality=85,format=auto/files/Etkinlik/pera-konseri-20261005142249684-09ba1a588bdb.png"
- },
- {
-  "tarih": "2026-12-18",
-  "saat": "22:00",
-  "baslik": "Bora Duran",
-  "kategori": "Konser",
-  "mekan": "Dorock XL Kadıköy",
-  "semt": "Kadıköy",
-  "bilet_linki": "https://www.bubilet.com.tr/istanbul/etkinlik/bora-duran--konseri/seans/301077",
-  "kaynak": "bubilet",
-  "kaynak_id": "301077",
-  "gorsel": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=640,quality=85,format=auto/files/Etkinlik/bora-duran--konseri-20261015120854801-27a915ac4708.jpg"
- },
- {
-  "tarih": "2026-12-19",
-  "saat": "22:00",
-  "baslik": "Cem Adrian",
-  "kategori": "Konser",
-  "mekan": "IF Performance Hall Beşiktaş",
-  "semt": "Beşiktaş",
-  "bilet_linki": "https://www.bubilet.com.tr/istanbul/etkinlik/cem-adrian-konseri/seans/305525",
-  "kaynak": "bubilet",
-  "kaynak_id": "305525",
-  "gorsel": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=640,quality=85,format=auto/files/Etkinlik/cem-adrian-konseri-11218.jpg"
- },
- {
-  "tarih": "2026-12-19",
-  "saat": "22:00",
-  "baslik": "Emre Aydın",
-  "kategori": "Konser",
-  "mekan": "Dorock XL Kadıköy",
-  "semt": "Kadıköy",
-  "bilet_linki": "https://www.bubilet.com.tr/istanbul/etkinlik/emre-aydin-konseri/seans/312394",
-  "kaynak": "bubilet",
-  "kaynak_id": "312394",
-  "gorsel": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=640,quality=85,format=auto/files/Etkinlik/emre-aydin-konseri-15596.jpg"
- },
- {
-  "tarih": "2026-12-19",
-  "saat": "22:00",
-  "baslik": "Kurtuluş Kuş'la Hep Bir Ağızdan",
-  "kategori": "Konser",
-  "mekan": "Hayal Kahvesi Bahçeşehir",
-  "semt": "Başakşehir",
-  "bilet_linki": "https://www.bubilet.com.tr/istanbul/etkinlik/kurtulus-kus-mest-of-arabesq/seans/315868",
-  "kaynak": "bubilet",
-  "kaynak_id": "315868",
-  "gorsel": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=640,quality=85,format=auto/files/Etkinlik/kurtulus-kus-mest-of-arabesq-20261201075945094-a3b5ce4af95f.jpg"
- },
- {
-  "tarih": "2026-12-19",
-  "saat": "20:00",
-  "baslik": "Zeynep Avcı",
-  "kategori": "Konser",
-  "mekan": "Çapa Pera",
-  "semt": null,
-  "bilet_linki": "https://www.bubilet.com.tr/istanbul/etkinlik/zeynep-avci-/seans/316145",
-  "kaynak": "bubilet",
-  "kaynak_id": "316145",
-  "gorsel": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=640,quality=85,format=auto/files/Etkinlik/zeynep-avci-20261124100437508-f58e95b7893a.png"
- },
- {
-  "tarih": "2026-12-19",
-  "saat": "23:00",
-  "baslik": "Kıvanç Kasar & Altın Saatler",
-  "kategori": "Gece / DJ",
-  "mekan": "Klein Harbiye",
+  "tarih": "2026-12-26",
+  "saat": "14:00",
+  "baslik": "Yeni Yıl Kasabası: 26 Aralık",
+  "kategori": "Festival",
+  "mekan": "KüçükÇiftlik Park",
   "semt": "Şişli",
-  "bilet_linki": "https://www.bubilet.com.tr/istanbul/etkinlik/kivanc-kasar-altin-saatler-x-klein-harbiye/seans/313483",
-  "kaynak": "bubilet",
-  "kaynak_id": "313483",
-  "gorsel": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=640,quality=85,format=auto/files/Etkinlik/kivanc-kasar-altin-saatler-x-klein-harbiye-20261026163243884-31c72bec5874.jpg"
+  "bilet_linki": "https://kucukciftlikpark.com/event/yeni-yil-kasabasi-26-aralik/",
+  "kaynak": "kucukciftlik",
+  "kaynak_id": "5959",
+  "gorsel": "https://kucukciftlikpark.com/wp-content/uploads/2026/10/yyk-26-post.jpg",
+  "diger_linkler": [
+   {
+    "kaynak": "kucukciftlik",
+    "link": "https://yeniyilkasabasi.com/"
+   }
+  ]
  },
  {
-  "tarih": "2026-12-20",
-  "saat": "19:00",
-  "baslik": "Venüs",
+  "tarih": "2026-12-27",
+  "saat": "14:00",
+  "baslik": "Yeni Yıl Kasabası: Büyük Ev Ablukada – Aksak",
   "kategori": "Konser",
-  "mekan": "Hayal Kahvesi Aqua Florya",
-  "semt": "Bakırköy",
-  "bilet_linki": "https://www.bubilet.com.tr/istanbul/etkinlik/venus-konseri--/seans/314345",
-  "kaynak": "bubilet",
-  "kaynak_id": "314345",
-  "gorsel": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=640,quality=85,format=auto/files/Etkinlik/venus-konseri-20260913122922563-ed0d6df7187e.jpg"
- },
- {
-  "tarih": "2026-12-20",
-  "saat": "21:00",
-  "baslik": "Duman",
-  "kategori": "Konser",
-  "mekan": "Volkswagen Arena",
-  "semt": "Sarıyer",
-  "bilet_linki": "https://www.bubilet.com.tr/istanbul/etkinlik/duman/seans/308788",
-  "kaynak": "bubilet",
-  "kaynak_id": "308788",
-  "gorsel": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=640,quality=85,format=auto/files/Etkinlik/duman-20261109145315764-bfce878a4620.jpg"
+  "mekan": "KüçükÇiftlik Park",
+  "semt": "Şişli",
+  "bilet_linki": "https://kucukciftlikpark.com/event/yeni-yil-kasabasi-buyuk-ev-ablukada-aksak/",
+  "kaynak": "kucukciftlik",
+  "kaynak_id": "5961",
+  "gorsel": "https://kucukciftlikpark.com/wp-content/uploads/2026/10/yyk-26-post.jpg",
+  "diger_linkler": [
+   {
+    "kaynak": "kucukciftlik",
+    "link": "https://yeniyilkasabasi.com/"
+   }
+  ]
  }
 ]

@@ -9,7 +9,7 @@ from difflib import SequenceMatcher
 
 from ortak import tr_kucuk
 
-ONCELIK = ["manuel", "bubilet", "zorlupsm", "sehirtiyatrolari", "tersane", "paribu", "passo", "biletix", "biletinial", "bugece"]
+ONCELIK = ["manuel", "bubilet", "zorlupsm", "sehirtiyatrolari", "tersane", "paribu", "passo", "biletix", "biletinial", "bugece", "babylon"]
 # Afişte bilet platformlarının görseli önce gelir: mekan siteleri (ör. Zorlu PSM) zaman zaman
 # bir etkinliğe başka bir oyunun afişini koyabiliyor.
 GORSEL_ONCELIK = ["manuel", "biletix", "passo", "biletinial", "paribu", "bugece", "sehirtiyatrolari", "tersane", "zorlupsm"]
@@ -46,11 +46,12 @@ def tekillestir(kayitlar):
         gun = gruplar.setdefault(k["tarih"], [])
         es = next((g for g in gun if ayni_mi(g, k)), None)
         if es is None:
-            k = dict(k, diger_linkler=[], _gorseller=[(_gorsel_sira(k["kaynak"]), k["gorsel"])] if k.get("gorsel") else [])
+            k = dict(k, diger_linkler=list(k.get("diger_linkler") or []), _gorseller=[(_gorsel_sira(k["kaynak"]), k["gorsel"])] if k.get("gorsel") else [])
             gun.append(k)
             kalan.append(k)
             continue
         es["diger_linkler"].append({"kaynak": k["kaynak"], "link": k["bilet_linki"]})
+        es["diger_linkler"].extend(k.get("diger_linkler") or [])  # ör. Babylon sayfasındaki bilet siteleri
         for alan in ("saat", "semt", "fiyat_baslangic", "mekan"):
             if not es.get(alan) and k.get(alan):
                 es[alan] = k[alan]

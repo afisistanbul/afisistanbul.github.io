@@ -20,6 +20,9 @@ FESTIVAL = re.compile(r"şölen|festival|fest\b|kasabası: \d")
 def oku(baslangic, bitis):
     h = getir(f"{KOK}/etkinlikler/yakinda/")
     kayitlar, hatalar = [], []
+    if not OGE.search(h):  # liste bulunamadı: sayfa değişmiş ya da başka bir sayfa (engel vb.) gelmiş
+        baslik = re.search(r"<title>(.*?)</title>", h, re.S)
+        hatalar.append((f"{KOK}/etkinlikler/yakinda/", f"liste yok; {len(h)} bayt, başlık: {baslik.group(1).strip()[:80] if baslik else '-'}"))
     for pid, zaman, baslik, url in OGE.findall(h):
         try:
             z = dt.datetime.fromisoformat(zaman)

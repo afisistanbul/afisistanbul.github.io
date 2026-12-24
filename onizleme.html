@@ -141,6 +141,9 @@ img{max-width:100%;display:block}
 .secim a.sec{display:flex;justify-content:space-between;align-items:center;min-height:54px;padding:0 18px;margin-top:8px;border:1px solid var(--ink);font-size:16px;font-weight:500;transition:background .2s,color .2s}
 .secim a.sec:hover{background:var(--ink);color:var(--bg)}
 
+/* Tanıtım sürümü şeridi */
+.demo-serit{background:#141414;color:#fff3e3;font-size:14px;padding-block:8px;text-align:center;font-weight:400}
+
 /* İletişim */
 @media (max-width:820px){.ilet .w{grid-template-columns:minmax(0,1fr)}}
 .arac{display:flex;gap:12px 20px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-block:20px}
@@ -193,6 +196,7 @@ img{max-width:100%;display:block}
 </head>
 <body>
 
+<div class="demo-serit band" role="note"><div class="w">Tanıtım sürümü: bu sayfadaki etkinlikler, mekanlar ve afişler hayali örneklerdir; gerçek bir etkinliği göstermez.</div></div>
 <header class="ust band" id="ust">
   <a class="lg" href="#" aria-label="Afiş İstanbul" style="font-size:38px"><span class="lg-a" aria-hidden="true">AFİ<span class="s">S<svg viewBox="0 0 100 100"><path fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" d="M48 0 V18 C72 20 82 34 81 50 C80 66 66 76 44 75"/></svg></span></span><span class="lg-b" aria-hidden="true" style="font-size:7px">İSTANBUL</span></a>
   <nav><a href="#vitrin">Vitrin</a><a href="#program">Program</a><a href="#iletisim">İletişim</a></nav>
@@ -247,7 +251,7 @@ img{max-width:100%;display:block}
   <div class="g">
     <div><a class="lg" href="#" aria-label="Afiş İstanbul" style="font-size:56px"><span class="lg-a" aria-hidden="true">AFİ<span class="s">S<svg viewBox="0 0 100 100"><path fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" d="M48 0 V18 C72 20 82 34 81 50 C80 66 66 76 44 75"/></svg></span></span><span class="lg-b" aria-hidden="true" style="font-size:10px">İSTANBUL</span></a><p>Şehrin bütün sahnelerini tek afişte toplayan rehber. Her gün güncellenir.</p></div>
     <div><h3>Bilgilendirme</h3><p>Afiş İstanbul bilgilendirme amaçlı bir etkinlik rehberidir. Etkinlik bilgileri bilet platformlarından ve mekanların kendi sitelerinden derlenir; kesin saat, mekan ve bilet durumu için ilgili platform esas alınmalıdır. Afiş ve görsellerin hakları sahiplerine aittir. Düzeltme ve kaldırma talepleri için iletişim bölümünden bize ulaşabilirsiniz.</p></div>
-    <div id="iletisim"><h3>İletişim</h3><p>Eksik bir etkinlik ya da yanlış bir bilgi mi gördün? Mekan ya da organizatörsen ve etkinliğinin listede olmasını istiyorsan bize yaz.</p><p class="ilet-l"><a href="https://ig.me/m/afis.ist" rel="noopener">Instagram: @afis.ist</a></p><p class="ilet-l"><a href="mailto:info@afisistanbul.com">info@afisistanbul.com</a></p></div>
+    <div id="iletisim"><h3>İletişim</h3><p>Eksik bir etkinlik ya da yanlış bir bilgi mi gördün? Mekan ya da organizatörsen ve etkinliğinin listede olmasını istiyorsan bize yaz.</p><p class="ilet-l"><a href="https://ig.me/m/afis.ist" rel="noopener">Instagram: @afis.ist</a></p></div>
   </div>
   <div class="alt2"><span id="guncel"></span><span>İstanbul</span></div>
 </div></footer>
@@ -279,7 +283,7 @@ const gunAd = e => `${GUN[tarih(e.d).getDay()]} ${tarih(e.d).getDate()} ${AY[tar
 const kaynaklar = e => [[e.src, e.u], ...(e.o || [])];
 
 let V;
-try { V = await (await fetch("onizleme-veri.json?v=202612241933")).json(); }
+try { V = await (await fetch("onizleme-veri.json?v=202612242248")).json(); }
 catch (e) { $("bos").hidden = false; $("bos").textContent = "Etkinlikler yüklenemedi. Sayfayı yenilemeyi dene."; return; }
 const tum = V.e.map(e => ({...e, kat: katOf(e), ara: " " + norm(`${e.b} ${e.m} ${e.s || ""}`)}));
 const gecmedi = e => { const b = bugunF(); return e.d > b || (e.d === b && (!e.t || `${e.d} ${e.t}` >= simdiF())); };

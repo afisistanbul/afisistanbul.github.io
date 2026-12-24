@@ -1,57 +1,6 @@
 {
- "biletix": {
-  "etkinlik": 830,
-  "hata": 0,
-  "sure_sn": 405
- },
- "bugece": {
-  "etkinlik": 111,
-  "hata": 0,
-  "sure_sn": 3
- },
- "biletinial": {
-  "etkinlik": 2182,
-  "hata": 0,
-  "sure_sn": 42
- },
- "paribu": {
-  "etkinlik": 168,
-  "hata": 0,
-  "sure_sn": 11
- },
- "zorlupsm": {
-  "etkinlik": 167,
-  "hata": 0,
-  "sure_sn": 118
- },
- "tersane": {
-  "etkinlik": 1,
-  "hata": 0,
-  "sure_sn": 0
- },
- "sehirtiyatrolari": {
-  "etkinlik": 133,
-  "hata": 0,
-  "sure_sn": 4
- },
- "passo": {
-  "etkinlik": 535,
-  "hata": 0,
-  "sure_sn": 12
- },
- "babylon": {
-  "etkinlik": 15,
-  "hata": 0,
-  "sure_sn": 47
- },
- "mobilet": {
-  "etkinlik": 133,
-  "hata": 0,
-  "sure_sn": 53
- },
- "manuel": {
-  "etkinlik": 3,
-  "hata": 0,
-  "sure_sn": 0
+ "demo": {
+  "etkinlik": 349,
+  "hata": 0
  }
 }

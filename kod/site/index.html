@@ -6,8 +6,7 @@
 <title>Afiş İstanbul · İstanbul'da bugün ne var?</title>
 <meta name="description" content="İstanbul'daki konser, tiyatro, stand-up, dans, çocuk ve gece etkinlikleri tek sayfada. Gün ya da ay seç, türünü seç, biletini al.">
 <meta name="claude:search" content="Afiş İstanbul, İstanbul'daki konser, tiyatro, stand-up, dans, çocuk ve gece etkinliklerini tek sayfada toplayan bir etkinlik rehberi. Haftalık gün şeridi, aylık takvim, tüm tarihlerde arama ve bilet sitelerine bağlantılar.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="fonts/fontlar.css" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23e8352b'/%3E%3Cpath d='M20 50 L27 14 H37 L44 50 H36 L35 42 H29 L28 50 Z M30 35 H34 L32 22 Z' fill='%23fff3e3'/%3E%3C/svg%3E">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff3e3,#111111);--ink:light-dark(#141414,#f2f2f2);--soft:light-dark(#5a554e,#a8a8a8);--line:light-dark(#e8dccb,#2a2a2a);--red:#e8352b;--chip:light-dark(#ffffff,#1d1d1d)}
@@ -125,11 +124,8 @@ button,input{font:inherit}
 .foot h3{font-size:28px;color:#fff;margin-bottom:8px}
 .foot p{margin:0 0 8px;color:#bdbdbd;font-size:15px;max-width:60ch}
 .foot .lg{color:#fff3e3}
-.iletisim{background:var(--red);color:#fff3e3;padding-block:40px}
-.iletisim .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;align-items:start}
-.iletisim h2{font-size:clamp(36px,6vw,64px)}
-.iletisim p{margin:0 0 10px;font-size:17px;max-width:56ch}
-.iletisim a.dugme{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 18px;background:#141414;color:#fff3e3;text-decoration:none;font-weight:700;border-radius:6px;margin:4px 8px 4px 0}
+.foot .ilet-l a{color:#fff3e3;text-decoration:underline;text-underline-offset:4px;display:inline-block;min-height:32px}
+.foot .ilet-l a:hover{color:#fff}
 </style>
 </head>
 <body>
@@ -185,18 +181,11 @@ button,input{font:inherit}
   </div>
 </div>
 
-<section class="iletisim band" id="iletisim"><div class="wrap">
-  <div><h2>İLETİŞİM</h2></div>
-  <div>
-    <p>Bir etkinliği eksik mi gördün, bir bilgi mi yanlış? Mekan ya da organizatörsen ve etkinliğinin listede yer almasını istiyorsan bize yaz.</p>
-    <a class="dugme" href="https://ig.me/m/afis.ist" rel="noopener">Instagram'dan mesaj at</a>
-  </div>
-</div></section>
 
 <footer class="foot band" id="hakkinda"><div class="wrap">
   <div><a class="lg" href="#" aria-label="Afiş İstanbul" style="font-size:56px"><span class="lg-a" aria-hidden="true">AFİ<span class="s">S<svg viewBox="0 0 100 100"><path fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" d="M48 0 V18 C72 20 82 34 81 50 C80 66 66 76 44 75"/></svg></span></span><span class="lg-b" aria-hidden="true" style="font-size:10px">İSTANBUL</span></a><p style="margin-top:14px">Şehrin bütün sahnelerini tek afişte toplayan rehber. Her gün güncellenir.</p></div>
-  <div><h3>Nereden geliyor?</h3><p>Etkinlikler bilet platformlarından ve mekanların kendi sitelerinden toplanır. Bilet satışı ilgili platformda yapılır; afiş görselleri o platformlara aittir.</p></div>
-  <div><h3>Takip et</h3><p>Seçkiler ve günlük program Instagram'da: @afis.ist</p><p id="guncel"></p></div>
+  <div><h3>Bilgilendirme</h3><p>Afiş İstanbul bilgilendirme amaçlı bir etkinlik rehberidir. Etkinlik bilgileri bilet platformlarından ve mekanların kendi sitelerinden derlenir; kesin saat, mekan ve bilet durumu için ilgili platform esas alınmalıdır. Afiş ve görsellerin hakları sahiplerine aittir. Düzeltme ve kaldırma talepleri için iletişim bölümünden bize ulaşabilirsiniz.</p></div>
+  <div id="iletisim"><h3>İletişim</h3><p>Eksik bir etkinlik ya da yanlış bir bilgi mi gördün? Mekan ya da organizatörsen ve etkinliğinin listede olmasını istiyorsan bize yaz.</p><p class="ilet-l"><a href="https://ig.me/m/afis.ist" rel="noopener">Instagram: @afis.ist</a></p><p id="guncel"></p></div>
 </div></footer>
 
 <script>
@@ -207,7 +196,7 @@ const KAT = {
   "Festival":{ad:"Festival",c:"#c45a00"}, "Sahne":{ad:"Tiyatro",c:"#1f3fbf"}
 };
 const ORDER = ["Konser","Tiyatro","Stand-up","Dans & Opera","Çocuk & Aile","Gece","Festival"];
-const KAYNAK = {biletix:"Biletix",bugece:"BUGECE",biletinial:"Biletinial",paribu:"Paribu Pass",passo:"Passo",zorlupsm:"Zorlu PSM",tersane:"Tersane İstanbul",sehirtiyatrolari:"Şehir Tiyatroları",manuel:"Mekan",bubilet:"Bubilet"};
+const KAYNAK = {biletix:"Biletix",bugece:"BUGECE",biletinial:"Biletinial",paribu:"Paribu Pass",passo:"Passo",zorlupsm:"Zorlu PSM",tersane:"Tersane İstanbul",sehirtiyatrolari:"Şehir Tiyatroları",manuel:"Mekan",bubilet:"Bubilet",babylon:"Babylon",mobilet:"Mobilet",biletino:"Biletino",kucukciftlik:"KüçükÇiftlik Park",gazhane:"Müze Gazhane"};
 const RENK = Object.fromEntries(Object.values(KAT).map(k=>[k.ad,k.c]));
 const GUN = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
 const GK = ["Paz","Pzt","Sal","Çar","Per","Cum","Cmt"];
@@ -226,7 +215,7 @@ const bugunIso = () => iso(istSimdi());
 const simdiDk = () => { const s = istSimdi(); return `${iso(s)} ${String(s.getHours()).padStart(2,"0")}:${String(s.getMinutes()).padStart(2,"0")}`; };
 
 let VERI = [];
-try { VERI = await (await fetch("veri.json?v=202612151833")).json(); } catch (e) { $("bos").hidden = false; $("bos").textContent = "Etkinlikler yüklenemedi. Sayfayı yenilemeyi dene."; return; }
+try { VERI = await (await fetch("veri.json?v=202612242248")).json(); } catch (e) { $("bos").hidden = false; $("bos").textContent = "Etkinlikler yüklenemedi. Sayfayı yenilemeyi dene."; return; }
 const tum = VERI.map(e => ({...e, kat: (KAT[e.k] || {ad:"Konser"}).ad, ara: " " + norm(`${e.b} ${e.m} ${e.s||""}`)}));
 
 // geçmiş etkinlikleri at: günü bitenler ve saati geçenler
@@ -350,7 +339,7 @@ document.querySelectorAll("[data-git]").forEach(a => a.addEventListener("click",
 // bugün etkinlik yoksa (ör. gece geç saat) ilk dolu güne geç
 if (!sayac[st.gun]) { const ilk = Object.keys(sayac).sort()[0]; if (ilk) { st.gun = ilk; st.hafta = pazartesi(ilk); } }
 $("ozet").textContent = `İstanbul'un konser, tiyatro, stand-up ve gece programı tek yerde: önümüzdeki günlerde ${items.length} etkinlik. Günü seç, türünü seç, biletini al.`;
-$("guncel").textContent = `Son güncelleme: ${"15.12.2026 18:33"}`;
+$("guncel").textContent = `Son güncelleme: ${"24.12.2026 22:48"}`;
 ciz();
 // sayfa açık kalırsa saati geçenleri dakikada bir temizle
 setInterval(() => { const once = items.length; guncelle(); if (items.length !== once) { gunSay(); if (st.mod === "gun" && !sayac[st.gun]) { const ilk = Object.keys(sayac).sort()[0]; if (ilk) gunSec(ilk); } ciz(); } }, 60000);

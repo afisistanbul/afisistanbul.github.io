@@ -39,6 +39,9 @@ MEKAN_PUANI = {
     "harbiye muhsin ertuğrul": 2, "duru tiyatro": 1, "trump sahne": 1, "maximum": 2,
     "yaşar kemal": 1, "caddebostan kültür": 2, "kuruçeşme": 2, "sapphire": 1,
 }
+if os.environ.get("AFIS_DEMO"):  # sunum verisindeki hayali salonlar
+    MEKAN_PUANI.update({"liman arena": 3, "fener konser": 3, "haliç fabrika": 3, "mavi kubbe": 3, "çamlık açık": 2,
+                        "kristal opera": 3, "nar sahne": 2, "kuzey sahne": 1, "ayışığı": 2, "kule kulüp": 2})
 
 AYAR_DOSYASI = os.path.join(os.path.dirname(__file__), "data", "secki_ayar.json")
 CIKTI_KLASORU = os.path.join(os.path.dirname(__file__), "data", "secki")

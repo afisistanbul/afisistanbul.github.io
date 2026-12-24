@@ -21,6 +21,12 @@ AY = "Ocak|Şubat|Mart|Nisan|Mayıs|Haziran|Temmuz|Ağustos|Eylül|Ekim|Kasım|A
 BUYUK_SALONLAR = ["volkswagen arena", "ülker sports", "cemil topuzlu", "harbiye açık", "bostancı gösteri", "zorlu psm - turkcell sahnesi",
                   "maximum uniq hall", "atatürk kültür merkezi", "crr", "lütfi kırdar", "zorlu psm",
                   "jolly joker", "bkm", "paribu art", "tersane"]
+if os.environ.get("AFIS_DEMO"):  # sunum verisindeki hayali büyük salonlar
+    BUYUK_SALONLAR += ["liman arena", "fener konser", "haliç fabrika", "mavi kubbe", "çamlık açık", "kristal opera"]
+
+
+DEMO_SERIDI = ('<div class="demo-serit band" role="note"><div class="w">Tanıtım sürümü: bu sayfadaki etkinlikler, '
+               'mekanlar ve afişler hayali örneklerdir; gerçek bir etkinliği göstermez.</div></div>')
 
 
 def temiz(b):
@@ -90,6 +96,7 @@ def main():
     eposta = os.environ.get("AFIS_EPOSTA", "info@afisistanbul.com").strip()
     with open(os.path.join(KOK, "site", "sablon_onizleme.html"), encoding="utf-8") as f:
         html = (f.read().replace("__SURUM__", simdi.strftime("%Y%m%d%H%M"))
+                .replace("__DEMO__", DEMO_SERIDI if os.environ.get("AFIS_DEMO") else "")
                 .replace("__EPOSTA__", f'<p class="ilet-l"><a href="mailto:{eposta}">{eposta}</a></p>' if eposta else ""))
     with open(os.path.join(KOK, "site", "onizleme.html"), "w", encoding="utf-8") as f:
         f.write(html)

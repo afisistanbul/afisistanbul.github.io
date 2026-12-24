@@ -1,0 +1,847 @@
+{
+ "tarih": "2026-12-25",
+ "toplam_etkinlik": 111,
+ "secilen": [
+  {
+   "tarih": "2026-12-25",
+   "saat": "16:00",
+   "baslik": "Yeni Yıl Kasabası: Mert Demir",
+   "kategori": "Konser",
+   "mekan": "KüçükÇiftlik Park",
+   "semt": "Şişli",
+   "fiyat_baslangic": 1700,
+   "bilet_linki": "https://kucukciftlikpark.com/event/yeni-yil-kasabasi-mert-demir/",
+   "kaynak": "kucukciftlik",
+   "kaynak_id": "5957",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/yyk_27112712_19201080.png",
+   "cekilme_zamani": "2026-12-24 06:00",
+   "diger_linkler": [
+    {
+     "kaynak": "kucukciftlik",
+     "link": "https://yeniyilkasabasi.com/"
+    },
+    {
+     "kaynak": "biletix",
+     "link": "https://www.biletix.com/etkinlik/57S19/TURKIYE/tr/music-yeni-yil-kasabasi-mert-demir-25-12-2026-istanbul"
+    }
+   ],
+   "diger_gorseller": [
+    "https://kucukciftlikpark.com/wp-content/uploads/2026/10/yyk-26-post.jpg"
+   ],
+   "puan": 8.0,
+   "neden": [
+    "büyük mekan",
+    "3 sitede satışta",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "20:00",
+   "baslik": "IRIAO",
+   "kategori": "Konser",
+   "mekan": "CRR Konser Salonu",
+   "semt": "Harbiye",
+   "fiyat_baslangic": 165,
+   "bilet_linki": "https://www.biletix.com/etkinlik/5CRST/TURKIYE/tr/music-iriao-25-12-2026-istanbul",
+   "kaynak": "biletix",
+   "kaynak_id": "5CRST",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/crr25aralik-26su.png",
+   "cekilme_zamani": "2026-12-24 05:48",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 5.5,
+   "neden": [
+    "büyük mekan",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "20:00",
+   "baslik": "Nağmekar",
+   "kategori": "Konser",
+   "mekan": "AKM Çok Amaçlı Salon",
+   "semt": null,
+   "fiyat_baslangic": 350.01,
+   "bilet_linki": "https://biletinial.com/tr-tr/muzik/nagmekar-akm",
+   "kaynak": "biletinial",
+   "kaynak_id": "50646",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/nagmekar-2026121013224331f682fadc424effb0f81bd02629eac5.jpg",
+   "cekilme_zamani": "2026-12-24 05:56",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 5.5,
+   "neden": [
+    "büyük mekan",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "21:00",
+   "baslik": "Emir Yargın \"Klas Pop\"",
+   "kategori": "Konser",
+   "mekan": "Babylon",
+   "semt": "Beyoğlu",
+   "fiyat_baslangic": 300,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/emir-yargin-babylon-konser-etkinlik-bilet/14012320",
+   "kaynak": "passo",
+   "kaynak_id": "14012320",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5POL6-emiryargin-1920.png",
+   "cekilme_zamani": "2026-12-24 05:59",
+   "diger_linkler": [
+    {
+     "kaynak": "biletix",
+     "link": "https://www.biletix.com/etkinlik/5POL6/TURKIYE/tr/music-emir-yargin-klas-pop-25-12-2026-istanbul"
+    },
+    {
+     "kaynak": "babylon",
+     "link": "https://babylon.com.tr/tr/etkinlik-detay/25-aralik-2026/emir-yargin-klas-pop-3"
+    },
+    {
+     "kaynak": "biletix",
+     "link": "https://www.biletix.com/performance/5POL6/001/TURKIYE/tr"
+    },
+    {
+     "kaynak": "passo",
+     "link": "https://www.passo.com.tr/tr/etkinlik/emir-yargin-babylon-konser-etkinlik-bilet/14012320"
+    },
+    {
+     "kaynak": "bubilet",
+     "link": "https://www.bubilet.com.tr/istanbul/etkinlik/emir-yargin-klas-pop-"
+    }
+   ],
+   "diger_gorseller": [
+    "https://image.passo.com.tr/api/r/tr/p/event/10112026211126-gg.jpg?w=760&h=400",
+    "https://www.babylon.com.tr/static/uploads/2026/11/ey_251226_830x618.webp"
+   ],
+   "puan": 13.0,
+   "neden": [
+    "büyük mekan",
+    "6 sitede satışta",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "21:00",
+   "baslik": "Gökhan Türkmen",
+   "kategori": "Konser",
+   "mekan": "Jolly Joker Kartal-İSTMarina",
+   "semt": "Kartal",
+   "fiyat_baslangic": 2137.5,
+   "bilet_linki": "https://pass.paribu.com/muzik/gokhan-turkmen",
+   "kaynak": "paribu",
+   "kaynak_id": "gokhan-turkmen",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5HP80BU26.png",
+   "cekilme_zamani": "2026-12-24 05:56",
+   "diger_linkler": [
+    {
+     "kaynak": "biletix",
+     "link": "https://www.biletix.com/etkinlik/54TA0/TURKIYE/tr/music-gokhan-turkmen-25-12-2026-istanbul"
+    }
+   ],
+   "diger_gorseller": [
+    "https://cdn.paribupass.com/web_event_detail_desktop/01a1975e-e7d3-7ce4-b242-e78a7e67a986/Gökhan Türkmen 2880x1536.jpg"
+   ],
+   "puan": 6.0,
+   "neden": [
+    "bilinen mekan",
+    "2 sitede satışta",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "21:00",
+   "baslik": "Murat Dalkılıç",
+   "kategori": "Konser",
+   "mekan": "JJ Arena Ataşehir",
+   "semt": "Ataşehır",
+   "fiyat_baslangic": 456,
+   "bilet_linki": "https://pass.paribu.com/muzik/murat-dalkilic",
+   "kaynak": "paribu",
+   "kaynak_id": "murat-dalkilic",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5JX08-22-10-26su.png",
+   "cekilme_zamani": "2026-12-24 05:56",
+   "diger_linkler": [
+    {
+     "kaynak": "biletix",
+     "link": "https://www.biletix.com/etkinlik/5TX93/TURKIYE/tr/music-murat-dalkilic-25-12-2026-istanbul"
+    },
+    {
+     "kaynak": "biletinial",
+     "link": "https://biletinial.com/tr-tr/muzik/murat-dalkilic-jj"
+    }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/murat-dalkilic-jj-20261022143949fa13f4f54145487fb62214dc9a3324f1.jpg",
+    "https://cdn.paribupass.com/web_event_detail_desktop/01a16626-0490-7ed3-9311-354802daf795/Murat Dalkılıç 2880x1536.jpg"
+   ],
+   "puan": 5.5,
+   "neden": [
+    "3 sitede satışta",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "21:00",
+   "baslik": "Birsen Tezer",
+   "kategori": "Konser",
+   "mekan": "Blind İstanbul",
+   "semt": "Beyoğlu",
+   "fiyat_baslangic": 1000,
+   "bilet_linki": "https://www.biletix.com/etkinlik/5SCYG/TURKIYE/tr/music-birsen-tezer-25-12-2026-istanbul",
+   "kaynak": "biletix",
+   "kaynak_id": "5SCYG",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5SCYG_19201080.png",
+   "cekilme_zamani": "2026-12-24 05:50",
+   "diger_linkler": [
+    {
+     "kaynak": "bugece",
+     "link": "https://bugece.co/tr/event/birsen-tezer-12-25-26--d58b83a6"
+    }
+   ],
+   "diger_gorseller": [
+    "https://cdn.bugece.co/aa4daf9c-6fcc-4a8c-a700-5965cdfe7576"
+   ],
+   "puan": 5.0,
+   "neden": [
+    "bilinen mekan",
+    "2 sitede satışta"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": null,
+   "baslik": "Sound at Pink Bar: Aliée İstanbul’da Aralık Akşamları",
+   "kategori": "Konser",
+   "mekan": "Tersane İstanbul - Aliée İstanbul",
+   "semt": "Beyoğlu",
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.tersaneistanbul.com.tr/deneyimler/sound-at-pink-bar-aralik-aksamlari",
+   "kaynak": "tersane",
+   "kaynak_id": "vxcjnHNcsHqqj6AHp9Wk",
+   "gorsel": "https://cdn.tersaneistanbul.com.tr/images/facilities/1796803346114-pink_bar_food_37.jpg",
+   "cekilme_zamani": "2026-12-24 05:58",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 5.0,
+   "neden": [
+    "büyük mekan",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "19:00",
+   "baslik": "Esra Çelik - Taşıma Kapasitesi",
+   "kategori": "Tiyatro",
+   "mekan": "Cafe Theatre Koşuyolu",
+   "semt": "Kadıköy",
+   "fiyat_baslangic": 329.0,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/esra-celik-tasima-kapasitesi-tiyatro-cafe-theatre-kadikoy/14166321",
+   "kaynak": "passo",
+   "kaynak_id": "14166321",
+   "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/21052026102414-esracelik1920.jpg?w=760&h=400",
+   "cekilme_zamani": "2026-12-24 05:59",
+   "diger_linkler": [
+    {
+     "kaynak": "biletinial",
+     "link": "https://biletinial.com/tr-tr/tiyatro/esra-celik-tasima-kapasitesi"
+    }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/esra-celik-tasima-kapasitesi-202652021484582f58b58d42a481685ce5d53af4cb118.jpeg"
+   ],
+   "puan": 4.0,
+   "neden": [
+    "2 sitede satışta",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "20:30",
+   "baslik": "BOVARY - Bir Madam Bovary Yankısı",
+   "kategori": "Tiyatro",
+   "mekan": "Tiyatro Akla Kara Kadıköy Sahnesi",
+   "semt": null,
+   "fiyat_baslangic": 950.0,
+   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/bovary-bir-madam-bovary-yankisi",
+   "kaynak": "biletinial",
+   "kaynak_id": "77079",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bovary-bir-madam-bovary-yankisi-2026127947372a2246b43a5e4e8ba1ae71108e989602.png",
+   "cekilme_zamani": "2026-12-24 05:56",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 3.5,
+   "neden": [
+    "bilinen mekan"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "20:30",
+   "baslik": "Bir Aşk Hikayesi",
+   "kategori": "Tiyatro",
+   "mekan": "Caddebostan Kültür Merkezi A Salonu",
+   "semt": "Kadıköy",
+   "fiyat_baslangic": 448.0,
+   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/bir-ask-hikayesi-",
+   "kaynak": "biletinial",
+   "kaynak_id": "67158",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-ask-hikayesi-2026251149571673b470a0234aaeb5e92fc2d73102f6.jpg",
+   "cekilme_zamani": "2026-12-24 05:56",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 3.5,
+   "neden": [
+    "bilinen mekan"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "21:00",
+   "baslik": "Ferhat Göçer - Aldırma Gönül",
+   "kategori": "Tiyatro",
+   "mekan": "Zorlu PSM - Turkcell Platınum Sahnesi",
+   "semt": "Beşiktaş",
+   "fiyat_baslangic": 1000.0,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/ferhat-gocer-aldirma-gonul-konser-bilet-zorlupsm/12642320",
+   "kaynak": "zorlupsm",
+   "kaynak_id": "ferhat-gocer-aldirma-gonul",
+   "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/20082026175838-ferfer.jpg?w=760&h=400",
+   "cekilme_zamani": "2026-12-24 05:56",
+   "diger_linkler": [
+    {
+     "kaynak": "passo",
+     "link": "https://www.passo.com.tr/tr/etkinlik/ferhat-gocer-aldirma-gonul-konser-bilet-zorlupsm/12642320"
+    },
+    {
+     "kaynak": "biletinial",
+     "link": "https://biletinial.com/tr-tr/tiyatro/ferhat-gocer-aldirma-gonul"
+    }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ferhat-gocer-aldirma-gonul-20261119920372d4e19a510944899a68bd55238381b12.jpg",
+    "https://www.zorlupsm.com/medium/Activity/Image/b5e076bf-a43c-4bfa-b393-9ff9d9729599"
+   ],
+   "puan": 8.5,
+   "neden": [
+    "büyük mekan",
+    "3 sitede satışta",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "20:30",
+   "baslik": "Cihangir Stand Up Gecesi",
+   "kategori": "Stand-up",
+   "mekan": "Rosemarine Comedy Club",
+   "semt": null,
+   "fiyat_baslangic": 336.0,
+   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/cihangir-stand-up-gecesi",
+   "kaynak": "biletinial",
+   "kaynak_id": "77222",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cihangir-stand-up-gecesi-rosemarine-202612316947eec7eb40b4464689a1416ab1f214c6b2.jpg",
+   "cekilme_zamani": "2026-12-24 05:56",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 2.5,
+   "neden": [
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "22:00",
+   "baslik": "Mustafa Boz Stand Up",
+   "kategori": "Stand-up",
+   "mekan": "Vohu Sahne",
+   "semt": "Kadıköy",
+   "fiyat_baslangic": 400.0,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/mustafabozstandup-vohusahne-kadikoy-standup-passo/13947324",
+   "kaynak": "passo",
+   "kaynak_id": "13947324",
+   "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/31102026224935-yty_1.png?w=760&h=400",
+   "cekilme_zamani": "2026-12-24 05:59",
+   "diger_linkler": [
+    {
+     "kaynak": "biletinial",
+     "link": "https://biletinial.com/tr-tr/tiyatro/mustafa-boz-tek-kisilik-stand-up"
+    },
+    {
+     "kaynak": "mobilet",
+     "link": "https://mobilet.com/tr/event/39506/"
+    }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/mustafa-boz-tek-kisilik-stand-up-202610515819965a1ebb6c06422a8ef94b6d58f48749.jpg",
+    "https://cdn.mobilet.com/cms-assets/uploads/Mustafa_Boz_Stand_Up_1690x960_9f953defcc.jpg"
+   ],
+   "puan": 5.0,
+   "neden": [
+    "3 sitede satışta",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "22:30",
+   "baslik": "Stand up Taksim I Beyoğlu Gecesi Cuma",
+   "kategori": "Stand-up",
+   "mekan": "İnfiniti Sahne",
+   "semt": null,
+   "fiyat_baslangic": 350.0,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/standuptaksim-beyoglugecesicuma-infiniti-sahne-passo/13744333",
+   "kaynak": "passo",
+   "kaynak_id": "13744333",
+   "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/25102026005146-cm.png?w=760&h=400",
+   "cekilme_zamani": "2026-12-24 05:59",
+   "diger_linkler": [
+    {
+     "kaynak": "biletinial",
+     "link": "https://biletinial.com/tr-tr/tiyatro/stand-up-taksim-beyoglu-gecesi-infiniti"
+    }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/stand-up-taksim-beyoglu-gecesi-infiniti-sahne-2026331123118cbcb0a6ca9314b62b9da8c0c8b8529f9.jpg"
+   ],
+   "puan": 3.5,
+   "neden": [
+    "2 sitede satışta",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "19:00",
+   "baslik": "VXSION AT JOANNA • CHRISTMAS EDITION",
+   "kategori": "Gece / DJ",
+   "mekan": "Joanna Istanbul",
+   "semt": null,
+   "fiyat_baslangic": 1500,
+   "bilet_linki": "https://bugece.co/tr/event/vxsion-at-joanna-christmas-edition-12-25-26--991dadb8",
+   "kaynak": "bugece",
+   "kaynak_id": "6b10494d67827cb1d051d113",
+   "gorsel": "https://cdn.bugece.co/4312ba3f-788c-4d8f-994d-8b95d129e6da",
+   "cekilme_zamani": "2026-12-24 05:55",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 2.5,
+   "neden": [
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "19:30",
+   "baslik": "Christmas Özel Konseri",
+   "kategori": "Gece / DJ",
+   "mekan": "Kastel",
+   "semt": null,
+   "fiyat_baslangic": 700,
+   "bilet_linki": "https://bugece.co/tr/event/christmas-ozel-konseri-12-25-26--3b0e922e",
+   "kaynak": "bugece",
+   "kaynak_id": "6b0d6b502a34cc001902abc9",
+   "gorsel": "https://cdn.bugece.co/882e1451-454b-4d0e-8d0a-6ff6596cd96c",
+   "cekilme_zamani": "2026-12-24 05:55",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 2.5,
+   "neden": [
+    "haftada tek gece"
+   ]
+  }
+ ],
+ "yedek": [
+  {
+   "tarih": "2026-12-25",
+   "saat": "20:00",
+   "baslik": "The Nutcracker (fındıkkıran Balesi) - State Ballet Of Georgıa",
+   "kategori": "Dans",
+   "mekan": "Zorlu PSM - Turkcell Sahnesi",
+   "semt": "Beşiktaş",
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/the-nutcracker-zorlupsm-turkcell-sahnesi-biletleri/12327319",
+   "kaynak": "zorlupsm",
+   "kaynak_id": "the-nutcracker-findikkiran-balesi-state-ballet-of-georgia",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/nutcrackerist_guncel_19201080_27112026.png",
+   "cekilme_zamani": "2026-12-24 05:56",
+   "diger_linkler": [
+    {
+     "kaynak": "passo",
+     "link": "https://www.passo.com.tr/tr/etkinlik/the-nutcracker-zorlupsm-turkcell-sahnesi-biletleri/12327319"
+    },
+    {
+     "kaynak": "biletix",
+     "link": "https://www.biletix.com/etkinlik/5PE95/TURKIYE/tr/art-the-nutcracker-findikkiran-balesi-25-12-2026-istanbul"
+    }
+   ],
+   "diger_gorseller": [
+    "https://image.passo.com.tr/api/r/tr/p/event/19112026164831-1920x1080-passo.jpg?w=760&h=400",
+    "https://www.zorlupsm.com/medium/Activity/Image/f68271e3-6503-4b18-8451-8e84f233c127"
+   ],
+   "puan": 6.5,
+   "neden": [
+    "büyük mekan",
+    "3 sitede satışta"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "21:00",
+   "baslik": "Duygu Soylu \"a Trıbute To Onno Tunç\"",
+   "kategori": "Konser",
+   "mekan": "Zorlu PSM - Touché By N Kolay",
+   "semt": "Beşiktaş",
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/duygu-soylu-a-tribute-to-onno-tunc-zorlupsm-touche/13634319",
+   "kaynak": "zorlupsm",
+   "kaynak_id": "duygu-soylu-a-tribute-to-onno-tunc",
+   "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/20072026144809-duygu_soylu_s14.png?w=760&h=400",
+   "cekilme_zamani": "2026-12-24 05:56",
+   "diger_linkler": [
+    {
+     "kaynak": "passo",
+     "link": "https://www.passo.com.tr/tr/etkinlik/duygu-soylu-a-tribute-to-onno-tunc-zorlupsm-touche/13634319"
+    }
+   ],
+   "diger_gorseller": [
+    "https://www.zorlupsm.com/medium/Activity/Image/43b22fb1-579f-45af-b63f-488edcfba8ab"
+   ],
+   "puan": 6.0,
+   "neden": [
+    "büyük mekan",
+    "2 sitede satışta"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "20:30",
+   "baslik": "Dear New Year: Hey! Douglas",
+   "kategori": "Konser",
+   "mekan": "Zorlu PSM - Vestel Amfi",
+   "semt": "Beşiktaş",
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.zorlupsm.com/etkinlikler/dear-new-year-hey-douglas?p=bb6a92d8-9c91-4e99-abf1-f9e48ba77956",
+   "kaynak": "zorlupsm",
+   "kaynak_id": "dear-new-year-hey-douglas",
+   "gorsel": "https://www.zorlupsm.com/medium/Activity/Image/0c1a4119-7260-462c-81b8-ec4dc9c8a95c",
+   "cekilme_zamani": "2026-12-24 05:56",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 5.5,
+   "neden": [
+    "büyük mekan",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "21:00",
+   "baslik": "Pıckpocket",
+   "kategori": "Konser",
+   "mekan": "Zorlu PSM - %100 Studıo",
+   "semt": "Beşiktaş",
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/pickpocket-zorlupsm-biletleri/13393319",
+   "kaynak": "zorlupsm",
+   "kaynak_id": "pickpocket",
+   "gorsel": null,
+   "cekilme_zamani": "2026-12-24 05:56",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 5.5,
+   "neden": [
+    "büyük mekan",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "21:00",
+   "baslik": "Derya Bedavacı",
+   "kategori": "Konser",
+   "mekan": "Jolly Joker Vadistanbul",
+   "semt": "Sarıyer",
+   "fiyat_baslangic": 1710,
+   "bilet_linki": "https://pass.paribu.com/muzik/derya-bedavaci",
+   "kaynak": "paribu",
+   "kaynak_id": "derya-bedavaci",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/deryabdvci-1-10-26-su.png",
+   "cekilme_zamani": "2026-12-24 05:56",
+   "diger_linkler": [
+    {
+     "kaynak": "biletix",
+     "link": "https://www.biletix.com/etkinlik/5JX12/TURKIYE/tr/music-derya-bedavaci-25-12-2026-istanbul"
+    }
+   ],
+   "diger_gorseller": [
+    "https://cdn.paribupass.com/web_event_detail_desktop/01a177bb-d7dc-7a24-acf0-bd847515e316/Derya Bedavacı 2880x1536.jpg"
+   ],
+   "puan": 5.0,
+   "neden": [
+    "bilinen mekan",
+    "2 sitede satışta"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "20:00",
+   "baslik": "BENCE KATİL ÖLDÜRDÜ",
+   "kategori": "Tiyatro",
+   "mekan": "AKM Tiyatro Salonu",
+   "semt": "Beyoğlu",
+   "fiyat_baslangic": 200.01,
+   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/bence-katil-oldurdu-dt",
+   "kaynak": "biletinial",
+   "kaynak_id": "28128",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bence-katil-oldurdu-202412217352523fa465f8b4046df98f9c1ab352ddc3f.jpg",
+   "cekilme_zamani": "2026-12-24 05:56",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 4.5,
+   "neden": [
+    "büyük mekan"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "20:00",
+   "baslik": "Pickpocket",
+   "kategori": "Konser",
+   "mekan": "Zorlu PSM - %100 Studio",
+   "semt": "Beşiktaş",
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/pickpocket-zorlupsm-biletleri/13393319",
+   "kaynak": "passo",
+   "kaynak_id": "13393319",
+   "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/05102026131538-pick_zorlu_051026.jpg?w=760&h=400",
+   "cekilme_zamani": "2026-12-24 05:59",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 4.5,
+   "neden": [
+    "büyük mekan"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "20:30",
+   "baslik": "Beyoğlu Stand up Gecesi",
+   "kategori": "Stand-up",
+   "mekan": "Efsahne Beyoğlu",
+   "semt": "Beyoğlu",
+   "fiyat_baslangic": 350.0,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/beyoglu-standup-gecesi-efsahne-beyoglu-istanbul-bilet-passo/14282321",
+   "kaynak": "passo",
+   "kaynak_id": "14282321",
+   "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/09012026132408-standupgecesi2025.jpg?w=760&h=400",
+   "cekilme_zamani": "2026-12-24 05:59",
+   "diger_linkler": [
+    {
+     "kaynak": "passo",
+     "link": "https://www.passo.com.tr/tr/etkinlik/standuptaksim-beyoglugecesicuma-infiniti-sahne-passo/13744325"
+    },
+    {
+     "kaynak": "biletinial",
+     "link": "https://biletinial.com/tr-tr/tiyatro/stand-up-taksim-beyoglu-gecesi-infiniti"
+    }
+   ],
+   "diger_gorseller": [
+    "https://image.passo.com.tr/api/r/tr/p/event/25102026005146-cm.png?w=760&h=400",
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/stand-up-taksim-beyoglu-gecesi-infiniti-sahne-2026331123118cbcb0a6ca9314b62b9da8c0c8b8529f9.jpg"
+   ],
+   "puan": 4.5,
+   "neden": [
+    "3 sitede satışta"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "21:30",
+   "baslik": "Pickpocket",
+   "kategori": "Konser",
+   "mekan": "Zorlu PSM %100 Studio",
+   "semt": "Beşiktaş",
+   "fiyat_baslangic": 1300,
+   "bilet_linki": "https://www.biletix.com/etkinlik/5X036/TURKIYE/tr/music-pickpocket-25-12-2026-istanbul",
+   "kaynak": "biletix",
+   "kaynak_id": "5X036",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5X036-3-10-26.png",
+   "cekilme_zamani": "2026-12-24 05:50",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 4.5,
+   "neden": [
+    "büyük mekan"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "23:59",
+   "baslik": "Pop Departmanı - Esra San",
+   "kategori": "Konser",
+   "mekan": "Blind İstanbul",
+   "semt": "Beyoğlu",
+   "fiyat_baslangic": 350,
+   "bilet_linki": "https://www.biletix.com/etkinlik/6SC40/TURKIYE/tr/music-pop-departmani-esra-san-25-12-2026-istanbul",
+   "kaynak": "biletix",
+   "kaynak_id": "6SC40",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5SCYC_19201080.png",
+   "cekilme_zamani": "2026-12-24 05:54",
+   "diger_linkler": [
+    {
+     "kaynak": "bugece",
+     "link": "https://bugece.co/tr/event/pop-departmani-esra-san-12-25-26--bfe74ecd"
+    }
+   ],
+   "diger_gorseller": [
+    "https://cdn.bugece.co/cd52e15a-9d04-42e9-84b4-e8296d94b628"
+   ],
+   "puan": 4.5,
+   "neden": [
+    "bilinen mekan",
+    "2 sitede satışta"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "19:30",
+   "baslik": "Rey Ensemble Noel Şarkıları",
+   "kategori": "Konser",
+   "mekan": "Ermeni Katolik Patrikhanesi",
+   "semt": "Beyoğlu",
+   "fiyat_baslangic": 1100,
+   "bilet_linki": "https://www.biletix.com/etkinlik/5JO53/TURKIYE/tr/music-rey-ensemble-noel-sarkilari-25-12-2026-istanbul",
+   "kaynak": "biletix",
+   "kaynak_id": "5JO53",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5JO53-26su.png",
+   "cekilme_zamani": "2026-12-24 05:49",
+   "diger_linkler": [
+    {
+     "kaynak": "biletinial",
+     "link": "https://biletinial.com/tr-tr/muzik/rey-ensemble-noel-ezgileri"
+    }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/rey-ensemble-noel-ezgileri-2026126135831a234a531b45846869b2a7d64efd25cd8.jpg"
+   ],
+   "puan": 4.0,
+   "neden": [
+    "2 sitede satışta",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "21:00",
+   "baslik": "Mabel Matiz",
+   "kategori": "Konser",
+   "mekan": "Ülker Sports Arena",
+   "semt": "Ataşehir",
+   "fiyat_baslangic": 3825.0,
+   "bilet_linki": "https://pass.paribu.com/muzik/mabel-matiz",
+   "kaynak": "paribu",
+   "kaynak_id": "mabel-matiz",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5DTD0-GORSEL.png",
+   "cekilme_zamani": "2026-12-24 05:56",
+   "diger_linkler": [
+    {
+     "kaynak": "biletix",
+     "link": "https://www.biletix.com/etkinlik/5DTD0/TURKIYE/tr/music-mabel-matiz-25-12-2026-istanbul"
+    }
+   ],
+   "diger_gorseller": [
+    "https://cdn.paribupass.com/web_event_detail_desktop/01a1a2ee-336e-7b00-a02e-12f94e50217d/MabelMatiz 2880x1536.jpg"
+   ],
+   "puan": 4.0,
+   "neden": [
+    "2 sitede satışta",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "21:30",
+   "baslik": "Ayşe Sicimoğlu",
+   "kategori": "Konser",
+   "mekan": "Asa Khai Jazz Club",
+   "semt": "Beyoğlu",
+   "fiyat_baslangic": 1000,
+   "bilet_linki": "https://www.biletix.com/etkinlik/5O266/TURKIYE/tr/music-ayse-sicimoglu-25-12-2026-istanbul",
+   "kaynak": "biletix",
+   "kaynak_id": "5O266",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5PE91-BU27.png",
+   "cekilme_zamani": "2026-12-24 05:49",
+   "diger_linkler": [
+    {
+     "kaynak": "biletinial",
+     "link": "https://biletinial.com/tr-tr/muzik/ayse-sicimoglu"
+    }
+   ],
+   "diger_gorseller": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ayse-sicimoglu-202611121775307b01aaa4aeb47eb84f46c03bb990e7d.jpg"
+   ],
+   "puan": 4.0,
+   "neden": [
+    "2 sitede satışta",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "21:30",
+   "baslik": "Christmas with Sinatra",
+   "kategori": "Konser",
+   "mekan": "Komünite",
+   "semt": "Kadıköy",
+   "fiyat_baslangic": 1200,
+   "bilet_linki": "https://pass.paribu.com/muzik/christmas-with-sinatra",
+   "kaynak": "paribu",
+   "kaynak_id": "christmas-with-sinatra",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/6HBT3normal.png",
+   "cekilme_zamani": "2026-12-24 05:56",
+   "diger_linkler": [
+    {
+     "kaynak": "biletix",
+     "link": "https://www.biletix.com/etkinlik/6HBT3/TURKIYE/tr/music-christmas-with-sinatra-25-12-2026-istanbul"
+    }
+   ],
+   "diger_gorseller": [
+    "https://cdn.paribupass.com/web_event_detail_desktop/01a1bffe-a4c5-7f13-ad7e-d3373a17e4bb/Christmas with Sinatra 2880x1536.jpg"
+   ],
+   "puan": 4.0,
+   "neden": [
+    "2 sitede satışta",
+    "haftada tek gece"
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "22:00",
+   "baslik": "Sena Şener",
+   "kategori": "Konser",
+   "mekan": "Dorock XL",
+   "semt": "Kadıköy",
+   "fiyat_baslangic": 691.2,
+   "bilet_linki": "https://www.biletix.com/etkinlik/6GD05/TURKIYE/tr/music-sena-sener-25-12-2026-istanbul",
+   "kaynak": "biletix",
+   "kaynak_id": "6GD05",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5O224-sena.png",
+   "cekilme_zamani": "2026-12-24 05:52",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 4.0,
+   "neden": [
+    "bilinen mekan",
+    "haftada tek gece"
+   ]
+  }
+ ]
+}

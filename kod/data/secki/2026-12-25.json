@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-25",
- "toplam_etkinlik": 107,
+ "toplam_etkinlik": 108,
  "secilen": [
   {
    "tarih": "2026-12-25",
@@ -14,7 +14,7 @@
    "kaynak": "kucukciftlik",
    "kaynak_id": "5957",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/yyk_27112712_19201080.png",
-   "cekilme_zamani": "2026-12-24 13:32",
+   "cekilme_zamani": "2026-12-24 19:33",
    "diger_linkler": [
     {
      "kaynak": "kucukciftlik",
@@ -47,7 +47,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5CRST",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/crr25aralik-26su.png",
-   "cekilme_zamani": "2026-12-24 13:22",
+   "cekilme_zamani": "2026-12-24 19:22",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 5.5,
@@ -68,7 +68,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "50646",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/nagmekar-2026121013224331f682fadc424effb0f81bd02629eac5.jpg",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:29",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 5.5,
@@ -89,7 +89,7 @@
    "kaynak": "passo",
    "kaynak_id": "14012320",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5POL6-emiryargin-1920.png",
-   "cekilme_zamani": "2026-12-24 13:30",
+   "cekilme_zamani": "2026-12-24 19:31",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -135,7 +135,7 @@
    "kaynak": "paribu",
    "kaynak_id": "gokhan-turkmen",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5HP80BU26.png",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:29",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -164,7 +164,7 @@
    "kaynak": "paribu",
    "kaynak_id": "murat-dalkilic",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5JX08-22-10-26su.png",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:29",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -197,7 +197,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5SCYG",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5SCYG_19201080.png",
-   "cekilme_zamani": "2026-12-24 13:23",
+   "cekilme_zamani": "2026-12-24 19:23",
    "diger_linkler": [
     {
      "kaynak": "bugece",
@@ -225,7 +225,7 @@
    "kaynak": "tersane",
    "kaynak_id": "vxcjnHNcsHqqj6AHp9Wk",
    "gorsel": "https://cdn.tersaneistanbul.com.tr/images/facilities/1796803346114-pink_bar_food_37.jpg",
-   "cekilme_zamani": "2026-12-24 13:30",
+   "cekilme_zamani": "2026-12-24 19:31",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 5.0,
@@ -246,7 +246,7 @@
    "kaynak": "passo",
    "kaynak_id": "14166321",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/21052026102414-esracelik1920.jpg?w=760&h=400",
-   "cekilme_zamani": "2026-12-24 13:30",
+   "cekilme_zamani": "2026-12-24 19:31",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -274,7 +274,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "77079",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bovary-bir-madam-bovary-yankisi-2026127947372a2246b43a5e4e8ba1ae71108e989602.png",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 3.5,
@@ -294,7 +294,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "67158",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-ask-hikayesi-2026251149571673b470a0234aaeb5e92fc2d73102f6.jpg",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 3.5,
@@ -314,7 +314,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "ferhat-gocer-aldirma-gonul",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/20082026175838-ferfer.jpg?w=760&h=400",
-   "cekilme_zamani": "2026-12-24 13:29",
+   "cekilme_zamani": "2026-12-24 19:29",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -348,7 +348,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "77222",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cihangir-stand-up-gecesi-rosemarine-202612316947eec7eb40b4464689a1416ab1f214c6b2.jpg",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
@@ -368,7 +368,7 @@
    "kaynak": "passo",
    "kaynak_id": "13947324",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/31102026224935-yty_1.png?w=760&h=400",
-   "cekilme_zamani": "2026-12-24 13:30",
+   "cekilme_zamani": "2026-12-24 19:31",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -401,7 +401,7 @@
    "kaynak": "passo",
    "kaynak_id": "13744333",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/25102026005146-cm.png?w=760&h=400",
-   "cekilme_zamani": "2026-12-24 13:30",
+   "cekilme_zamani": "2026-12-24 19:31",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -429,7 +429,7 @@
    "kaynak": "bugece",
    "kaynak_id": "6b0d6b502a34cc001902abc9",
    "gorsel": "https://cdn.bugece.co/882e1451-454b-4d0e-8d0a-6ff6596cd96c",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
@@ -449,7 +449,7 @@
    "kaynak": "bugece",
    "kaynak_id": "6b1c10b65ca38e3e3188aeb0",
    "gorsel": "https://cdn.bugece.co/215b60d3-14da-4702-a315-2b95321898a4",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
@@ -471,7 +471,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "the-nutcracker-findikkiran-balesi-state-ballet-of-georgia",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/nutcrackerist_guncel_19201080_27112026.png",
-   "cekilme_zamani": "2026-12-24 13:29",
+   "cekilme_zamani": "2026-12-24 19:29",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -504,7 +504,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "duygu-soylu-a-tribute-to-onno-tunc",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/20072026144809-duygu_soylu_s14.png?w=760&h=400",
-   "cekilme_zamani": "2026-12-24 13:29",
+   "cekilme_zamani": "2026-12-24 19:29",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -532,7 +532,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "dear-new-year-hey-douglas",
    "gorsel": "https://www.zorlupsm.com/medium/Activity/Image/0c1a4119-7260-462c-81b8-ec4dc9c8a95c",
-   "cekilme_zamani": "2026-12-24 13:29",
+   "cekilme_zamani": "2026-12-24 19:29",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 5.5,
@@ -553,7 +553,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "pickpocket",
    "gorsel": null,
-   "cekilme_zamani": "2026-12-24 13:29",
+   "cekilme_zamani": "2026-12-24 19:29",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 5.5,
@@ -574,7 +574,7 @@
    "kaynak": "paribu",
    "kaynak_id": "derya-bedavaci",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/deryabdvci-1-10-26-su.png",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:29",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -602,7 +602,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "28128",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bence-katil-oldurdu-202412217352523fa465f8b4046df98f9c1ab352ddc3f.jpg",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 4.5,
@@ -622,7 +622,7 @@
    "kaynak": "passo",
    "kaynak_id": "13393319",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/05102026131538-pick_zorlu_051026.jpg?w=760&h=400",
-   "cekilme_zamani": "2026-12-24 13:30",
+   "cekilme_zamani": "2026-12-24 19:31",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 4.5,
@@ -642,7 +642,7 @@
    "kaynak": "passo",
    "kaynak_id": "14282321",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/09012026132408-standupgecesi2025.jpg?w=760&h=400",
-   "cekilme_zamani": "2026-12-24 13:30",
+   "cekilme_zamani": "2026-12-24 19:31",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -674,7 +674,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5X036",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5X036-3-10-26.png",
-   "cekilme_zamani": "2026-12-24 13:23",
+   "cekilme_zamani": "2026-12-24 19:23",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 4.5,
@@ -694,7 +694,7 @@
    "kaynak": "biletix",
    "kaynak_id": "6SC40",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5SCYC_19201080.png",
-   "cekilme_zamani": "2026-12-24 13:27",
+   "cekilme_zamani": "2026-12-24 19:27",
    "diger_linkler": [
     {
      "kaynak": "bugece",
@@ -722,7 +722,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5JO53",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5JO53-26su.png",
-   "cekilme_zamani": "2026-12-24 13:23",
+   "cekilme_zamani": "2026-12-24 19:22",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -750,7 +750,7 @@
    "kaynak": "paribu",
    "kaynak_id": "mabel-matiz",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5DTD0-GORSEL.png",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:29",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -778,7 +778,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5O266",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5PE91-BU27.png",
-   "cekilme_zamani": "2026-12-24 13:23",
+   "cekilme_zamani": "2026-12-24 19:22",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -806,7 +806,7 @@
    "kaynak": "paribu",
    "kaynak_id": "christmas-with-sinatra",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/6HBT3normal.png",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:29",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -834,7 +834,7 @@
    "kaynak": "biletix",
    "kaynak_id": "6GD05",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5O224-sena.png",
-   "cekilme_zamani": "2026-12-24 13:25",
+   "cekilme_zamani": "2026-12-24 19:25",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 4.0,

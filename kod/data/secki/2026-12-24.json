@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-24",
- "toplam_etkinlik": 64,
+ "toplam_etkinlik": 52,
  "secilen": [
   {
    "tarih": "2026-12-24",
@@ -14,7 +14,7 @@
    "kaynak": "passo",
    "kaynak_id": "14279321",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/26112026155328-ff.png?w=760&h=400",
-   "cekilme_zamani": "2026-12-24 13:30",
+   "cekilme_zamani": "2026-12-24 19:31",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
@@ -34,7 +34,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5CRSS",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/crr24aralik-26su.png",
-   "cekilme_zamani": "2026-12-24 13:22",
+   "cekilme_zamani": "2026-12-24 19:22",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 5.5,
@@ -55,7 +55,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "64945",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/barabar-konser-20261251750221e07e507b994416c9255600e829d4306.jpeg",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:29",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
@@ -75,7 +75,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "77869",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/semra-tunc-yasemin-goksu-konseri-202612181528173b81f2187c174905bedc558147eae7b8.png",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:29",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
@@ -95,7 +95,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "77868",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sinan-gungor-leman-sam-konseri-2026121815273305247f928a514993ba4bd245df42f5ed.png",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:29",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
@@ -115,7 +115,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5DMTW",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/golgeler-181226su.png",
-   "cekilme_zamani": "2026-12-24 13:22",
+   "cekilme_zamani": "2026-12-24 19:22",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -143,7 +143,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "77910",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/serhan-bali-ile-beyoglunun-muzikli-tarihi-20261219115256abafeffa9bac4e1f9d50bf2ce6df0506.jpg",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:29",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
@@ -163,7 +163,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5ESS6",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5ESS6-nrmal.png",
-   "cekilme_zamani": "2026-12-24 13:22",
+   "cekilme_zamani": "2026-12-24 19:22",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 5.0,
@@ -184,7 +184,7 @@
    "kaynak": "biletix",
    "kaynak_id": "5MECB",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/4MEA7-saat_2025bu.jpg",
-   "cekilme_zamani": "2026-12-24 13:23",
+   "cekilme_zamani": "2026-12-24 19:22",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
@@ -204,7 +204,7 @@
    "kaynak": "passo",
    "kaynak_id": "13982319",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5PPY2-bu26.png",
-   "cekilme_zamani": "2026-12-24 13:30",
+   "cekilme_zamani": "2026-12-24 19:31",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -227,27 +227,7 @@
    "puan": 3.5,
    "neden": [
     "4 sitede satışta",
-    "haftada 12 seans"
-   ]
-  },
-  {
-   "tarih": "2026-12-24",
-   "saat": "20:00",
-   "baslik": "İntihar Dükkânı - Yılbaşı Özel Gösterim",
-   "kategori": "Tiyatro",
-   "mekan": "DasDas İstanbul",
-   "semt": "Ataşehir",
-   "fiyat_baslangic": null,
-   "bilet_linki": "https://mobilet.com/tr/event/39905/",
-   "kaynak": "mobilet",
-   "kaynak_id": "39905",
-   "gorsel": "https://cdn.mobilet.com/cms-assets/uploads/Intihar_Yilbasi_Mobilet_1690_X_960_dc7ddc04c7.png",
-   "cekilme_zamani": "2026-12-24 13:31",
-   "diger_linkler": [],
-   "diger_gorseller": [],
-   "puan": 2.5,
-   "neden": [
-    "haftada tek gece"
+    "haftada 11 seans"
    ]
   },
   {
@@ -262,10 +242,30 @@
    "kaynak": "biletinial",
    "kaynak_id": "40147",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/othello-202495131465d1eb48411014420930f8465e7464672.jpg",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 3.5,
+   "neden": [
+    "bilinen mekan"
+   ]
+  },
+  {
+   "tarih": "2026-12-24",
+   "saat": "20:30",
+   "baslik": "Koku",
+   "kategori": "Tiyatro",
+   "mekan": "Trump Sahne",
+   "semt": null,
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/koku-tiyatro-biletleri-trumpsahne-istanbul-passo/14513319",
+   "kaynak": "passo",
+   "kaynak_id": "14513319",
+   "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/09122026112020-koku.jpg?w=760&h=400",
+   "cekilme_zamani": "2026-12-24 19:31",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 2.5,
    "neden": [
     "bilinen mekan"
    ]
@@ -282,7 +282,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "33492",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bogazici-komedi-kulubu-kadikoy-acik-mikrofon-stand-up-gecesi-2026630105214a9dace9a17414c548e15faed6121c617.jpg",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
@@ -302,7 +302,7 @@
    "kaynak": "passo",
    "kaynak_id": "13751325",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/29082026213914-27022026201131-prsm.png?w=760&h=400",
-   "cekilme_zamani": "2026-12-24 13:30",
+   "cekilme_zamani": "2026-12-24 19:31",
    "diger_linkler": [
     {
      "kaynak": "biletinial",
@@ -312,10 +312,9 @@
    "diger_gorseller": [
     "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/beyoglu-stand-up-acik-mikrofon-gecesi-20251113929498a8497fd964c48749f1704227cffd3a5.jpg"
    ],
-   "puan": 4.0,
+   "puan": 3.0,
    "neden": [
-    "2 sitede satışta",
-    "haftada tek gece"
+    "2 sitede satışta"
    ]
   },
   {
@@ -330,7 +329,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "39821",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/deniz-ozturhan-tek-kisilik-stand-up-2025429113813d46f21146dd641aea2b8971bb9f7d41d.jpg",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
@@ -350,7 +349,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "the-nutcracker-findikkiran-balesi-state-ballet-of-georgia",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/nutcrackerist_guncel_19201080_27112026.png",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:29",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -373,26 +372,6 @@
   },
   {
    "tarih": "2026-12-24",
-   "saat": "14:00",
-   "baslik": "İBB Oda Müziği Topluluğu - Bir Masaldan Sesler",
-   "kategori": "Çocuk",
-   "mekan": "Fuaye",
-   "semt": null,
-   "fiyat_baslangic": null,
-   "bilet_linki": "https://biletinial.com/tr-tr/muzik/ibb-oda-muzigi-toplulugu-bir-masaldan-sesler",
-   "kaynak": "biletinial",
-   "kaynak_id": "77909",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ibb-oda-muzigi-toplulugu-bir-masaldan-sesler-20261219112745171bd8c402fa4a4aa2b6e61c3e3361f0.jpg",
-   "cekilme_zamani": "2026-12-24 13:28",
-   "diger_linkler": [],
-   "diger_gorseller": [],
-   "puan": 2.0,
-   "neden": [
-    "haftada tek gece"
-   ]
-  },
-  {
-   "tarih": "2026-12-24",
    "saat": "22:00",
    "baslik": "A TO Z PERSENT",
    "kategori": "Gece / DJ",
@@ -403,7 +382,7 @@
    "kaynak": "bugece",
    "kaynak_id": "6b1172b27f20ff22dd153fc0",
    "gorsel": "https://cdn.bugece.co/40dcd17b-e0c3-408b-817d-45d3293b362c",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.0,
@@ -423,7 +402,7 @@
    "kaynak": "bugece",
    "kaynak_id": "6b1d594658e57ed6eb550fb3",
    "gorsel": "https://cdn.bugece.co/0107f83b-2409-47d3-b89d-975d9ae12fb0",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.0,
@@ -445,7 +424,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "ozge-ozel-yeni-dokuman",
    "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/08112023115344-ozge_1920x1080_psso.png?w=760&h=400",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:29",
    "diger_linkler": [
     {
      "kaynak": "passo",
@@ -471,7 +450,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "dear-new-year-konuralp",
    "gorsel": "https://www.zorlupsm.com/medium/Activity/Image/faf4584f-46bd-4573-834f-682535d73dd4",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:29",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 4.5,
@@ -491,7 +470,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "degisim-donusum",
    "gorsel": "https://www.zorlupsm.com/medium/Activity/Image/49a73fae-fe48-4cf4-bfe2-3a71056524c5",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:29",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 4.5,
@@ -501,42 +480,56 @@
   },
   {
    "tarih": "2026-12-24",
-   "saat": "19:00",
-   "baslik": "Gabbro Dream Theatre - Christmas",
-   "kategori": "Konser",
-   "mekan": "Swissotel The Bosphorus",
-   "semt": "Beşiktaş",
-   "fiyat_baslangic": 6500,
-   "bilet_linki": "https://www.biletix.com/etkinlik/5ADM9/TURKIYE/tr/music-gabbro-dream-theatre-christmas-24-12-2026-istanbul",
-   "kaynak": "biletix",
-   "kaynak_id": "5ADM9",
-   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5ADM8-25-9-26.png",
-   "cekilme_zamani": "2026-12-24 13:22",
-   "diger_linkler": [],
+   "saat": "20:00",
+   "baslik": "Kahvaltıya Kalsana",
+   "kategori": "Tiyatro",
+   "mekan": "Şehir Tiyatroları - Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+   "semt": "Kadıköy",
+   "fiyat_baslangic": 112.0,
+   "bilet_linki": "https://sehirtiyatrolari.ibb.istanbul/oyun/kahvaltiya-kalsana",
+   "kaynak": "sehirtiyatrolari",
+   "kaynak_id": "kahvaltiya-kalsana",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kahvaltiya-kalsana-20251128154642e720b0c85ef0430a9247b8d70e04a629.jpg",
+   "cekilme_zamani": "2026-12-24 19:31",
+   "diger_linkler": [
+    {
+     "kaynak": "biletinial",
+     "link": "https://biletinial.com/tr-tr/tiyatro/kahvaltiya-kalsana"
+    }
+   ],
    "diger_gorseller": [],
    "puan": 2.5,
    "neden": [
-    "haftada tek gece"
+    "bilinen mekan",
+    "2 sitede satışta",
+    "haftada 13 seans"
    ]
   },
   {
    "tarih": "2026-12-24",
-   "saat": "19:00",
-   "baslik": "Stand up Bir Saat Arif Hamdi Özkan Ömer",
-   "kategori": "Stand-up",
-   "mekan": "İnfiniti Sahne",
-   "semt": "Beyoğlu",
-   "fiyat_baslangic": 225,
-   "bilet_linki": "https://www.biletix.com/etkinlik/5MT11/TURKIYE/tr/art-stand-up-bir-saat-arif-hamdi-ozkan-omer-24-12-2026-istanbul",
-   "kaynak": "biletix",
-   "kaynak_id": "5MT11",
-   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5MT11-standup-24arlk.png",
-   "cekilme_zamani": "2026-12-24 13:23",
-   "diger_linkler": [],
+   "saat": "20:00",
+   "baslik": "İstila",
+   "kategori": "Tiyatro",
+   "mekan": "Şehir Tiyatroları - Müze Gazhane Meydan Sahne",
+   "semt": "Kadıköy",
+   "fiyat_baslangic": 144.0,
+   "bilet_linki": "https://sehirtiyatrolari.ibb.istanbul/oyun/istila",
+   "kaynak": "sehirtiyatrolari",
+   "kaynak_id": "istila",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/istila-ibb-2026122395444b9d5faa44a34e1b8f95fb6593a191a3.jpg",
+   "cekilme_zamani": "2026-12-24 19:31",
+   "diger_linkler": [
+    {
+     "kaynak": "biletinial",
+     "link": "https://biletinial.com/tr-tr/tiyatro/istila-ibb"
+    }
+   ],
    "diger_gorseller": [],
    "puan": 2.5,
    "neden": [
-    "haftada tek gece"
+    "bilinen mekan",
+    "2 sitede satışta",
+    "haftada 13 seans"
    ]
   },
   {
@@ -551,32 +544,12 @@
    "kaynak": "biletix",
    "kaynak_id": "5MEC8",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/4PY90-dorian.jpg",
-   "cekilme_zamani": "2026-12-24 13:23",
+   "cekilme_zamani": "2026-12-24 19:22",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
    "neden": [
     "haftada tek gece"
-   ]
-  },
-  {
-   "tarih": "2026-12-24",
-   "saat": "20:30",
-   "baslik": "Koku",
-   "kategori": "Tiyatro",
-   "mekan": "Trump Sahne",
-   "semt": null,
-   "fiyat_baslangic": null,
-   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/koku-tiyatro-biletleri-trumpsahne-istanbul-passo/14513319",
-   "kaynak": "passo",
-   "kaynak_id": "14513319",
-   "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/09122026112020-koku.jpg?w=760&h=400",
-   "cekilme_zamani": "2026-12-24 13:30",
-   "diger_linkler": [],
-   "diger_gorseller": [],
-   "puan": 2.5,
-   "neden": [
-    "bilinen mekan"
    ]
   },
   {
@@ -591,7 +564,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "26463",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/nolcak-bu-yusuf-umutun-hali-202410211921422c1dc4a2395949eabeeabd130e3c0c03.png",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
@@ -611,7 +584,7 @@
    "kaynak": "biletinial",
    "kaynak_id": "42573",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/verona-cikmazi-20261020134330b6f46d4b78194ceaa7d95104456d8799.jpg",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
@@ -631,30 +604,10 @@
    "kaynak": "biletinial",
    "kaynak_id": "75691",
    "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ilk-11-dogaclama-tiyatro-20261117213153330fc7375fb7411ebb0d0421c301e019.jpeg",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 2.5,
-   "neden": [
-    "haftada tek gece"
-   ]
-  },
-  {
-   "tarih": "2026-12-24",
-   "saat": "18:00",
-   "baslik": "Yaylı Dinleti",
-   "kategori": "Konser",
-   "mekan": "Fuaye",
-   "semt": null,
-   "fiyat_baslangic": null,
-   "bilet_linki": "https://biletinial.com/tr-tr/muzik/yayli-dinleti",
-   "kaynak": "biletinial",
-   "kaynak_id": "77319",
-   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/yayli-dinleti-2026124171025e3c7d482cc984983a8e20e7ffff18339.jpg",
-   "cekilme_zamani": "2026-12-24 13:28",
-   "diger_linkler": [],
-   "diger_gorseller": [],
-   "puan": 2.0,
    "neden": [
     "haftada tek gece"
    ]
@@ -671,7 +624,7 @@
    "kaynak": "passo",
    "kaynak_id": "13907320",
    "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/esyanintabiati.png",
-   "cekilme_zamani": "2026-12-24 13:30",
+   "cekilme_zamani": "2026-12-24 19:31",
    "diger_linkler": [
     {
      "kaynak": "biletix",
@@ -698,7 +651,7 @@
    "kaynak": "zorlupsm",
    "kaynak_id": "dear-new-year-vol-2",
    "gorsel": "https://www.zorlupsm.com/medium/Activity/Image/1b6a538e-33b4-4f4c-90c5-ba87a88a6f5a",
-   "cekilme_zamani": "2026-12-24 13:28",
+   "cekilme_zamani": "2026-12-24 19:29",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 1.5,
@@ -709,17 +662,17 @@
   },
   {
    "tarih": "2026-12-24",
-   "saat": "19:30",
-   "baslik": "Kuyucaklı Yusuf Muazzez",
-   "kategori": "Tiyatro",
-   "mekan": "Taksim İstiklal Sahne",
+   "saat": "20:30",
+   "baslik": "Beyoğlu Stand up Gecesi",
+   "kategori": "Stand-up",
+   "mekan": "Efsahne Beyoğlu",
    "semt": "Beyoğlu",
-   "fiyat_baslangic": 300,
-   "bilet_linki": "https://www.biletix.com/etkinlik/6FK03/TURKIYE/tr/art-kuyucakli-yusuf-muazzez-24-12-2026-istanbul",
-   "kaynak": "biletix",
-   "kaynak_id": "6FK03",
-   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/kuyucakliyusuf-28-8-26.png",
-   "cekilme_zamani": "2026-12-24 13:25",
+   "fiyat_baslangic": null,
+   "bilet_linki": "https://www.passo.com.tr/tr/etkinlik/beyoglu-standup-gecesi-efsahne-beyoglu-istanbul-bilet-passo/14273322",
+   "kaynak": "passo",
+   "kaynak_id": "14273322",
+   "gorsel": "https://image.passo.com.tr/api/r/tr/p/event/09012026132408-standupgecesi2025.jpg?w=760&h=400",
+   "cekilme_zamani": "2026-12-24 19:31",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 1.5,
@@ -727,21 +680,60 @@
   },
   {
    "tarih": "2026-12-24",
-   "saat": "19:30",
-   "baslik": "Kütüphanedeki Ceset",
+   "saat": "20:30",
+   "baslik": "Miras; Memeler, Erkekler, Monsteralar",
    "kategori": "Tiyatro",
-   "mekan": "Taksim Oda Tiyatrosu",
-   "semt": "Beyoğlu",
-   "fiyat_baslangic": 200,
-   "bilet_linki": "https://www.biletix.com/etkinlik/5MECJ/TURKIYE/tr/art-kutuphanedeki-ceset-24-12-2026-istanbul",
-   "kaynak": "biletix",
-   "kaynak_id": "5MECJ",
-   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5PX87-kutuphanedekiceset.png",
-   "cekilme_zamani": "2026-12-24 13:23",
+   "mekan": "Pax Sahne",
+   "semt": "Kadıköy",
+   "fiyat_baslangic": 750.0,
+   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/miras-memeler-erkekler-monsteralar",
+   "kaynak": "biletinial",
+   "kaynak_id": "75493",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/miras-memeler-erkekler-monsteralar-20261026133179b455a832b314eeb902ed4c6eeeccf67.jpg",
+   "cekilme_zamani": "2026-12-24 19:28",
    "diger_linkler": [],
    "diger_gorseller": [],
    "puan": 1.5,
    "neden": []
+  },
+  {
+   "tarih": "2026-12-24",
+   "saat": "17:00",
+   "baslik": "Aşk ve Gurur",
+   "kategori": "Tiyatro",
+   "mekan": "Taksim İstiklal Sahne",
+   "semt": "Beyoğlu",
+   "fiyat_baslangic": 300,
+   "bilet_linki": "https://www.biletix.com/etkinlik/6FK04/TURKIYE/tr/art-ask-ve-gurur-24-12-2026-istanbul",
+   "kaynak": "biletix",
+   "kaynak_id": "6FK04",
+   "gorsel": "https://www.biletix.com/static/images/live/event/eventimages/5R319-bu26.png",
+   "cekilme_zamani": "2026-12-24 19:25",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 1.0,
+   "neden": []
+  },
+  {
+   "tarih": "2026-12-24",
+   "saat": "20:00",
+   "baslik": "Fosforlu Cevriye",
+   "kategori": "Tiyatro",
+   "mekan": "Harbiye Muhsin Ertuğrul Sahnesi",
+   "semt": "Şişli",
+   "fiyat_baslangic": 160.0,
+   "bilet_linki": "https://biletinial.com/tr-tr/tiyatro/fosforlu-cevriye-ibb",
+   "kaynak": "biletinial",
+   "kaynak_id": "34898",
+   "gorsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/fosforlu-cevriye-20231114105646b5c1ea09f09e4cab92a96d09c9ac9455.jpg",
+   "cekilme_zamani": "2026-12-24 19:28",
+   "diger_linkler": [],
+   "diger_gorseller": [],
+   "puan": 1.0,
+   "neden": [
+    "bilinen mekan",
+    "haftada 8 seans"
+   ]
   }
  ]
 }
